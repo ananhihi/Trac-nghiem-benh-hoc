@@ -1,0 +1,1062 @@
+[
+{
+"id": "LDD-01",
+"d": "ldd",
+"lo": "Phân tích nguyên nhân, yếu tố nguy cơ của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Nam 35 tuổi, đau thượng vị âm ỉ khi đói, ăn vào đỡ đau, hay đau về đêm, thành từng đợt vài tuần rồi hết, mùa lạnh hay tái phát. Không dùng NSAID. Vị trí loét và căn nguyên cần tìm đầu tiên là:",
+"o": [
+"Loét hành tá tràng; tìm H. pylori",
+"Loét dạ dày; tìm H. pylori",
+"Loét hành tá tràng; do stress, không cần xét nghiệm thêm",
+"Loét dạ dày; do tăng tiết acid, chỉ cần dùng antacid"
+],
+"a": 0,
+"ex": "Đau khi đói, ăn vào đỡ đau là nhịp đau điển hình của loét hành tá tràng; đau sau ăn vài giờ gợi ý loét dạ dày. H. pylori là nguyên nhân của 95–100% loét tá tràng nên là căn nguyên phải tìm đầu tiên khi bệnh nhân không dùng NSAID.",
+"oe": [
+"Đúng.",
+"Sai: loét dạ dày thường đau sau ăn vài giờ, không đỡ khi ăn.",
+"Sai: stress chỉ là yếu tố thuận lợi, vẫn phải tìm H. pylori.",
+"Sai: sai vị trí loét, và antacid chỉ giảm triệu chứng, không chữa căn nguyên."
+],
+"kt": "Đói đau, ăn đỡ → tá tràng; ăn xong vài giờ mới đau → dạ dày. Luôn tìm H. pylori.",
+"src": "Loét DD-TT – Triệu chứng lâm sàng; Nguyên nhân",
+"tg": [
+"lâm sàng",
+"H. pylori"
+]
+},
+{
+"id": "LDD-02",
+"d": "ldd",
+"lo": "Phân tích nguyên nhân, yếu tố nguy cơ của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "combo",
+"q": "Bệnh nhân dùng NSAID kéo dài. Những yếu tố nào làm TĂNG nguy cơ loét dạ dày – tá tràng do NSAID ở bệnh nhân này?",
+"st": [
+"Tiền sử loét dạ dày – tá tràng",
+"Tuổi cao",
+"Dùng NSAID liều cao hoặc kéo dài",
+"Dùng kèm thuốc chống đông"
+],
+"o": [
+"I, II, III và IV",
+"I, II và III",
+"I và III",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Tài liệu liệt kê các yếu tố nguy cơ loét do NSAID: tiền sử loét, tuổi cao, nữ giới, dùng liều cao hoặc kéo dài, dùng kèm thuốc chống đông và có bệnh lý nặng kèm theo.",
+"oe": [
+"Đúng: tiền sử loét là yếu tố nguy cơ mạnh.",
+"Đúng: tuổi cao làm tăng nguy cơ.",
+"Đúng: liều cao, thời gian dài làm tăng nguy cơ.",
+"Đúng: chống đông làm tăng nguy cơ loét và chảy máu."
+],
+"kt": "NSAID + tiền sử loét/tuổi cao/liều cao/chống đông = nhóm nguy cơ cao, cần bảo vệ dạ dày.",
+"src": "Loét DD-TT – Nguyên nhân (NSAID và yếu tố nguy cơ)",
+"tg": [
+"NSAID",
+"yếu tố nguy cơ"
+]
+},
+{
+"id": "LDD-03",
+"d": "ldd",
+"lo": "Phân tích nguyên nhân, yếu tố nguy cơ của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "tf",
+"q": "H. pylori tồn tại được trong môi trường acid của dạ dày nhờ sản xuất urease, enzym phân giải urê tạo amoniac làm kiềm hóa vi môi trường quanh vi khuẩn.",
+"a": true,
+"ex": "Đề cương: H. pylori sản xuất urease → kiềm hóa vi môi trường → tồn tại nhiều năm trong môi trường acid dạ dày, gây ra và làm tăng mức độ nặng của loét. Đây cũng là cơ sở của test urease nhanh và test thở urê.",
+"kt": "Urease là vũ khí sống còn của H. pylori và là cơ sở các test chẩn đoán.",
+"src": "Loét DD-TT – Cơ chế H. pylori",
+"tg": [
+"H. pylori",
+"cơ chế"
+]
+},
+{
+"id": "LDD-04",
+"d": "ldd",
+"lo": "Phân tích triệu chứng và biến chứng của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân đang uống omeprazol hằng ngày, được chỉ định test thở urê để tìm H. pylori. Cách làm đúng là:",
+"o": [
+"Ngừng PPI 14 ngày trước khi làm test",
+"Làm test ngay, PPI không ảnh hưởng kết quả",
+"Chuyển sang xét nghiệm kháng thể huyết thanh vì là lựa chọn ưu tiên",
+"Ngừng PPI 1 ngày trước test là đủ"
+],
+"a": 0,
+"ex": "PPI ức chế H. pylori nên có thể gây âm tính giả cho test thở urê và kháng nguyên trong phân. Phải ngừng thuốc 14 ngày trước khi làm. Kháng thể huyết thanh chỉ làm khi không làm được test thở urê hoặc kháng nguyên phân.",
+"oe": [
+"Đúng.",
+"Sai: PPI gây âm tính giả.",
+"Sai: huyết thanh chỉ là lựa chọn khi không làm được hai test kia.",
+"Sai: 1 ngày không đủ, cần 14 ngày."
+],
+"kt": "Test thở urê: ngừng PPI 14 ngày để tránh âm tính giả.",
+"src": "Loét DD-TT – Xét nghiệm tìm H. pylori",
+"tg": [
+"H. pylori",
+"cận lâm sàng"
+]
+},
+{
+"id": "LDD-05",
+"d": "ldd",
+"lo": "Phân tích triệu chứng và biến chứng của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Nam 50 tuổi có tiền sử loét, đột ngột đau thượng vị dữ dội như dao đâm, bụng co cứng như gỗ, không di động theo nhịp thở. Dấu hiệu cận lâm sàng giúp khẳng định biến chứng là:",
+"o": [
+"X-quang bụng đứng thấy liềm hơi dưới cơ hoành (trên gan)",
+"Nội soi thấy ổ loét có máu phun thành tia",
+"Lắc bụng óc ách lúc đói",
+"Hạch Troisier ở hố thượng đòn trái"
+],
+"a": 0,
+"ex": "Bệnh cảnh là thủng ổ loét gây viêm phúc mạc, cấp cứu ngoại khoa. X-quang bụng thấy liềm hơi trên gan (dưới cơ hoành) khẳng định thủng tạng rỗng.",
+"oe": [
+"Đúng.",
+"Sai: đó là chảy máu Forrest Ia, không phải thủng.",
+"Sai: óc ách lúc đói là dấu hiệu hẹp môn vị.",
+"Sai: hạch Troisier gợi ý ung thư hóa."
+],
+"kt": "Thủng ổ loét: đau dao đâm + bụng cứng gỗ + liềm hơi dưới hoành → mổ cấp cứu.",
+"src": "Loét DD-TT – Biến chứng thủng",
+"tg": [
+"biến chứng",
+"thủng"
+]
+},
+{
+"id": "LDD-06",
+"d": "ldd",
+"lo": "Phân tích triệu chứng và biến chứng của bệnh loét dạ dày – tá tràng",
+"lv": "VDC",
+"t": "mcq",
+"q": "Bệnh nhân nôn máu, nội soi cấp cứu thấy ổ loét hành tá tràng có cục máu đông dính trên đáy. Theo Forrest, phân loại và ý nghĩa là:",
+"o": [
+"Forrest IIb; nguy cơ tái xuất huyết cao",
+"Forrest Ib; máu rỉ thành dòng, nguy cơ thấp",
+"Forrest IIc; nguy cơ xuất huyết thấp",
+"Forrest III; không có nguy cơ chảy máu lại"
+],
+"a": 0,
+"ex": "Forrest: Ia máu phun thành tia; Ib máu rỉ thành dòng; IIa thấy mạch máu; IIb cục máu dính; IIc cặn máu đen; III đáy sạch. Ia đến IIb đều có nguy cơ tái xuất huyết cao, IIc thấp, III không có nguy cơ.",
+"oe": [
+"Đúng.",
+"Sai: Ib là máu rỉ thành dòng, và nguy cơ là cao.",
+"Sai: IIc là cặn máu đen.",
+"Sai: III là đáy sạch."
+],
+"kt": "Forrest Ia–IIb: nguy cơ chảy máu lại cao; IIc thấp; III không.",
+"src": "Loét DD-TT – Biến chứng chảy máu, phân loại Forrest",
+"tg": [
+"Forrest",
+"xuất huyết tiêu hóa"
+]
+},
+{
+"id": "LDD-07",
+"d": "ldd",
+"lo": "Phân tích triệu chứng và biến chứng của bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "tf",
+"q": "Bệnh nhân loét hành tá tràng lâu năm, nay nôn nhiều ra thức ăn cũ từ 2–3 ngày trước, bụng lõm lòng thuyền, lắc óc ách lúc đói. Biến chứng phù hợp nhất là ung thư hóa ổ loét.",
+"a": false,
+"fix": "Bệnh cảnh này phù hợp nhất với hẹp môn vị, biến chứng hay gặp của loét hành tá tràng lâu ngày do xơ hóa, co kéo vùng môn vị.",
+"ex": "Nôn thức ăn cũ, lòng thuyền, óc ách lúc đói là dấu hiệu kinh điển của hẹp môn vị. Ung thư hóa gợi ý bởi gầy sút, thiếu máu, đau liên tục, mảng cứng thượng vị, hạch Troisier, loét bờ cong nhỏ tồn tại dù đã điều trị.",
+"kt": "Óc ách lúc đói + nôn thức ăn cũ = hẹp môn vị.",
+"src": "Loét DD-TT – Biến chứng hẹp môn vị",
+"tg": [
+"biến chứng",
+"hẹp môn vị"
+]
+},
+{
+"id": "LDD-08",
+"d": "ldd",
+"lo": "Phân tích nguyên tắc và các nhóm thuốc điều trị bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân loét tá tràng, H. pylori dương tính. Phối hợp thuốc nào sau đây hợp lý nhất?",
+"o": [
+"PPI + 2 kháng sinh",
+"PPI + thuốc đối kháng thụ thể H2",
+"2 kháng sinh đơn thuần",
+"2 kháng sinh + thuốc đối kháng H2"
+],
+"a": 0,
+"ex": "Cần vừa diệt H. pylori vừa giảm tiết acid mạnh để liền ổ loét, nên phối hợp PPI với 2 kháng sinh. PPI và kháng H2 cùng giảm tiết acid nên không phối hợp; 2 kháng sinh đơn thuần không làm liền ổ loét; kháng H2 tác dụng yếu nên ít dùng.",
+"oe": [
+"Đúng.",
+"Sai: cùng tác dụng giảm tiết acid, không diệt được H. pylori.",
+"Sai: chỉ diệt vi khuẩn, không chữa ổ loét.",
+"Sai: ít dùng vì kháng H2 giảm acid yếu hơn PPI."
+],
+"kt": "Loét có H. pylori: PPI + kháng sinh, không phối PPI với kháng H2.",
+"src": "Loét DD-TT – Các nhóm thuốc điều trị",
+"tg": [
+"điều trị",
+"H. pylori"
+]
+},
+{
+"id": "LDD-09",
+"d": "ldd",
+"lo": "Nêu 1 số phác đồ điều trị nội khoa bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Phác đồ 4 thuốc có bismuth điều trị H. pylori gồm:",
+"o": [
+"PPI + bismuth + metronidazol + tetracyclin",
+"PPI + amoxicillin + clarithromycin + levofloxacin",
+"PPI + kháng H2 + bismuth + amoxicillin",
+"Bismuth + amoxicillin + clarithromycin + omeprazol + ranitidin"
+],
+"a": 0,
+"ex": "Phác đồ chuẩn 4 thuốc có bismuth: PPI + bismuth (subsalicylat hoặc subcitrat) + metronidazol + tetracyclin, dùng 10–14 ngày.",
+"oe": [
+"Đúng.",
+"Sai: không có phác đồ chuẩn này trong tài liệu.",
+"Sai: không phối PPI với kháng H2.",
+"Sai: có 5 thuốc và phối PPI với kháng H2."
+],
+"kt": "Bộ 4 bismuth = PPI + Bismuth + Metronidazol + Tetracyclin.",
+"src": "Loét DD-TT – Phác đồ điều trị H. pylori",
+"tg": [
+"phác đồ",
+"bismuth"
+]
+},
+{
+"id": "LDD-10",
+"d": "ldd",
+"lo": "Nêu 1 số phác đồ điều trị nội khoa bệnh loét dạ dày – tá tràng",
+"lv": "VDC",
+"t": "combo",
+"q": "Về điều trị loét dạ dày – tá tràng do H. pylori theo đề cương, những nhận định nào đúng?",
+"st": [
+"Thời gian dùng phác đồ diệt H. pylori là 10–14 ngày",
+"Sau phác đồ diệt khuẩn, dùng tiếp PPI 4–6 tuần nếu ổ loét lớn hơn 1 cm hoặc có biến chứng",
+"Đánh giá hiệu quả diệt H. pylori bằng test thở urê, nội soi sinh thiết hoặc kháng nguyên trong phân",
+"Phác đồ bộ 3 levofloxacin gồm PPI + amoxicillin + levofloxacin"
+],
+"o": [
+"I, II, III và IV",
+"I, II và III",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Đề cương: các phác đồ dùng 10–14 ngày; sau đó PPI 4–6 tuần nếu ổ loét >1 cm hoặc có biến chứng; đánh giá bằng test thở urê, nội soi sinh thiết hoặc kháng nguyên H. pylori sau khi hoàn thành điều trị; bộ 3 levofloxacin = PPI + amoxicillin + levofloxacin.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Đúng."
+],
+"kt": "10–14 ngày diệt khuẩn, thêm PPI 4–6 tuần khi ổ loét lớn hoặc biến chứng, rồi kiểm tra lại H. pylori.",
+"src": "Loét DD-TT – Phác đồ điều trị H. pylori, đánh giá hiệu quả",
+"tg": [
+"phác đồ",
+"theo dõi"
+]
+},
+{
+"id": "LDD-11",
+"d": "ldd",
+"lo": "Phân tích nguyên tắc và các nhóm thuốc điều trị bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân viêm khớp dùng NSAID, nội soi thấy loét dạ dày không biến chứng, H. pylori âm tính. Xử trí phù hợp nhất là:",
+"o": [
+"Ngừng NSAID, dùng PPI trong 8 tuần",
+"Tiếp tục NSAID, dùng PPI trong 4 tuần",
+"Ngừng NSAID, dùng kháng sinh diệt H. pylori",
+"Ngừng NSAID, dùng kháng H2 trong 4 tuần"
+],
+"a": 0,
+"ex": "Loét do NSAID: ngừng NSAID nếu có thể. Loét dạ dày không biến chứng dùng PPI 8 tuần (loét tá tràng 4 tuần); nếu dùng kháng H2 thì 8 tuần với loét dạ dày, 6 tuần với loét tá tràng.",
+"oe": [
+"Đúng.",
+"Sai: cần ngừng NSAID, và loét dạ dày cần 8 tuần PPI.",
+"Sai: H. pylori âm tính nên không cần kháng sinh.",
+"Sai: kháng H2 cho loét dạ dày cần 8 tuần, và PPI được ưu tiên hơn."
+],
+"kt": "Loét do NSAID: ngừng NSAID; PPI 4 tuần (tá tràng) hoặc 8 tuần (dạ dày).",
+"src": "Loét DD-TT – Điều trị loét do NSAID",
+"tg": [
+"NSAID",
+"điều trị"
+]
+},
+{
+"id": "LDD-12",
+"d": "ldd",
+"lo": "Phân tích nguyên tắc và các nhóm thuốc điều trị bệnh loét dạ dày – tá tràng",
+"lv": "VD",
+"t": "tf",
+"q": "Chảy máu ổ loét tái phát nhiều lần là chỉ định tuyệt đối của phẫu thuật trong loét dạ dày – tá tràng.",
+"a": false,
+"fix": "Chảy máu tái phát nhiều lần là chỉ định TƯƠNG ĐỐI. Chỉ định tuyệt đối gồm chảy máu tiêu hóa điều trị nội khoa không hiệu quả, thủng ổ loét, hẹp môn vị và ung thư hóa.",
+"ex": "Đề cương chia chỉ định ngoại khoa: tuyệt đối (chảy máu điều trị nội không kết quả, thủng, hẹp môn vị, ung thư hóa) và tương đối (chảy máu tái phát nhiều lần, tuổi >40 điều trị nội tích cực không đỡ, đau ảnh hưởng cuộc sống).",
+"kt": "Mổ tuyệt đối: chảy máu không cầm, thủng, hẹp môn vị, ung thư hóa.",
+"src": "Loét DD-TT – Điều trị ngoại khoa",
+"tg": [
+"phẫu thuật",
+"chỉ định"
+]
+},
+{
+"id": "XG-01",
+"d": "xg",
+"lo": "Trình bày các nguyên nhân thường gặp gây xơ gan",
+"lv": "VD",
+"t": "combo",
+"q": "Những nguyên nhân nào sau đây có thể dẫn đến xơ gan?",
+"st": [
+"Viêm gan virus B, C mạn tính",
+"Uống rượu nhiều kéo dài",
+"Ứ mật kéo dài do sỏi, giun, nhiễm trùng đường mật",
+"Viêm gan virus A"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Nguyên nhân xơ gan: viêm gan virus B, C (D đồng nhiễm với B), viêm gan tự miễn, rượu, ứ mật kéo dài nguyên phát hoặc thứ phát. Virus viêm gan A lành tính, không gây viêm gan mạn nên không dẫn tới xơ gan.",
+"oe": [
+"Đúng.",
+"Đúng: rượu là nguyên nhân thường gặp.",
+"Đúng: ứ mật thứ phát.",
+"Sai: viêm gan A lành tính, không mạn tính hóa."
+],
+"kt": "HBV, HCV, rượu, ứ mật là nguyên nhân chính; HAV không gây xơ gan.",
+"src": "Xơ gan – Nguyên nhân",
+"tg": [
+"nguyên nhân"
+]
+},
+{
+"id": "XG-02",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VD",
+"t": "combo",
+"q": "Bệnh nhân xơ gan mất bù. Dấu hiệu nào thuộc hội chứng TĂNG ÁP LỰC TĨNH MẠCH CỬA?",
+"st": [
+"Cổ trướng",
+"Tuần hoàn bàng hệ cửa – chủ",
+"Lách to",
+"Sao mạch, bàn tay son"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"II và III",
+"I, III và IV"
+],
+"a": 0,
+"ex": "Hội chứng tăng áp lực TM cửa: cổ trướng, tuần hoàn bàng hệ, lách to, giãn TM thực quản. Sao mạch, bàn tay son, vàng da, phù, xuất huyết thuộc hội chứng suy tế bào gan.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: thuộc hội chứng suy tế bào gan."
+],
+"kt": "Tăng áp cửa: cổ trướng, bàng hệ, lách to, giãn TMTQ. Suy tế bào gan: sao mạch, bàn tay son, vàng da, xuất huyết.",
+"src": "Xơ gan – Triệu chứng giai đoạn mất bù",
+"tg": [
+"lâm sàng",
+"tăng áp lực tĩnh mạch cửa"
+]
+},
+{
+"id": "XG-03",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VD",
+"t": "tf",
+"q": "Dịch cổ trướng trong xơ gan thường là dịch thấm, protein thấp.",
+"a": true,
+"ex": "Cổ trướng xơ gan do tăng áp lực TM cửa và giảm albumin máu nên là dịch thấm (protein thấp). Nếu dịch có bạch cầu đa nhân trung tính ≥250/mm³ thì nghĩ đến viêm phúc mạc tự phát.",
+"kt": "Cổ trướng xơ gan = dịch thấm; PMN ≥250/mm³ → viêm phúc mạc tự phát.",
+"src": "Xơ gan – Cổ trướng",
+"tg": [
+"cổ trướng"
+]
+},
+{
+"id": "XG-04",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân xơ gan có cổ trướng, sốt, đau bụng tăng khi sờ nắn, lơ mơ. Chọc dịch cổ trướng thấy bạch cầu đa nhân trung tính 400/mm³, không có tiền sử thủng tạng hay phẫu thuật. Chẩn đoán phù hợp nhất là:",
+"o": [
+"Viêm phúc mạc do vi khuẩn tự phát",
+"Hội chứng gan – thận",
+"Cổ trướng kháng trị",
+"Huyết khối tĩnh mạch cửa"
+],
+"a": 0,
+"ex": "Viêm phúc mạc tự phát là nhiễm trùng dịch cổ trướng không có căn nguyên thứ phát, biểu hiện sốt, đau bụng, thay đổi tinh thần; chẩn đoán khi cấy dịch dương tính và/hoặc bạch cầu đa nhân ≥250/mm³.",
+"oe": [
+"Đúng.",
+"Sai: hội chứng gan – thận là suy thận tiến triển, không gây tăng bạch cầu dịch.",
+"Sai: kháng trị là không đáp ứng lợi tiểu và hạn chế natri.",
+"Sai: không giải thích được sốt và bạch cầu dịch tăng."
+],
+"kt": "Xơ gan + cổ trướng + sốt, đau bụng → chọc dịch; PMN ≥250/mm³ là viêm phúc mạc tự phát.",
+"src": "Xơ gan – Biến chứng viêm phúc mạc tự phát",
+"tg": [
+"biến chứng",
+"viêm phúc mạc"
+]
+},
+{
+"id": "XG-05",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VDC",
+"t": "combo",
+"q": "Bệnh nhân xơ gan đang ổn định. Những yếu tố nào có thể khởi phát hôn mê gan?",
+"st": [
+"Xuất huyết tiêu hóa",
+"Nhiễm trùng",
+"Táo bón, ăn nhiều đạm",
+"Dùng thuốc an thần hoặc tháo nhiều dịch cổ trướng một lần"
+],
+"o": [
+"I, II, III và IV",
+"I, II và III",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Yếu tố thuận lợi gây hôn mê gan: xuất huyết tiêu hóa (máu trong ruột tạo nhiều NH3), nhiễm trùng, táo bón, chế độ ăn nhiều đạm, thuốc an thần, tháo cổ trướng nhiều, rối loạn điện giải do lợi tiểu.",
+"oe": [
+"Đúng: máu trong ruột là nguồn đạm tạo NH3.",
+"Đúng.",
+"Đúng: tăng hấp thu NH3 từ ruột.",
+"Đúng."
+],
+"kt": "Hôn mê gan thường có yếu tố khởi phát: chảy máu, nhiễm trùng, táo bón, đạm, an thần, tháo dịch nhiều.",
+"src": "Xơ gan – Biến chứng hôn mê gan",
+"tg": [
+"hôn mê gan",
+"biến chứng"
+]
+},
+{
+"id": "XG-06",
+"d": "xg",
+"lo": "Phân tích các biện pháp điều trị xơ gan",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân xơ gan có dấu hiệu run vỗ cánh, lú lẫn sau một đợt táo bón. Biện pháp điều trị phù hợp là:",
+"o": [
+"Lactulose, giảm đạm khẩu phần, có thể dùng neomycin",
+"Tăng đạm khẩu phần để nâng albumin",
+"Dùng diazepam an thần",
+"Tháo hết dịch cổ trướng một lần"
+],
+"a": 0,
+"ex": "Đây là tiền hôn mê gan. Điều trị: loại bỏ yếu tố khởi phát, lactulose (nhuận tràng, giảm hấp thu NH3), kháng sinh đường ruột như neomycin, hạn chế đạm.",
+"oe": [
+"Đúng.",
+"Sai: tăng đạm làm tăng NH3.",
+"Sai: an thần là yếu tố gây hôn mê gan.",
+"Sai: tháo nhiều dịch một lần cũng làm nặng hôn mê gan."
+],
+"kt": "Hôn mê gan: lactulose + neomycin + giảm đạm, tránh an thần.",
+"src": "Xơ gan – Điều trị hôn mê gan",
+"tg": [
+"hôn mê gan",
+"điều trị"
+]
+},
+{
+"id": "XG-07",
+"d": "xg",
+"lo": "Phân tích các biện pháp điều trị xơ gan",
+"lv": "VD",
+"t": "combo",
+"q": "Điều trị cổ trướng ở bệnh nhân xơ gan, những biện pháp nào đúng?",
+"st": [
+"Ăn nhạt, hạn chế muối",
+"Dùng spironolacton, có thể phối hợp lợi tiểu quai",
+"Truyền albumin khi albumin máu thấp (<25 g/L)",
+"Chọc tháo dịch càng nhiều càng tốt trong một lần để bệnh nhân dễ thở"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Điều trị cổ trướng: ăn nhạt, lợi tiểu (spironolacton ± furosemid), truyền albumin khi albumin máu thấp, chọc tháo khi cổ trướng căng, mỗi lần dưới 3 lít để tránh rối loạn huyết động và hôn mê gan.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: mỗi lần chọc tháo không quá 3 lít."
+],
+"kt": "Cổ trướng: nhạt + spironolacton ± furosemid + albumin; chọc tháo <3 L/lần.",
+"src": "Xơ gan – Điều trị cổ trướng",
+"tg": [
+"cổ trướng",
+"điều trị"
+]
+},
+{
+"id": "XG-08",
+"d": "xg",
+"lo": "Phân tích các biện pháp điều trị xơ gan",
+"lv": "VD",
+"t": "mcq",
+"q": "Bệnh nhân xơ gan đã từng nội soi phát hiện giãn tĩnh mạch thực quản, chưa chảy máu. Thuốc dự phòng chảy máu phù hợp là:",
+"o": [
+"Propranolol (chẹn beta không chọn lọc)",
+"Metoprolol (chẹn beta chọn lọc β1)",
+"Aspirin",
+"Ibuprofen"
+],
+"a": 0,
+"ex": "Dự phòng vỡ giãn TM thực quản dùng chẹn beta không chọn lọc như propranolol để giảm áp lực TM cửa. NSAID và aspirin phải tránh vì gây chảy máu, độc gan, thận.",
+"oe": [
+"Đúng.",
+"Sai: cần chẹn beta không chọn lọc.",
+"Sai: tăng nguy cơ chảy máu.",
+"Sai: NSAID phải tránh ở bệnh nhân xơ gan."
+],
+"kt": "Giãn TMTQ: propranolol dự phòng; tránh NSAID, aspirin.",
+"src": "Xơ gan – Điều trị xuất huyết do giãn TMTQ",
+"tg": [
+"giãn tĩnh mạch thực quản",
+"dự phòng"
+]
+},
+{
+"id": "XG-09",
+"d": "xg",
+"lo": "Phân tích các biện pháp điều trị xơ gan",
+"lv": "VDC",
+"t": "mcq",
+"q": "Bệnh nhân xơ gan nôn ra máu đỏ tươi số lượng lớn, nghi vỡ giãn tĩnh mạch thực quản. Biện pháp nào phù hợp trong xử trí cấp?",
+"o": [
+"Hồi sức, dùng somatostatin hoặc vasopressin, nội soi thắt hoặc tiêm xơ búi giãn",
+"Uống propranolol liều cao rồi theo dõi tại nhà",
+"Truyền nhanh nhiều dịch muối, dùng lợi tiểu",
+"Dùng PPI đường uống, ăn bình thường"
+],
+"a": 0,
+"ex": "Chảy máu do vỡ giãn TM thực quản: hồi sức, thuốc giảm áp lực TM cửa (somatostatin, vasopressin), cầm máu qua nội soi (thắt vòng hoặc tiêm xơ). Propranolol dùng để dự phòng, không phải cầm máu cấp.",
+"oe": [
+"Đúng.",
+"Sai: propranolol để dự phòng, không cầm máu cấp.",
+"Sai: lợi tiểu không phù hợp khi đang mất máu.",
+"Sai: PPI không cầm được chảy máu giãn TM."
+],
+"kt": "Vỡ giãn TMTQ: somatostatin/vasopressin + nội soi thắt/tiêm xơ.",
+"src": "Xơ gan – Điều trị xuất huyết do giãn TMTQ",
+"tg": [
+"xuất huyết tiêu hóa",
+"cấp cứu"
+]
+},
+{
+"id": "XG-10",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VD",
+"t": "tf",
+"q": "Hội chứng gan – thận là suy thận chức năng do giảm tưới máu thận ở bệnh nhân bệnh gan tiến triển; có thể khởi phát khi dùng lợi tiểu quá mạnh trong điều trị cổ trướng.",
+"a": true,
+"ex": "Tài liệu: hội chứng gan – thận do giảm tưới máu thận khi tổn thương gan nặng; trên lâm sàng có thể do giảm thể tích tuần hoàn quá nhanh khi dùng lợi tiểu điều trị cổ trướng. Tiên lượng kém trừ khi chức năng gan cải thiện hoặc ghép gan.",
+"kt": "Lợi tiểu quá tay ở xơ gan có thể gây hội chứng gan – thận.",
+"src": "Xơ gan – Biến chứng hội chứng gan – thận",
+"tg": [
+"biến chứng",
+"thận"
+]
+},
+{
+"id": "XG-11",
+"d": "xg",
+"lo": "Phân tích các biện pháp điều trị xơ gan",
+"lv": "VD",
+"t": "tf",
+"q": "Bệnh nhân xơ gan bị đau khớp có thể dùng NSAID như ibuprofen một cách an toàn vì thuốc không chuyển hóa qua gan.",
+"a": false,
+"fix": "Bệnh nhân xơ gan phải tránh NSAID (và các thuốc độc gan như isoniazid, erythromycin, ketoconazol) vì nguy cơ xuất huyết tiêu hóa, suy thận và làm nặng bệnh gan.",
+"ex": "Tài liệu: tránh các thuốc độc với gan ở bệnh nhân xơ gan, gồm NSAID, isoniazid, erythromycin, ketoconazol.",
+"kt": "Xơ gan: tránh NSAID và thuốc độc gan.",
+"src": "Xơ gan – Điều trị, các thuốc cần tránh",
+"tg": [
+"thuốc cần tránh"
+]
+},
+{
+"id": "XG-12",
+"d": "xg",
+"lo": "Phân tích các triệu chứng lâm sàng và các biến chứng của xơ gan",
+"lv": "VDC",
+"t": "mcq",
+"q": "Bệnh nhân xơ gan do HBV đã 10 năm, gần đây gầy sút nhanh, đau tức hạ sườn phải, gan to cứng, có nhân. Xét nghiệm nên làm để định hướng biến chứng là:",
+"o": [
+"Định lượng αFP và chụp CT/MRI gan",
+"Test thở urê",
+"Chọc dịch não tủy",
+"Định lượng amylase máu"
+],
+"a": 0,
+"ex": "Xơ gan ung thư hóa: 70–80% ung thư gan xảy ra trên nền xơ gan. Chẩn đoán bằng tăng αFP và phát hiện khối bất thường trên CT hoặc MRI.",
+"oe": [
+"Đúng.",
+"Sai: test thở urê dùng tìm H. pylori.",
+"Sai: không liên quan.",
+"Sai: dùng cho viêm tụy."
+],
+"kt": "Xơ gan nghi ung thư hóa: αFP + CT/MRI.",
+"src": "Xơ gan – Biến chứng ung thư hóa",
+"tg": [
+"ung thư gan",
+"biến chứng"
+]
+},
+{
+"id": "TA-01",
+"d": "ta",
+"lo": "Trình bày nguyên nhân bệnh tả",
+"lv": "VD",
+"t": "combo",
+"q": "Về tác nhân và dịch tễ bệnh tả, những nhận định nào đúng?",
+"st": [
+"Tác nhân là Vibrio cholerae, trực khuẩn Gram âm hình dấu phẩy, di động nhờ một lông",
+"Vi khuẩn bị diệt trong môi trường acid và nhiệt độ cao, phát triển mạnh trong môi trường kiềm",
+"Nguồn bệnh là người bệnh và người lành mang khuẩn",
+"Bệnh lây qua đường hô hấp"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và III",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Vibrio cholerae: Gram âm, hình dấu phẩy, có lông, không sinh nha bào; chết trong acid và nhiệt độ cao, phát triển ở môi trường kiềm. Nguồn bệnh: người bệnh và người lành mang khuẩn. Lây qua đường tiêu hóa (nước, thức ăn, ruồi).",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: tả lây qua đường tiêu hóa."
+],
+"kt": "Tả: phẩy khuẩn Gram âm, ưa kiềm, lây đường tiêu hóa, nguồn bệnh gồm cả người lành mang khuẩn.",
+"src": "Bệnh tả – Nguyên nhân, dịch tễ",
+"tg": [
+"nguyên nhân",
+"dịch tễ"
+]
+},
+{
+"id": "TA-02",
+"d": "ta",
+"lo": "Trình bày nguyên nhân bệnh tả",
+"lv": "VD",
+"t": "tf",
+"q": "Người đã mắc tả do V. cholerae O1 sẽ có miễn dịch chéo bảo vệ chống lại chủng O139.",
+"a": false,
+"fix": "Không có miễn dịch chéo giữa chủng O1 và O139; người đã mắc O1 vẫn có thể mắc tả do O139.",
+"ex": "Đề cương: miễn dịch sau mắc tả gồm IgM trong máu, IgA ở niêm mạc ruột, tương đối bền, nhưng không có miễn dịch chéo giữa chủng O1 và O139.",
+"kt": "O1 và O139 không miễn dịch chéo.",
+"src": "Bệnh tả – Tính miễn dịch",
+"tg": [
+"miễn dịch"
+]
+},
+{
+"id": "TA-03",
+"d": "ta",
+"lo": "Phân tích triệu chứng của bệnh tả",
+"lv": "VD",
+"t": "mcq",
+"q": "Trong vùng đang có dịch, bệnh nhân đột ngột đi ngoài phân toàn nước như nước vo gạo, mùi tanh, hơn 30 lần/ngày, nôn dễ dàng; không đau bụng, không mót rặn, không sốt. Chẩn đoán phù hợp nhất là:",
+"o": [
+"Bệnh tả",
+"Lỵ trực khuẩn",
+"Ngộ độc thức ăn do tụ cầu",
+"Viêm đại tràng mạn"
+],
+"a": 0,
+"ex": "Tả điển hình: tiêu chảy dữ dội, phân như nước vo gạo, mùi tanh, đi dễ dàng, số lượng nhiều; nôn dễ dàng giống dịch phân; không đau bụng, không mót rặn, không sốt hoặc sốt nhẹ.",
+"oe": [
+"Đúng.",
+"Sai: lỵ có đau quặn, mót rặn, phân nhầy máu, sốt.",
+"Sai: ngộ độc tụ cầu thường đau bụng, nôn là chính, không đi ngoài vài chục lần phân nước vo gạo.",
+"Sai: diễn biến mạn tính, không cấp như vậy."
+],
+"kt": "Phân nước vo gạo + không đau, không mót rặn, không sốt = tả.",
+"src": "Bệnh tả – Thời kỳ toàn phát",
+"tg": [
+"lâm sàng"
+]
+},
+{
+"id": "TA-04",
+"d": "ta",
+"lo": "Phân tích triệu chứng của bệnh tả",
+"lv": "VD",
+"t": "combo",
+"q": "Hậu quả của tiêu chảy và nôn trong bệnh tả gồm những gì?",
+"st": [
+"Hội chứng mất nước – điện giải",
+"Tiền sốc hoặc sốc: đầu chi lạnh, mạch nhanh khó bắt, huyết áp tụt, thiểu niệu",
+"Chuột rút do giảm K+ và toan máu",
+"Thiếu máu do mất máu qua phân"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Tả gây mất nước – điện giải nhanh, dẫn tới tiền sốc/sốc và chuột rút (giảm K+, toan chuyển hóa). Phân tả không có máu; xét nghiệm thấy máu cô đặc (tăng hồng cầu, hematocrit), không phải thiếu máu.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: phân không có máu, máu cô đặc chứ không thiếu máu."
+],
+"kt": "Tả giết người qua mất nước – điện giải và sốc, không phải qua mất máu.",
+"src": "Bệnh tả – Hậu quả; Cận lâm sàng",
+"tg": [
+"biến chứng",
+"mất nước"
+]
+},
+{
+"id": "TA-05",
+"d": "ta",
+"lo": "Phân tích triệu chứng của bệnh tả",
+"lv": "VD",
+"t": "mcq",
+"q": "Kết quả cận lâm sàng nào phù hợp với bệnh nhân tả mất nước nặng?",
+"o": [
+"Hematocrit tăng, K+ máu giảm, giảm dự trữ kiềm",
+"Hematocrit giảm, K+ máu tăng, kiềm chuyển hóa",
+"Soi phân thấy nhiều hồng cầu, bạch cầu",
+"Cấy máu dương tính với V. cholerae là tiêu chuẩn chẩn đoán"
+],
+"a": 0,
+"ex": "Cận lâm sàng tả: soi phân thấy phẩy khuẩn di động nhanh; cấy phân dương tính; máu cô đặc (tăng HC, BC, hematocrit); giảm K+, giảm dự trữ kiềm (toan chuyển hóa).",
+"oe": [
+"Đúng.",
+"Sai: ngược với thực tế (máu cô đặc, toan, hạ K+).",
+"Sai: phân tả không có hồng cầu, bạch cầu như lỵ.",
+"Sai: chẩn đoán bằng cấy phân, không phải cấy máu."
+],
+"kt": "Tả: máu cô đặc, hạ K+, toan chuyển hóa; chẩn đoán bằng soi và cấy phân.",
+"src": "Bệnh tả – Cận lâm sàng",
+"tg": [
+"cận lâm sàng"
+]
+},
+{
+"id": "TA-06",
+"d": "ta",
+"lo": "Phân tích biện pháp điều trị và dự phòng bệnh tả",
+"lv": "VDC",
+"t": "mcq",
+"q": "Trẻ 2 tuổi nặng 12 kg mắc tả thể điển hình, mất nước nặng. Theo đề cương, lượng và tốc độ truyền dịch ban đầu là:",
+"o": [
+"Ringer lactat 1200 ml trong 3 giờ, kết hợp uống ORS 5 ml/kg/giờ khi uống được",
+"Ringer lactat 1200 ml trong 6 giờ",
+"Glucose 5% 1200 ml trong 3 giờ",
+"Ringer lactat 600 ml trong 3 giờ"
+],
+"a": 0,
+"ex": "Tốc độ truyền: trẻ dưới 1 tuổi 100 ml/kg trong 6 giờ; trẻ từ 1 tuổi trở lên 100 ml/kg trong 3 giờ. Trẻ 12 kg cần 1200 ml trong 3 giờ, dùng Ringer lactat (gần giống huyết tương), kết hợp ORS 5 ml/kg/giờ.",
+"oe": [
+"Đúng.",
+"Sai: 6 giờ dành cho trẻ dưới 1 tuổi.",
+"Sai: glucose 5% không bù điện giải.",
+"Sai: thiếu một nửa lượng dịch."
+],
+"kt": "Tả nặng: Ringer lactat 100 ml/kg; <1 tuổi trong 6 giờ, ≥1 tuổi trong 3 giờ.",
+"src": "Bệnh tả – Điều trị thể điển hình",
+"tg": [
+"bù dịch",
+"tính liều"
+]
+},
+{
+"id": "TA-07",
+"d": "ta",
+"lo": "Phân tích biện pháp điều trị và dự phòng bệnh tả",
+"lv": "VD",
+"t": "tf",
+"q": "Trong điều trị bệnh tả nên dùng thuốc cầm tiêu chảy như loperamid để giảm mất nước.",
+"a": false,
+"fix": "Không dùng thuốc cầm nôn, cầm tiêu chảy trong bệnh tả; nguyên tắc là bù nước – điện giải nhanh và dùng kháng sinh diệt vi khuẩn.",
+"ex": "Nguyên tắc điều trị tả: điều trị sớm, tại chỗ, cách ly; bù nước – điện giải nhanh theo mức độ; dùng kháng sinh; không dùng thuốc cầm nôn, cầm tiêu chảy; mọi bệnh nhân tiêu chảy cấp trong vùng dịch xử lý như tả.",
+"kt": "Tả: bù dịch + kháng sinh, KHÔNG cầm tiêu chảy.",
+"src": "Bệnh tả – Nguyên tắc điều trị",
+"tg": [
+"nguyên tắc điều trị"
+]
+},
+{
+"id": "TA-08",
+"d": "ta",
+"lo": "Phân tích biện pháp điều trị và dự phòng bệnh tả",
+"lv": "VD",
+"t": "mcq",
+"q": "Phụ nữ có thai 28 tuần mắc tả, đã được bù dịch. Theo tài liệu, kháng sinh nào phù hợp?",
+"o": [
+"Azithromycin đường uống",
+"Doxycyclin đường uống",
+"Tetracyclin đường uống",
+"Không dùng kháng sinh, thay bằng loperamid"
+],
+"a": 0,
+"ex": "Kháng sinh điều trị tả: ciprofloxacin, doxycyclin hoặc tetracyclin, cotrimoxazol hoặc azithromycin, dùng đường uống. Doxycyclin và tetracyclin không dùng cho phụ nữ có thai và trẻ dưới 8 tuổi, nên azithromycin là lựa chọn phù hợp.",
+"oe": [
+"Đúng.",
+"Sai: chống chỉ định ở phụ nữ có thai.",
+"Sai: chống chỉ định ở phụ nữ có thai.",
+"Sai: tả cần kháng sinh và không dùng thuốc cầm tiêu chảy."
+],
+"kt": "Tả ở thai phụ, trẻ <8 tuổi: tránh doxycyclin/tetracyclin.",
+"src": "Bệnh tả – Kháng sinh",
+"tg": [
+"kháng sinh",
+"thai kỳ"
+]
+},
+{
+"id": "TA-09",
+"d": "ta",
+"lo": "Phân tích biện pháp điều trị và dự phòng bệnh tả",
+"lv": "VD",
+"t": "combo",
+"q": "Biện pháp dự phòng bệnh tả trong cộng đồng gồm những gì?",
+"st": [
+"Cung cấp nước sạch và an toàn",
+"Xử lý hợp vệ sinh chất thải của người",
+"Bảo đảm vệ sinh an toàn thực phẩm, giáo dục y tế cộng đồng",
+"Uống vaccine tả (mORCVAX)"
+],
+"o": [
+"I, II, III và IV",
+"I, II và III",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Dự phòng không đặc hiệu: vệ sinh môi trường, an toàn thực phẩm, nước sạch, xử lý chất thải, giáo dục y tế. Dự phòng đặc hiệu: vaccine tả uống mORCVAX.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Đúng: dự phòng đặc hiệu."
+],
+"kt": "Phòng tả: nước sạch, xử lý phân, ATTP, giáo dục và vaccine uống.",
+"src": "Bệnh tả – Dự phòng",
+"tg": [
+"dự phòng"
+]
+},
+{
+"id": "TB-01",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "mcq",
+"q": "Nhân viên văn phòng 30 tuổi ngồi nhiều, ít ăn rau, uống ít nước, hay nhịn đại tiện vì bận; đi ngoài 3–4 ngày/lần, phân cứng. Không sút cân, không có máu trong phân. Nguyên nhân phù hợp nhất là:",
+"o": [
+"Táo bón chức năng mạn tính do ăn uống và thói quen",
+"Táo bón do khối u đại trực tràng",
+"Táo bón do tổn thương tủy sống",
+"Táo bón do thuốc phiện"
+],
+"a": 0,
+"ex": "Táo bón chức năng mạn tính: ăn ít rau, uống ít nước, ngồi nhiều ít vận động, không đại tiện đúng giờ làm rối loạn phản xạ mót rặn. Không có dấu hiệu báo động gợi ý tổn thương thực thể.",
+"oe": [
+"Đúng.",
+"Sai: không có sút cân, máu trong phân hay dấu hiệu gợi ý u.",
+"Sai: không có biểu hiện thần kinh.",
+"Sai: không dùng thuốc."
+],
+"kt": "Táo bón chức năng: chế độ ăn, ít vận động, nhịn đại tiện.",
+"src": "Táo bón – Nguyên nhân",
+"tg": [
+"nguyên nhân"
+]
+},
+{
+"id": "TB-02",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "combo",
+"q": "Thuốc nào có thể gây táo bón do giảm nhu động ruột hoặc làm phân khô?",
+"st": [
+"Thuốc phiện (opioid)",
+"Thuốc có chứa sắt",
+"Thuốc an thần",
+"Lactulose"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Đề cương: một số thuốc làm giảm nhu động ruột hoặc làm phân khô như thuốc phiện, tanin, thuốc có sắt, thuốc an thần. Lactulose là thuốc nhuận tràng thẩm thấu.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: lactulose dùng để điều trị táo bón."
+],
+"kt": "Hỏi thuốc đang dùng khi khám táo bón: opioid, sắt, an thần.",
+"src": "Táo bón – Nguyên nhân do thuốc",
+"tg": [
+"thuốc",
+"nguyên nhân"
+]
+},
+{
+"id": "TB-03",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "tf",
+"q": "Mọi trường hợp táo bón, dù do nguyên nhân nào, đều nên bắt đầu bằng thay đổi lối sống và chế độ ăn; chỉ dùng thuốc khi các biện pháp này không đỡ.",
+"a": true,
+"ex": "Đề cương: điều trị táo bón thường bắt đầu bằng thay đổi lối sống và chế độ ăn (nhiều chất xơ, uống ít nhất 1,5 lít nước/ngày, vận động, tập đi ngoài đúng giờ); khi không đỡ mới dùng thuốc, kèm điều trị đặc hiệu theo nguyên nhân.",
+"kt": "Táo bón: lối sống trước, thuốc sau.",
+"src": "Táo bón – Điều trị",
+"tg": [
+"điều trị",
+"lối sống"
+]
+},
+{
+"id": "TB-04",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "mcq",
+"q": "Lactulose, sorbitol và magie sulfat thuộc nhóm thuốc nhuận tràng nào và cơ chế tác dụng là gì?",
+"o": [
+"Nhuận tràng thẩm thấu; kéo nước từ thành ruột vào lòng ruột",
+"Nhuận tràng kích thích; kích thích niêm mạc đại tràng tăng co bóp",
+"Làm trơn; bôi trơn bề mặt phân",
+"Tăng khối lượng phân; ngấm nước và nở ra"
+],
+"a": 0,
+"ex": "Nhuận tràng thẩm thấu (muối Mg, sorbitol, lactulose, PEG) kéo nước vào lòng ruột. Nhuận tràng kích thích chiết từ thực vật; làm trơn là vaselin, parafin; tăng khối lượng là psyllium, methylcellulose.",
+"oe": [
+"Đúng.",
+"Sai: đó là nhóm kích thích.",
+"Sai: đó là vaselin, parafin.",
+"Sai: đó là nhóm chất xơ."
+],
+"kt": "Lactulose, sorbitol, Mg sulfat, PEG = thẩm thấu.",
+"src": "Táo bón – Thuốc điều trị",
+"tg": [
+"thuốc nhuận tràng"
+]
+},
+{
+"id": "TB-05",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VDC",
+"t": "mcq",
+"q": "Bệnh nhân táo bón muốn dùng chất xơ tăng khối lượng phân nhưng trước đây dùng psyllium bị đầy hơi, chướng bụng nhiều. Lựa chọn phù hợp hơn và lưu ý khi dùng là:",
+"o": [
+"Methylcellulose; uống đủ nước, không quá 20 g/ngày",
+"Psyllium liều gấp đôi; uống ít nước",
+"Lactulose liều cao; vì không gây chướng hơi",
+"Ngừng mọi chất xơ, chỉ dùng parafin kéo dài"
+],
+"a": 0,
+"ex": "Psyllium là chất xơ tự nhiên, bị vi khuẩn ruột lên men nên gây đầy hơi. Methylcellulose (bán tổng hợp) và polycarbophil (tổng hợp) không bị vi khuẩn phân hủy nên ít chướng hơi. Nhóm chất xơ cần uống nhiều nước để tránh tắc ruột, tối đa 20 g/ngày.",
+"oe": [
+"Đúng.",
+"Sai: tăng liều làm nặng chướng hơi; uống ít nước dễ tắc ruột.",
+"Sai: lactulose là đường bị vi khuẩn lên men, cũng gây trướng hơi.",
+"Sai: không phải lựa chọn hợp lý lâu dài."
+],
+"kt": "Chướng hơi với psyllium → đổi methylcellulose/polycarbophil; luôn uống đủ nước.",
+"src": "Táo bón – Nhóm tăng khối lượng phân",
+"tg": [
+"chất xơ",
+"tác dụng phụ"
+]
+},
+{
+"id": "TB-06",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "tf",
+"q": "Táo bón do nguyên nhân ở trực tràng nên ưu tiên dùng thuốc đường uống, còn nguyên nhân ở đại tràng nên dùng thuốc qua đường hậu môn – trực tràng.",
+"a": false,
+"fix": "Ngược lại: nguyên nhân ở trực tràng thì dùng thuốc qua đường hậu môn – trực tràng; nguyên nhân ở đại tràng thì dùng thuốc đường uống.",
+"ex": "Đề cương: nếu nguyên nhân do trực tràng thì dùng thuốc qua đường hậu môn – trực tràng; nếu do đại tràng thì dùng đường uống.",
+"kt": "Trực tràng → đặt hậu môn; đại tràng → uống.",
+"src": "Táo bón – Thuốc điều trị, đường dùng",
+"tg": [
+"đường dùng thuốc"
+]
+},
+{
+"id": "TB-07",
+"d": "tb",
+"lo": "Phân tích nguyên nhân và cách xử trí táo bón",
+"lv": "VD",
+"t": "combo",
+"q": "Táo bón kéo dài có thể gây những biến chứng nào?",
+"st": [
+"Trĩ",
+"Nứt kẽ hậu môn",
+"Sa trực tràng",
+"Thủng dạ dày"
+],
+"o": [
+"I, II và III",
+"I, II, III và IV",
+"I và II",
+"II, III và IV"
+],
+"a": 0,
+"ex": "Đề cương: biến chứng của táo bón gồm trĩ, nứt kẽ hậu môn, sa trực tràng. Thủng dạ dày là biến chứng của loét dạ dày – tá tràng.",
+"oe": [
+"Đúng.",
+"Đúng.",
+"Đúng.",
+"Sai: không phải biến chứng của táo bón."
+],
+"kt": "Táo bón kéo dài → trĩ, nứt hậu môn, sa trực tràng.",
+"src": "Táo bón – Biến chứng",
+"tg": [
+"biến chứng"
+]
+}
+]
