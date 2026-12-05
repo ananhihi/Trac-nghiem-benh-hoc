@@ -413,6 +413,7 @@ body.dark .cstreak{background:#2a2245}
 body.dark .lvchip,body.dark .gchip{background:var(--card)}
 body.dark img{opacity:.9}
 @media (max-width:760px){body.dark nav.tabs{background:var(--card);border-color:var(--line)}}
+.eyebar{gap:10px;flex-wrap:wrap}.eyetog{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:650;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -745,15 +746,16 @@ function renderP(){
   const n=P.ids.length,doneN=Object.values(P.st).filter(s=>s.done).length,okN=Object.values(P.st).filter(s=>s.ok).length;
   const v=$('#v-prac');
   v.innerHTML=`<div class="ptop"><button class="btn sm" data-a="back">← Thư viện</button><span class="ttl">${esc(P.title)}</span><span class="sp"></span><span class="cstreak ${st.done&&st.ok&&st.fresh?'hot':''}" title="Số câu đúng liên tiếp">⚡ ${S.cs||0}</span><span class="muted" style="font-size:13px">Phiên này: ${doneN} làm · ${okN} đúng</span></div>
+  <div class="ptop eyebar"><label class="eyetog"><input type="checkbox" data-a="eye" ${hidA()?'':'checked'}> 👁 Xem đáp án ngay khi chọn</label>${hidA()?`<span class="muted" style="font-size:12.5px">Đang ẩn đáp án: làm hết rồi bấm Chấm điểm${S.cfg.autoNext?' · tự chuyển câu khi chọn':''}</span><span class="sp"></span><button class="btn sm pri" data-a="finish">✅ Chấm điểm (${Object.values(P.st).filter(x=>x.pend&&!x.done).length} câu đã chọn)</button>`:''}</div>
   <div class="ptop"><span><b>Câu ${P.pos+1}</b>/${n}</span><div class="pbar"><i style="width:${(P.pos+1)/n*100}%"></i></div><button class="btn sm" data-a="grid">▦ Bảng câu</button></div>
   <div class="pwrap"><div><div class="card qcard" style="--gc:${GC[q.g]}">
     <div class="row" style="align-items:flex-start"><div style="flex:1">${qHead(q)}</div><button class="star ${S.bm[q.id]?'on':''}" data-a="bm" title="Đánh dấu (B)">★</button></div>
-    ${q.t==='multi'&&!st.done?'<div class="muted" style="font-size:13.5px;margin:-4px 0 8px">Chọn <b>tất cả</b> đáp án đúng rồi bấm <b>Kiểm tra</b>.</div>':''}
+    ${q.t==='multi'&&!st.done?'<div class="muted" style="font-size:13.5px;margin:-4px 0 8px">Chọn <b>tất cả</b> đáp án đúng rồi bấm <b>'+(hidA()?'Xác nhận':'Kiểm tra')+'</b>.</div>':''}
     ${q.t==='short'?'':`<div class="opts">${optHTML(q,st,'prac')}</div>`}
     ${!st.done&&q.h?(st.showH?`<div class="hintbox">💡 ${fmt(q.h)}</div>`:`<div style="margin-top:10px"><button class="btn sm ghost" data-a="hint">💡 Xem gợi ý (H)</button></div>`):''}
     ${st.done?explHTML(q,st):''}
     <div class="pnav"><button class="btn" data-a="prev" ${P.pos?'':'disabled'}>← Trước</button>
-      ${!st.done&&q.t==='multi'?`<button class="btn pri" data-a="check" ${st.sel.length?'':'disabled'}>Kiểm tra</button>`:''}
+      ${!st.done&&q.t==='multi'?`<button class="btn pri" data-a="check" ${st.sel.length?'':'disabled'}>${hidA()?'Xác nhận':'Kiểm tra'}</button>`:''}
       ${!st.done&&q.t==='short'?`<button class="btn pri" data-a="reveal">Xem đáp án</button>`:''}
       ${st.done&&q.t==='short'&&st.self==null?`<button class="btn ok" data-a="selfok">Mình trả lời đúng</button><button class="btn" data-a="selfbad">Mình trả lời sai</button>`:''}
       ${!st.done&&q.t!=='multi'&&q.t!=='short'?`<button class="btn ghost" data-a="skip">Bỏ qua</button>`:''}
@@ -767,11 +769,11 @@ function renderP(){
   </aside></div>`;
   const cur=v.querySelector('.grid .cur');if(cur)cur.scrollIntoView({block:'nearest'});
 }
-function grade(q,st){
+function grade(q,st,silent){
   st.done=true;st.fresh=1;setTimeout(()=>st.fresh=0,600);
   st.ok=q.a.length===st.sel.length&&q.a.every(i=>st.sel.includes(i));
   record(q.id,st.ok);
-  beep(st.ok);if(S.cfg&&S.cfg.autoNext&&st.ok&&P){const pos=P.pos;setTimeout(()=>{if(P&&P.pos===pos&&view==='prac'&&!document.querySelector('.modal')&&pos<P.ids.length-1)go(pos+1)},1000)}
+  st.pend=false;if(!silent)beep(st.ok);
 }
 const dkey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 function dayStreak(){const days=S.days||{};let n=0;const d=new Date();if(!days[dkey(d)])d.setDate(d.getDate()-1);while(days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
@@ -782,7 +784,11 @@ function record(id,ok){const a=S.ans[id]||{n:0};a.n++;a.ok=ok?1:0;a.t=Date.now()
   if(S.days[k]===1&&ds>1)toast(`🔥 Chuỗi ${ds} ngày học liên tiếp!`);
   if(S.cfg&&S.cfg.goal&&S.days[k]===S.cfg.goal)toast(`🎯 Đạt mục tiêu ${S.cfg.goal} câu hôm nay!`);
   save()}
+const hidA=()=>S.cfg&&S.cfg.showAns===false;
+function gradePending(){if(!P)return 0;let n=0;for(const id in P.st){const st=P.st[id];if(st.pend&&!st.done&&st.sel&&st.sel.length){grade(byId[id],st,true);n++}}return n}
+function autoGo(){if(!S.cfg.autoNext||!P)return;const pos=P.pos;setTimeout(()=>{if(P&&P.pos===pos&&view==='prac'&&!document.querySelector('.modal')&&pos<P.ids.length-1)go(pos+1)},350)}
 function finishP(){
+  gradePending();
   const ds=Object.values(P.st).filter(s=>s.done),ok=ds.filter(s=>s.ok).length;
   const m=document.createElement('div');m.className='modal';
   m.innerHTML=`<div class="card"><h3>🎉 Xong phiên luyện tập</h3><p>Bạn đã làm <b>${ds.length}</b>/${P.ids.length} câu, đúng <b>${ok}</b> câu${ds.length?` (${Math.round(ok/ds.length*100)}%)`:''}.</p>
@@ -795,7 +801,8 @@ $('#v-prac').onclick=e=>{
   const q=byId[P.ids[P.pos]],st=P.st[q.id];
   const o=e.target.closest('[data-o]');
   if(o&&!st.done){const i=+o.dataset.o;
-    if(q.t==='multi'){const k=st.sel.indexOf(i);k<0?st.sel.push(i):st.sel.splice(k,1);renderP()}
+    if(q.t==='multi'){const k=st.sel.indexOf(i);k<0?st.sel.push(i):st.sel.splice(k,1);if(hidA())st.pend=st.sel.length>0;renderP()}
+    else if(hidA()){st.sel=[i];st.pend=true;renderP();autoGo()}
     else{st.sel=[i];grade(q,st);renderP()}return}
   const j=e.target.closest('[data-j]');if(j){go(+j.dataset.j);$('#side')?.classList.remove('show');return}
   const a=e.target.closest('[data-a]')?.dataset.a;if(!a)return;
@@ -803,7 +810,9 @@ $('#v-prac').onclick=e=>{
   if(a==='prev')go(P.pos-1);
   if(a==='next'){if(P.pos<P.ids.length-1)go(P.pos+1);else finishP()}
   if(a==='skip')go(P.pos+1);
-  if(a==='check'){grade(q,st);renderP()}
+  if(a==='check'){if(hidA()){st.pend=true;renderP();autoGo()}else{grade(q,st);renderP()}}
+  if(a==='eye'){S.cfg.showAns=!e.target.checked?false:true;if(S.cfg.showAns)gradePending();save();renderP()}
+  if(a==='finish')finishP();
   if(a==='hint'){st.showH=1;renderP()}
   if(a==='reveal'){st.done=true;renderP()}
   if(a==='selfok'||a==='selfbad'){st.self=a==='selfok';st.ok=st.self;record(q.id,st.ok);beep(st.ok);renderP()}
@@ -895,7 +904,7 @@ $('#v-exam').onclick=e=>{
   if(E.done&&E.showRes)return examResClick(e);
   if(E.done)return;
   const q=byId[E.ids[E.pos]];
-  const o=e.target.closest('[data-o]');if(o){const i=+o.dataset.o;let s=E.sel[q.id]||[];if(q.t==='multi'){s=s.includes(i)?s.filter(x=>x!==i):[...s,i]}else s=s[0]===i?[]:[i];E.sel[q.id]=s;esave();renderExamRun();return}
+  const o=e.target.closest('[data-o]');if(o){const i=+o.dataset.o;let s=E.sel[q.id]||[];if(q.t==='multi'){s=s.includes(i)?s.filter(x=>x!==i):[...s,i]}else s=s[0]===i?[]:[i];E.sel[q.id]=s;esave();renderExamRun();if(S.cfg.autoNext&&q.t!=='multi'&&s.length&&E.pos<E.ids.length-1){const pos=E.pos;setTimeout(()=>{if(E&&!E.done&&E.pos===pos&&view==='exam')egoto(pos+1)},350)}return}
   const j=e.target.closest('[data-j]');if(j){egoto(+j.dataset.j);$('#side')?.classList.remove('show');return}
   const a=e.target.closest('[data-a]')?.dataset.a;
   if(a==='prev')egoto(E.pos-1);if(a==='next')egoto(E.pos+1);
@@ -1164,7 +1173,7 @@ function syncBox(){
 }
 
 /* ---------- CÀI ĐẶT ---------- */
-const CFG0={theme:'light',fs:'m',autoNext:false,sound:false,fcOpts:true,fcAuto:true,goal:0};
+const CFG0={theme:'light',fs:'m',showAns:true,autoNext:false,sound:false,fcOpts:true,fcAuto:true,goal:0};
 S.cfg=Object.assign({},CFG0,S.cfg||{});
 const mqDark=matchMedia('(prefers-color-scheme: dark)');
 function applyCfg(){const c=S.cfg;document.body.classList.toggle('dark',c.theme==='dark'||(c.theme==='auto'&&mqDark.matches));
@@ -1187,7 +1196,8 @@ function cfgBox(){
     <h4>Luyện tập &amp; Thi thử</h4>
     ${row('Trộn thứ tự câu','Đảo thứ tự câu khi bắt đầu luyện tập.',sw('shuf',S.shuf))}
     ${row('Trộn đáp án','Đảo vị trí A/B/C/D (câu Đúng/Sai giữ nguyên).',sw('shufO',SHO))}
-    ${row('Tự chuyển câu khi đúng','Trả lời đúng thì tự sang câu tiếp sau 1 giây.',sw('autoNext',S.cfg.autoNext))}
+    ${row('Xem đáp án ngay khi luyện tập','Bật: chọn xong hiện đúng/sai và giải thích. Tắt: làm như đề thi, cuối bài bấm Chấm điểm.',sw('showAns',S.cfg.showAns!==false))}
+    ${row('Tự chuyển câu khi chọn đáp án','Chỉ khi không xem đáp án: làm Thi thử, hoặc Luyện tập đã tắt “Xem đáp án ngay”.',sw('autoNext',S.cfg.autoNext))}
     ${row('Âm thanh đúng / sai','Phát tiếng “ting” khi đúng, tiếng trầm khi sai.',sw('sound',S.cfg.sound))}
     ${row('Mục tiêu mỗi ngày','Số câu muốn làm mỗi ngày (0 = không đặt). Hiện ở thẻ 🔥.',`<input type="number" class="cfgnum" id="cfgGoal" min="0" max="500" step="5" value="${S.cfg.goal||0}">`)}
     <h4>Flashcard</h4>
@@ -1205,7 +1215,7 @@ function cfgBox(){
       if(k==='shuf'){S.shuf=!S.shuf;$('#optShuf').checked=S.shuf}
       else if(k==='shufO'){SHO=S.shufO=!SHO;$('#optShufO').checked=SHO}
       else S.cfg[k]=!S.cfg[k];
-      if(k==='sound'&&S.cfg.sound)beep(true);save();draw();if(k==='shufO'||k==='fcOpts')refresh();return}
+      if(k==='sound'&&S.cfg.sound)beep(true);save();draw();if(k==='showAns'&&S.cfg.showAns)gradePending();if(k==='shufO'||k==='fcOpts'||k==='showAns')refresh();return}
     const d=e.target.closest('[data-d]')?.dataset.d;
     if(d==='sync'){m.remove();syncBox()}if(d==='help'){m.remove();$('#helpBtn').click()}if(d==='reset')resetAll(()=>{m.remove();refresh()})};
 }
@@ -1227,6 +1237,7 @@ const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng<
 <li>Bấm <b>▲ Thu gọn bộ lọc</b> cho gọn màn hình; các bộ lọc đang bật vẫn hiện thành chip, bấm ✕ để bỏ.</li>
 <li><b>Trộn câu</b> ở thanh dưới để đảo thứ tự câu; <b>Trộn đáp án</b> để đảo vị trí A/B/C/D (áp dụng cả Luyện tập, Thi thử, Flashcard; câu Đúng/Sai giữ nguyên); <b>Danh sách</b> để xem trước và chọn câu bắt đầu.</li></ul>
 <h4>3. Luyện tập</h4><ul>
+<li>Muốn làm như đề thi: bỏ tick <b>👁 Xem đáp án ngay khi chọn</b> ở đầu bài, làm hết rồi bấm <b>✅ Chấm điểm</b>. Bật “Tự chuyển câu” trong ⚙️ để chọn xong tự sang câu sau (chỉ khi không xem đáp án và khi Thi thử).</li>
 <li>Câu một đáp án: bấm là chấm ngay. Câu nhiều đáp án: chọn đủ rồi bấm <b>Kiểm tra</b>.</li>
 <li>💡 Gợi ý trước khi trả lời, giải thích sau khi trả lời. ★ để đánh dấu câu cần xem lại.</li>
 <li><b>▦ Bảng câu</b>: nhảy nhanh tới câu bất kỳ; xanh = đúng, đỏ = sai. Hết bộ có nút <b>làm lại câu sai</b>.</li>
