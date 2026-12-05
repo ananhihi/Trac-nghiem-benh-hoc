@@ -1108,6 +1108,7 @@ function syncBox(){
 }
 
 const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng</h3><button class="btn sm ghost" data-x aria-label="Đóng">✕</button></div>
+<p class="muted" style="font-size:13px;margin:2px 0 8px">💾 Tiến độ lưu trên trình duyệt của máy đang dùng.</p>
 <div class="hsrc">📚 Ngân hàng câu hỏi được xây dựng dựa trên giáo trình Đại học Dược Hà Nội, bộ slide của thầy cô, đề cương của các anh/chị khóa trước.</div>
 <h4>1. Chọn câu để học (tab Thư viện)</h4><ul>
 <li>Câu hỏi được xếp theo <b>9 nhóm → 33 bệnh</b>. Bấm tên nhóm để mở ra.</li>
@@ -1134,7 +1135,6 @@ const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng<
 <li>Ở Thư viện, chọn bệnh / bộ lọc rồi bấm <b>🎴 Flashcard</b> ở thanh dưới để ôn đúng phần đã chọn.</li></ul>
 <h4>6. Streak 🔥⚡</h4><ul><li>🔥 <b>Streak ngày</b>: số ngày liên tiếp bạn làm ít nhất 1 câu. ⚡ <b>Streak đúng</b>: số câu đúng liên tiếp, sai một câu là về 0.</li>
 <li>Tab <b>Tiến độ</b> có lịch 28 ngày, tỉ lệ đúng từng bệnh, nút ôn câu sai / câu mới cho từng bệnh.</li></ul>
-<p class="muted" style="font-size:13px">Tiến độ lưu trên trình duyệt của máy đang dùng. Muốn học tiếp trên máy khác: vào <b>Tiến độ → 🔄 Chuyển tiến độ sang máy khác</b>, xuất ở máy này rồi nhập ở máy kia (tiến độ được gộp, không mất).</p>
 <div class="row" style="justify-content:flex-end"><button class="btn pri" data-x>Đã hiểu</button></div>`;
 $('#helpBtn').onclick=()=>{const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="card help">${HELP}</div>`;document.body.appendChild(m);m.onclick=e=>{if(e.target===m||e.target.dataset.x!==undefined)m.remove()}};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.modal')?.remove()});
