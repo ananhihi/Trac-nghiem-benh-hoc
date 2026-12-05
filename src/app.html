@@ -7,7 +7,7 @@
 <!--__ICONS__-->
 <meta name="theme-color" content="#1f4fd1">
 <style>
-:root{
+:root{color-scheme:light;
   --bg:#f4f6fb;--card:#fff;--ink:#1b2333;--mute:#5d6880;--line:#e3e8f2;--soft:#eef2fa;
   --pri:#1f4fd1;--pri2:#0f9b8e;--ok:#12924a;--okbg:#e6f6ec;--bad:#d1293d;--badbg:#fdeaec;--warn:#c27a00;--warnbg:#fff6e0;
   --r:14px;--sh:0 1px 2px rgba(20,30,60,.06),0 4px 16px rgba(20,30,60,.06);
@@ -28,7 +28,15 @@ nav.tabs button{background:transparent;border:0;color:#fff;opacity:.85;padding:8
 nav.tabs button.on{background:rgba(255,255,255,.22);opacity:1}
 nav.tabs button .ic{margin-right:6px}
 main{max-width:1180px;margin:0 auto;padding:16px 16px 120px}
+.helpbtn{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:rgba(255,255,255,.15);color:#fff;font:italic 800 17px Georgia,serif;display:grid;place-items:center;margin-left:4px}
+.helpbtn:hover{background:rgba(255,255,255,.3)}
+.guide{font-size:13.5px;color:var(--mute);margin:-4px 0 12px;background:#fff;border:1px dashed #c9d4ea;border-radius:10px;padding:8px 12px}
+.help{max-width:640px!important;max-height:86vh;overflow:auto}
+.help h4{margin:14px 0 4px;color:var(--pri)}
+.help ul{margin:4px 0;padding-left:20px}.help li{margin:3px 0}
+.help kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;font-size:12px;background:var(--soft)}
 @media (max-width:760px){
+  .helpbtn{margin-left:auto}
   nav.tabs{position:fixed;left:0;right:0;bottom:0;margin:0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:40}
   nav.tabs button{color:var(--mute);display:flex;flex-direction:column;align-items:center;font-size:11px;padding:4px 8px;border-radius:10px;opacity:1}
   nav.tabs button .ic{margin:0;font-size:19px}
@@ -66,6 +74,8 @@ input[type=search]{width:100%}
 .tag.lv{background:color-mix(in srgb,var(--lc) 14%,#fff);color:var(--lc)}
 .chip.lvchip{border-color:color-mix(in srgb,var(--lc) 35%,#fff);color:var(--lc)}
 .chip.lvchip.on{background:var(--lc);color:#fff;border-color:var(--lc)}
+.gico{flex:none;display:inline-grid;place-items:center;border-radius:12px;background:linear-gradient(140deg,color-mix(in srgb,var(--gc) 78%,#fff),var(--gc));box-shadow:0 2px 6px color-mix(in srgb,var(--gc) 35%,transparent),inset 0 1px 0 rgba(255,255,255,.35)}
+.ghead h3{overflow-wrap:anywhere}
 /* ---------- library ---------- */
 .hero{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
 .stat{padding:12px 14px}
@@ -186,6 +196,21 @@ h2.sec{font-size:18px;margin:6px 0 10px}
 details.adv summary{cursor:pointer;font-weight:650;color:var(--pri);list-style:none}
 details.adv summary::-webkit-details-marker{display:none}
 mark{background:#fff0a8;border-radius:3px;padding:0 1px}
+.fhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fsum{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.filters.closed .fbody{display:none}
+.streak{display:flex;align-items:center;gap:12px}
+.streak .big{font-size:26px;line-height:1}
+.days{display:flex;gap:4px;margin-top:6px}
+.days i{width:14px;height:14px;border-radius:4px;background:var(--soft);display:block}
+.days i.on{background:linear-gradient(140deg,#ffb020,#ff5a1f)}
+.days i.today{outline:2px solid #ffb020;outline-offset:1px}
+.fire{color:#ff6a1f}.zap{color:#7a4bff}
+.cstreak{display:inline-flex;align-items:center;gap:4px;font-weight:800;color:#7a4bff;background:#f1ecff;border-radius:999px;padding:3px 10px;font-size:13px}
+.cstreak.hot{animation:pop .5s ease}
+@keyframes pop{40%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.cstreak.hot{animation:none}}
+@media (max-width:600px){.quick{gap:6px}.quick .btn{font-size:13px;min-height:34px;padding:4px 10px}.stat b{font-size:19px}.ghead{gap:8px;padding:10px}.ghead .prog{display:none}.drow{grid-template-columns:auto minmax(0,1fr);padding:10px}.drow .prog{grid-column:2;width:100%}.drow .prog .t{text-align:left}.drow .lvs{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -197,6 +222,7 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
     <button data-v="exam"><span class="ic">⏱️</span>Thi thử</button>
     <button data-v="stats"><span class="ic">📊</span>Tiến độ</button>
   </nav>
+  <button class="helpbtn" id="helpBtn" title="Hướng dẫn sử dụng" aria-label="Hướng dẫn sử dụng">i</button>
 </div></header>
 
 <main>
@@ -205,11 +231,14 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
   <div class="hero" id="hero"></div>
   <div class="quick" id="quick"></div>
 
-  <div class="card filters">
-    <div class="row">
-      <div style="flex:1;min-width:220px"><input type="search" id="q" placeholder="🔎 Tìm theo từ khóa trong câu hỏi, đáp án, giải thích… (vd: troponin, Framingham)"></div>
+  <div class="card filters" id="filters">
+    <div class="fhead">
+      <div style="flex:1;min-width:200px"><input type="search" id="q" placeholder="🔎 Tìm theo từ khóa trong câu hỏi, đáp án, giải thích… (vd: troponin, Framingham)"></div>
       <button class="btn sm" id="clearF">Xóa bộ lọc</button>
+      <button class="btn sm" id="togF" aria-expanded="true">▲ Thu gọn bộ lọc</button>
     </div>
+    <div class="fsum hidden" id="fsum"></div>
+    <div class="fbody">
     <div class="fgrid">
       <div><p class="lbl">Mức độ / loại bộ</p><div class="chips" id="fLv"></div></div>
       <div><p class="lbl">Tình trạng</p><div class="chips" id="fSt"></div></div>
@@ -222,9 +251,11 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
         <div style="grid-column:1/-1"><label class="row" style="gap:8px"><input type="checkbox" id="fDup" checked> Ẩn câu gần trùng với câu đã có ở bộ khác</label></div>
       </div>
     </details>
+    </div>
   </div>
 
   <div class="grouptabs"><span class="lbl" style="margin:0 6px 0 0">Nhóm theo</span><div class="seg" id="groupBy"></div><span class="sp"></span><button class="btn sm" id="expandAll">Mở tất cả</button></div>
+  <div class="guide" id="guide"></div>
   <div id="tree"></div>
   <div id="listWrap" class="card qlist hidden" style="margin-top:14px"></div>
 </section>
@@ -257,6 +288,17 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^\w*])\*(?!\s)([^*\n]+?)\*(?!\w)/g,'$1<i>$2</i>').replace(/\n/g,'<br>');
 const L='ABCDEFGH';
 const GC=['#0b8fa3','#8a5a2b','#b0174f','#1a86d6','#e07a10','#c48a00','#6a4bd6','#12924a','#e0245e'];
+const ICO=[
+ '<circle cx="12" cy="12" r="5" fill="#fff"/><g stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 7V3.5M12 17v3.5M7 12H3.5M17 12h3.5M8.5 8.5 6 6M15.5 15.5 18 18M15.5 8.5 18 6M8.5 15.5 6 18"/></g><g fill="#fff"><circle cx="12" cy="3" r="1.4"/><circle cx="12" cy="21" r="1.4"/><circle cx="3" cy="12" r="1.4"/><circle cx="21" cy="12" r="1.4"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="18.4" cy="18.4" r="1.3"/><circle cx="18.4" cy="5.6" r="1.3"/><circle cx="5.6" cy="18.4" r="1.3"/></g><circle cx="10.5" cy="11" r="1.1" fill="var(--gc)"/><circle cx="13.6" cy="13.4" r=".9" fill="var(--gc)"/>',
+ '<g transform="rotate(-45 12 12)" fill="#fff"><rect x="7.5" y="10.4" width="9" height="3.2" rx="1"/><circle cx="6.6" cy="9.9" r="2.3"/><circle cx="6.6" cy="14.1" r="2.3"/><circle cx="17.4" cy="9.9" r="2.3"/><circle cx="17.4" cy="14.1" r="2.3"/></g>',
+ '<path d="M12 2.8c3.6 4.6 6.3 8 6.3 11.4a6.3 6.3 0 0 1-12.6 0c0-3.4 2.7-6.8 6.3-11.4z" fill="#fff"/><path d="M9 14.5a3 3 0 0 0 2.6 3" stroke="var(--gc)" stroke-width="1.6" fill="none" stroke-linecap="round"/>',
+ '<path d="M12 2.5v8.5M12 8.6l-2.4 2.2M12 8.6l2.4 2.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M10 6.8C5.6 6.8 2.6 13 2.6 18c0 1.9 1.2 2.9 2.8 2.9 2.4 0 4.6-1.5 4.6-4V6.8zM14 6.8c4.4 0 7.4 6.2 7.4 11.2 0 1.9-1.2 2.9-2.8 2.9-2.4 0-4.6-1.5-4.6-4V6.8z" fill="#fff"/>',
+ '<path d="M12 3v5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><g fill="#fff"><ellipse cx="8" cy="13" rx="3.6" ry="6.2" transform="rotate(-14 8 13)"/><ellipse cx="16" cy="13" rx="3.6" ry="6.2" transform="rotate(14 16 13)"/><rect x="9" y="13.2" width="6" height="3.4" rx="1.7"/></g>',
+ '<path d="M14.3 4.3C9.8 2.8 5.3 6.3 5.3 11.8s4.5 9 9 7.5c2-.7 2.4-3 1.1-4.3-1-1-1-2.4 0-3.4 1.3-1.3.9-3.5-1.1-4.3z" fill="#fff"/><path d="M15.8 12.2h2.6v8.3" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+ '<path d="M12 4.6c-1-1.5-4-1.5-5 .5-2 0-3.1 2-2.4 3.5-1.4 1-1.2 3.6.3 4.6-.5 2 1 3.8 3 3.5.5 1.8 3 2.1 4.1.5 1 1.6 3.5 1.3 4-.5 2 .3 3.5-1.5 3-3.5 1.5-1 1.7-3.6.3-4.6.7-1.5-.4-3.5-2.4-3.5-1-2-4-2-4.9-.5z" fill="#fff"/><path d="M12 5v12.5M8 8.5c1 .2 1.8 1 2 2M16 8.5c-1 .2-1.8 1-2 2M7.5 13.2c1 0 1.8.6 2.2 1.5M16.5 13.2c-1 0-1.8.6-2.2 1.5" stroke="var(--gc)" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M11 17.6v3.2" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+ '<path d="M9.2 2.8v4.4c0 1.8-3.2 3-3.2 7.2 0 4 3 7 7 7 3.1 0 5.2-2 5.2-4.6 0-2-1.5-3.1-3.1-3.1-1.3 0-2.1.8-2.6 1.5-.6-1.5-.3-3 0-4.4.4-1.6 1.5-2.9 1.5-5.4V2.8" fill="#fff" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M16.5 18.5l2.5 2.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+ '<path d="M12 20.5s-7.6-4.6-7.6-10.4A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.6 2.8c0 5.8-7.6 10.4-7.6 10.4z" fill="#fff"/><path d="M6 12.4h3l1.5-3 2.1 5.6 1.5-2.6H18" stroke="var(--gc)" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'];
+const gIcon=(gi,sz=40)=>`<span class="gico" style="--gc:${GC[gi]};width:${sz}px;height:${sz}px"><svg viewBox="0 0 24 24" width="${Math.round(sz*.74)}" height="${Math.round(sz*.74)}" aria-hidden="true">${ICO[gi]}</svg></span>`;
 const LVN=Object.fromEntries(M.levels.map(l=>[l.k,l.name]));
 const DN=d=>M.diseases[d-1].name;
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -269,7 +311,8 @@ let S={ans:{},bm:{},sel:[],f:null,gb:'d',shuf:false,sess:null,exam:null,hist:[]}
 try{const s=JSON.parse(ls.get(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
 // migrate v1 (ngân hàng cũ -> E-xxx)
 try{const o=JSON.parse(ls.get('benhhoc-quiz-v1')||'null');if(o&&!S.migr){for(const k in (o.ans||{}))if(byId['E-'+k]&&!S.ans['E-'+k])S.ans['E-'+k]={ok:o.ans[k].ok?1:0,n:1,t:0};for(const k in (o.flag||{}))if(o.flag[k]&&byId['E-'+k])S.bm['E-'+k]=1;S.migr=1}}catch(e){}
-let saveT=0;const save=()=>{clearTimeout(saveT);saveT=setTimeout(()=>ls.set(KEY,JSON.stringify(S)),150)};
+let saveT=0;if(S.fc===undefined)S.fc=window.innerWidth<760;
+const save=()=>{clearTimeout(saveT);saveT=setTimeout(()=>ls.set(KEY,JSON.stringify(S)),150)};
 const status=id=>{const a=S.ans[id];return !a?'new':a.ok?'ok':'bad'};
 
 /* ---------- filter state ---------- */
@@ -321,8 +364,12 @@ function renderHero(){
   const all=Q.filter(q=>!q.dup),done=all.filter(q=>S.ans[q.id]),ok=done.filter(q=>S.ans[q.id].ok);
   const bm=Object.keys(S.bm).filter(k=>S.bm[k]&&byId[k]).length;
   $('#hdSub').textContent=`${Q.length.toLocaleString('vi')} câu · 33 bệnh · 9 nhóm`;
-  $('#hero').innerHTML=[['📘',all.length.toLocaleString('vi'),'câu (không tính trùng)'],['✅',done.length.toLocaleString('vi'),`đã làm · ${all.length?Math.round(done.length/all.length*100):0}% ngân hàng`],['🎯',done.length?Math.round(ok.length/done.length*100)+'%':'–','tỉ lệ đúng'],['⭐',bm,'câu đánh dấu']]
-    .map(([i,b,s])=>`<div class="card stat"><b>${i} ${b}</b><span>${s}</span></div>`).join('');
+  const ds=dayStreak(),today=(S.days||{})[dkey()]||0;
+  let dots='';for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);dots+=`<i class="${(S.days||{})[dkey(d)]?'on':''} ${i===0?'today':''}" title="${d.toLocaleDateString('vi')}"></i>`}
+  $('#hero').innerHTML=[['✅',done.length.toLocaleString('vi'),`đã làm / ${all.length.toLocaleString('vi')} câu`],['🎯',done.length?Math.round(ok.length/done.length*100)+'%':'–','tỉ lệ đúng']]
+    .map(([i,b,s])=>`<div class="card stat"><b>${i} ${b}</b><span>${s}</span></div>`).join('')+
+    `<div class="card stat"><b class="fire">🔥 ${ds} ngày</b><span>${today?`hôm nay ${today} câu`:(ds?'làm 1 câu để giữ chuỗi nha':'bắt đầu chuỗi hôm nay')} · kỷ lục ${S.bestDay||0}</span><div class="days">${dots}</div></div>`+
+    `<div class="card stat"><b class="zap">⚡ ${S.cs||0} câu</b><span>đúng liên tiếp · kỷ lục ${S.bestCs||0}</span></div>`;
   const wrong=Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok).length;
   let h='';
   if(S.sess&&S.sess.ids&&S.sess.ids.length)h+=`<button class="btn pri" data-a="resume">▶ Tiếp tục: ${esc(S.sess.title)} (câu ${S.sess.pos+1}/${S.sess.ids.length})</button>`;
@@ -337,7 +384,13 @@ $('#quick').onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=
   if(a==='bm')startP(Q.filter(q=>S.bm[q.id]),'Câu đánh dấu');
   if(a==='rand')startP(shuffle(Q.filter(q=>!q.dup&&!S.ans[q.id])).slice(0,20),'20 câu ngẫu nhiên chưa làm');
 };
-const GB=[['d','Bệnh'],['lv','Mức độ'],['t','Dạng câu'],['tp','Chủ đề']];
+const GB=[['d','Bệnh'],['pair','Cặp bệnh'],['lv','Mức độ'],['t','Dạng câu'],['tp','Chủ đề']];
+const PAIRS=[[13,14,'Hen phế quản – COPD'],[17,16,'Cushing – Addison'],[15,18,'Đái tháo đường – Basedow'],[32,31,'Tăng huyết áp – Suy tim'],[33,24,'Bệnh động mạch vành – Đột quỵ não']];
+const GUIDE={d:'☑ Tích ô vuông để chọn bệnh (tích ô của nhóm = chọn cả nhóm), rồi bấm <b>▶ Luyện tập</b> ở thanh dưới. Muốn luyện ngay một bộ thì bấm nút mức độ như <b>▶ A · Dễ</b> cạnh tên bệnh. Bấm vào tên nhóm để mở / thu gọn.',
+ pair:'Mỗi dòng là một cặp bệnh hay ra thi so sánh. <b>▶ Bộ cặp bệnh</b> = các câu soạn riêng cho cặp đó; <b>▶ Cả 2 bệnh</b> = mọi câu của hai bệnh (theo bộ lọc phía trên) để ôn phân biệt.',
+ lv:'Mỗi dòng là một mức độ. Phạm vi là các bệnh đang tích ở chế độ “Bệnh” (chưa tích = cả 33 bệnh). Bấm nút xanh để luyện.',
+ t:'Mỗi dòng là một dạng câu. Phạm vi là các bệnh đang tích ở chế độ “Bệnh” (chưa tích = cả 33 bệnh). Bấm nút xanh để luyện.',
+ tp:'Chủ đề được gán tự động theo từ khóa trong câu hỏi (điều trị, chẩn đoán…), chỉ để tham khảo. Bấm nút xanh để luyện cả chủ đề.'};
 function renderLib(){
   renderHero();
   $('#q').value=F.q;$('#fDup').checked=F.dup;
@@ -347,14 +400,21 @@ function renderLib(){
   chipRow($('#fCs'),CS,F.cs,null,v=>cnt('cs',v));
   chipRow($('#fTp'),M.topics.map((t,i)=>[i,t]),F.tp,null,v=>cnt('tp',v));
   if(F.ty.length||F.cs.length||F.tp.length)$('#adv').open=true;
+  const fc=!!S.fc;$('#filters').classList.toggle('closed',fc);$('#togF').textContent=fc?'▼ Mở bộ lọc':'▲ Thu gọn bộ lọc';$('#togF').setAttribute('aria-expanded',String(!fc));
+  const act=[...F.lv.map(k=>[`lv|${k}`,LVN[k],'lvchip lv-'+k]),...F.st.map(k=>[`st|${k}`,ST.find(x=>x[0]===k)[1],'']),...F.ty.map(k=>[`ty|${k}`,M.types[k],'']),...F.cs.map(k=>[`cs|${k}`,CS[k][1],'']),...F.tp.map(k=>[`tp|${k}`,M.topics[k],''])];
+  $('#fsum').classList.toggle('hidden',!fc);
+  $('#fsum').innerHTML=act.length?act.map(([k,n,c])=>`<button class="chip on ${c}" data-rm="${k}" title="Bỏ lọc này">${esc(n)} ✕</button>`).join(''):'<span class="muted" style="font-size:13px">Chưa lọc gì – đang hiện tất cả mức độ và dạng câu.</span>';
   $('#groupBy').innerHTML=GB.map(([k,n])=>`<button data-k="${k}" class="${S.gb===k?'on':''}">${n}</button>`).join('');
   const f=filtered();
-  S.gb==='d'?renderTree(f):renderBuckets(f);
+  $('#guide').innerHTML='💡 '+GUIDE[S.gb];$('#expandAll').classList.toggle('hidden',S.gb!=='d');
+  S.gb==='d'?renderTree(f):S.gb==='pair'?renderPairs(f):renderBuckets(f);
   updateBar();
   if(!$('#listWrap').classList.contains('hidden'))renderList();
 }
 $('#groupBy').onclick=e=>{const b=e.target.closest('button');if(b){S.gb=b.dataset.k;save();renderLib()}};
 let qT=0;$('#q').oninput=e=>{clearTimeout(qT);qT=setTimeout(()=>{setQ(e.target.value);persistF();renderLib()},220)};
+$('#togF').onclick=()=>{S.fc=!S.fc;save();renderLib()};
+$('#fsum').onclick=e=>{const b=e.target.closest('[data-rm]');if(!b)return;const [f,v]=b.dataset.rm.split('|');const arr=F[f];const val=(f==='cs'||f==='tp')?+v:v;arr.splice(arr.indexOf(val),1);persistF();renderLib()};
 $('#fDup').onchange=e=>{F.dup=e.target.checked;persistF();renderLib()};
 $('#clearF').onclick=()=>{F=F0();setQ('');sel.clear();persistF();renderLib()};
 let openG=new Set(JSON.parse(ls.get(KEY+'-open')||'[]'));
@@ -370,7 +430,7 @@ function renderTree(f){
     const open=openG.has(gi)||F.q;
     h+=`<div class="card gcard ${open?'open':''}" style="--gc:${GC[gi]}" data-g="${gi}"><div class="ghead" data-tg="${gi}">
       <input type="checkbox" data-gsel="${gi}" ${allSel?'checked':''} ${!allSel&&someSel?'data-ind="1"':''} aria-label="Chọn cả nhóm">
-      <div style="flex:1"><h3>${gi+1}. ${esc(g)}</h3><span class="cnt">${ds.length} bệnh · ${gq.length} câu phù hợp</span></div>
+      ${gIcon(gi)}<div style="flex:1;min-width:0"><h3>${gi+1}. ${esc(g)}</h3><span class="cnt">${ds.length} bệnh · ${gq.length} câu${(()=>{const d=gq.filter(q=>S.ans[q.id]).length;return d?` · đã làm ${d}`:''})()}</span></div>
       <div style="width:150px" class="prog">${progBar(gq)}</div><span class="caret">▶</span></div><div class="gbody">`;
     ds.forEach(d=>{const dq=byD[d.n]||[];const lv={};dq.forEach(q=>lv[q.lv]=(lv[q.lv]||0)+1);
       h+=`<div class="drow ${sel.has(d.n)?'sel':''}"><input type="checkbox" data-dsel="${d.n}" ${sel.has(d.n)?'checked':''} aria-label="Chọn ${esc(d.name)}">
@@ -388,10 +448,16 @@ $('#tree').onclick=e=>{
   if(t.dataset.dsel!==undefined){const n=+t.dataset.dsel;t.checked?sel.add(n):sel.delete(n);persistF();renderLib();return}
   const nm=t.closest('[data-dsel2]');if(nm){const n=+nm.dataset.dsel2;sel.has(n)?sel.delete(n):sel.add(n);persistF();renderLib();return}
   const go=t.closest('[data-go]');if(go){const [d,lv]=go.dataset.go.split('|');const qs=filtered().filter(q=>q.d==d&&q.lv===lv);startP(S.shuf?shuffle(qs):qs,`${DN(+d)} · ${LVN[lv]}`);return}
+  const pr=t.closest('[data-pair]');if(pr){const [i,k]=pr.dataset.pair.split('|');const [a,b,name]=PAIRS[+i];let qs=filtered().filter(q=>q.d===a||q.d===b);if(k==='P')qs=qs.filter(q=>q.lv==='P');startP(S.shuf?shuffle(qs):qs,`${name} · ${k==='P'?'Bộ cặp bệnh':'Cả 2 bệnh'}`);return}
   const bk=t.closest('[data-bk]');if(bk){const [k,v]=bk.dataset.bk.split('|');const qs=selected().filter(q=>String(k==='lv'?q.lv:k==='t'?q.t:q.tp)===v);startP(S.shuf?shuffle(qs):qs,bk.dataset.title);return}
   const hd=t.closest('[data-tg]');if(hd){const gi=+hd.dataset.tg;openG.has(gi)?openG.delete(gi):openG.add(gi);saveOpen();hd.parentElement.classList.toggle('open')}
 };
 $('#expandAll').onclick=()=>{if(S.gb!=='d')return;const all=openG.size<9;openG=new Set(all?[0,1,2,3,4,5,6,7,8]:[]);saveOpen();$('#expandAll').textContent=all?'Thu gọn tất cả':'Mở tất cả';renderLib()};
+function renderPairs(f){
+  $('#tree').innerHTML=`<div class="card">`+PAIRS.map(([a,b,name],i)=>{const both=f.filter(q=>q.d===a||q.d===b),pp=both.filter(q=>q.lv==='P');const gi=M.diseases[a-1].g;
+    return `<div class="bucket" style="flex-wrap:wrap">${gIcon(gi,34)}<span class="nm">${esc(name)}<br><small class="muted" style="font-weight:500">${esc(DN(a))} · ${esc(DN(b))}</small></span><div style="width:150px" class="prog">${progBar(both)}</div>
+    <button class="btn sm" data-pair="${i}|P" ${pp.length?'':'disabled'}>▶ Bộ cặp bệnh ${pp.length}</button><button class="btn sm pri" data-pair="${i}|all" ${both.length?'':'disabled'}>▶ Cả 2 bệnh ${both.length}</button></div>`}).join('')+'</div>';
+}
 function renderBuckets(f){
   const qs=sel.size?f.filter(q=>sel.has(q.d)):f;
   const defs={lv:M.levels.map(l=>[l.k,l.name]),t:Object.entries(M.types),tp:M.topics.map((t,i)=>[String(i),t])}[S.gb];
@@ -445,7 +511,7 @@ function optHTML(q,st,mode){ // mode: 'prac' | 'exam' | 'review'
     return `<button class="${c}" data-o="${i}" ${done?'disabled':''}><span class="k">${L[i]}</span><span class="tx">${fmt(o)}${oe}</span></button>`}).join('');
 }
 function qHead(q,showMeta=true){
-  return `<div class="qmeta">${showMeta?`<span class="tag" style="background:color-mix(in srgb,${GC[q.g]} 14%,#fff);color:${GC[q.g]}">${esc(DN(q.d))}</span><span class="tag lv lv-${q.lv}">${esc(LVN[q.lv])}${q.sub?' · '+q.sub:''}</span>`:''}<span class="tag">${esc(M.types[q.t])}</span>${showMeta&&q.cs?'<span class="tag">Ca lâm sàng</span>':''}${showMeta?`<span class="tag" style="background:none">${esc(q.id)}</span>`:''}</div>
+  return `<div class="qmeta">${showMeta?`${gIcon(q.g,26)}<span class="tag" style="background:color-mix(in srgb,${GC[q.g]} 14%,#fff);color:${GC[q.g]}">${esc(DN(q.d))}</span><span class="tag lv lv-${q.lv}">${esc(LVN[q.lv])}${q.sub?' · '+q.sub:''}</span>`:''}<span class="tag">${esc(M.types[q.t])}</span>${showMeta&&q.cs?'<span class="tag">Ca lâm sàng</span>':''}${showMeta?`<span class="tag" style="background:none">${esc(q.id)}</span>`:''}</div>
   <div class="qtext">${fmt(q.q)}</div>${q.st?`<div class="stmts">${q.st.map(s=>`<div>${fmt(s)}</div>`).join('')}</div>`:''}`;
 }
 function explHTML(q,st){
@@ -463,7 +529,7 @@ function renderP(){
   if(!P)return;const q=byId[P.ids[P.pos]];const st=P.st[q.id]||(P.st[q.id]={sel:[]});
   const n=P.ids.length,doneN=Object.values(P.st).filter(s=>s.done).length,okN=Object.values(P.st).filter(s=>s.ok).length;
   const v=$('#v-prac');
-  v.innerHTML=`<div class="ptop"><button class="btn sm" data-a="back">← Thư viện</button><span class="ttl">${esc(P.title)}</span><span class="sp"></span><span class="muted" style="font-size:13px">Phiên này: ${doneN} làm · ${okN} đúng</span></div>
+  v.innerHTML=`<div class="ptop"><button class="btn sm" data-a="back">← Thư viện</button><span class="ttl">${esc(P.title)}</span><span class="sp"></span><span class="cstreak ${st.done&&st.ok&&st.fresh?'hot':''}" title="Số câu đúng liên tiếp">⚡ ${S.cs||0}</span><span class="muted" style="font-size:13px">Phiên này: ${doneN} làm · ${okN} đúng</span></div>
   <div class="ptop"><span><b>Câu ${P.pos+1}</b>/${n}</span><div class="pbar"><i style="width:${(P.pos+1)/n*100}%"></i></div><button class="btn sm" data-a="grid">▦ Bảng câu</button></div>
   <div class="pwrap"><div><div class="card qcard" style="--gc:${GC[q.g]}">
     <div class="row" style="align-items:flex-start"><div style="flex:1">${qHead(q)}</div><button class="star ${S.bm[q.id]?'on':''}" data-a="bm" title="Đánh dấu (B)">★</button></div>
@@ -487,11 +553,18 @@ function renderP(){
   const cur=v.querySelector('.grid .cur');if(cur)cur.scrollIntoView({block:'nearest'});
 }
 function grade(q,st){
-  st.done=true;
+  st.done=true;st.fresh=1;setTimeout(()=>st.fresh=0,600);
   st.ok=q.a.length===st.sel.length&&q.a.every(i=>st.sel.includes(i));
   record(q.id,st.ok);
 }
-function record(id,ok){const a=S.ans[id]||{n:0};a.n++;a.ok=ok?1:0;a.t=Date.now();S.ans[id]=a;save()}
+const dkey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+function dayStreak(){const days=S.days||{};let n=0;const d=new Date();if(!days[dkey(d)])d.setDate(d.getDate()-1);while(days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function record(id,ok){const a=S.ans[id]||{n:0};a.n++;a.ok=ok?1:0;a.t=Date.now();S.ans[id]=a;
+  S.days=S.days||{};const k=dkey();S.days[k]=(S.days[k]||0)+1;const ds=dayStreak();S.bestDay=Math.max(S.bestDay||0,ds);
+  S.cs=ok?(S.cs||0)+1:0;S.bestCs=Math.max(S.bestCs||0,S.cs);
+  if(ok&&[5,10,20,30,50,75,100,150,200].includes(S.cs))toast(`⚡ ${S.cs} câu đúng liên tiếp! Giỏi quá nè`);
+  if(S.days[k]===1&&ds>1)toast(`🔥 Chuỗi ${ds} ngày học liên tiếp!`);
+  save()}
 function finishP(){
   const ds=Object.values(P.st).filter(s=>s.done),ok=ds.filter(s=>s.ok).length;
   const m=document.createElement('div');m.className='modal';
@@ -623,8 +696,9 @@ function renderStats(){
   const v=$('#v-stats');const all=Q.filter(q=>!q.dup);
   const row=(name,qs,act)=>{const d=qs.filter(q=>S.ans[q.id]),ok=d.filter(q=>S.ans[q.id].ok).length;const pct=d.length?Math.round(ok/d.length*100):null;
     return `<tr><td>${name}</td><td class="num">${d.length}/${qs.length}</td><td class="num">${pct==null?'–':pct+'%'}</td><td style="width:30%"><div class="bar"><i class="g" style="width:${ok/qs.length*100}%"></i><i class="r" style="width:${(d.length-ok)/qs.length*100}%"></i></div></td><td>${act||''}</td></tr>`};
-  let h=`<h2 class="sec">📊 Tiến độ học</h2><div class="card" style="overflow:auto"><table class="tbl"><tr><th>Nhóm / bệnh</th><th class="num">Đã làm</th><th class="num">Đúng</th><th></th><th></th></tr>`;
-  M.groups.forEach((g,gi)=>{const gq=all.filter(q=>q.g===gi);h+=row(`<b style="color:${GC[gi]}">${gi+1}. ${esc(g)}</b>`,gq);
+  let cal='';const days=S.days||{};for(let i=27;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const n=days[dkey(d)]||0;cal+=`<i class="${n?'on':''} ${i===0?'today':''}" title="${d.toLocaleDateString('vi')}: ${n} câu" style="${n?`opacity:${Math.min(1,.35+n/40)}`:''}"></i>`}
+  let h=`<h2 class="sec">📊 Tiến độ học</h2><div class="hero" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><div class="card stat"><b class="fire">🔥 ${dayStreak()} ngày liên tiếp</b><span>Kỷ lục ${S.bestDay||0} ngày · 28 ngày gần nhất:</span><div class="days" style="flex-wrap:wrap">${cal}</div></div><div class="card stat"><b class="zap">⚡ ${S.cs||0} câu đúng liên tiếp</b><span>Kỷ lục ${S.bestCs||0} câu. Sai một câu là chuỗi về 0 nha.</span></div></div><div class="card" style="overflow:auto"><table class="tbl"><tr><th>Nhóm / bệnh</th><th class="num">Đã làm</th><th class="num">Đúng</th><th></th><th></th></tr>`;
+  M.groups.forEach((g,gi)=>{const gq=all.filter(q=>q.g===gi);h+=row(`<span class="row" style="gap:8px;flex-wrap:nowrap">${gIcon(gi,28)}<b style="color:${GC[gi]}">${gi+1}. ${esc(g)}</b></span>`,gq);
     M.diseases.filter(d=>d.g===gi).forEach(d=>{const dq=all.filter(q=>q.d===d.n);const wrong=dq.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok).length,nw=dq.filter(q=>!S.ans[q.id]).length;
       h+=row(`<span style="padding-left:14px">${d.n}. ${esc(d.name)}</span>`,dq,`<span class="row" style="gap:4px;flex-wrap:nowrap">${wrong?`<button class="btn sm" data-w="${d.n}">Ôn ${wrong} câu sai</button>`:''}${nw?`<button class="btn sm" data-nw="${d.n}">${nw} câu mới</button>`:''}</span>`)})});
   h+=`</table></div><h2 class="sec" style="margin-top:18px">Theo mức độ</h2><div class="card"><table class="tbl"><tr><th>Mức độ</th><th class="num">Đã làm</th><th class="num">Đúng</th><th></th><th></th></tr>${M.levels.map(l=>row(`<span class="tag lv lv-${l.k}">${esc(l.name)}</span>`,all.filter(q=>q.lv===l.k))).join('')}</table></div>`;
@@ -635,9 +709,34 @@ function renderStats(){
 $('#v-stats').onclick=e=>{const w=e.target.closest('[data-w]'),nw=e.target.closest('[data-nw]');
   if(w)startP(Q.filter(q=>!q.dup&&q.d==w.dataset.w&&S.ans[q.id]&&!S.ans[q.id].ok),'Ôn câu sai – '+DN(+w.dataset.w),true);
   if(nw)startP(shuffle(Q.filter(q=>!q.dup&&q.d==nw.dataset.nw&&!S.ans[q.id])),'Câu mới – '+DN(+nw.dataset.nw));
-  if(e.target.id==='reset')confirmBox('Xóa toàn bộ tiến độ?','Mọi câu đã làm, đánh dấu và lịch sử thi sẽ bị xóa trên máy này.','Xóa hết',()=>{S.ans={};S.bm={};S.hist=[];S.sess=null;save();renderStats();toast('Đã xóa tiến độ')});
+  if(e.target.id==='reset')confirmBox('Xóa toàn bộ tiến độ?','Mọi câu đã làm, đánh dấu và lịch sử thi sẽ bị xóa trên máy này.','Xóa hết',()=>{S.ans={};S.bm={};S.hist=[];S.sess=null;S.days={};S.cs=0;S.bestCs=0;S.bestDay=0;save();renderStats();toast('Đã xóa tiến độ')});
 };
 
+const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng</h3><button class="btn sm ghost" data-x aria-label="Đóng">✕</button></div>
+<h4>1. Chọn câu để học (tab Thư viện)</h4><ul>
+<li>Câu hỏi được xếp theo <b>9 nhóm → 33 bệnh</b>. Bấm tên nhóm để mở ra.</li>
+<li>Bấm nút mức độ cạnh tên bệnh (vd <b>▶ B · Trung bình</b>) để luyện ngay bộ đó.</li>
+<li>Muốn gộp nhiều bệnh: <b>tích ô vuông</b> ☑ ở từng bệnh (hoặc ô của cả nhóm), rồi bấm <b>▶ Luyện tập</b> ở thanh dưới cùng.</li>
+<li><b>Nhóm theo</b>: đổi cách xếp sang cặp bệnh, mức độ, dạng câu hoặc chủ đề.</li></ul>
+<h4>2. Lọc và tìm</h4><ul>
+<li>Ô tìm kiếm gõ không dấu vẫn ra (vd “troponin”, “framingham”).</li>
+<li>Chip mức độ: <b>A</b> dễ · <b>B</b> trung bình · <b>C</b> khó · <b>D</b> ôn thêm · <b>E</b> ngân hàng cũ (VD/VDC) · ôn tập nhóm · cặp bệnh · tổng ôn. Bấm nhiều chip để gộp.</li>
+<li>Tình trạng: chưa làm / làm sai / đã đúng / đánh dấu ★. “Lọc thêm” có dạng câu, chủ đề, ca lâm sàng.</li>
+<li>Bấm <b>▲ Thu gọn bộ lọc</b> cho gọn màn hình; các bộ lọc đang bật vẫn hiện thành chip, bấm ✕ để bỏ.</li>
+<li><b>Trộn câu</b> ở thanh dưới để đảo thứ tự câu; <b>Danh sách</b> để xem trước và chọn câu bắt đầu.</li></ul>
+<h4>3. Luyện tập</h4><ul>
+<li>Câu một đáp án: bấm là chấm ngay. Câu nhiều đáp án: chọn đủ rồi bấm <b>Kiểm tra</b>.</li>
+<li>💡 Gợi ý trước khi trả lời, giải thích sau khi trả lời. ★ để đánh dấu câu cần xem lại.</li>
+<li><b>▦ Bảng câu</b>: nhảy nhanh tới câu bất kỳ; xanh = đúng, đỏ = sai. Hết bộ có nút <b>làm lại câu sai</b>.</li>
+<li>Phím tắt trên máy tính: <kbd>1</kbd>–<kbd>4</kbd> chọn đáp án · <kbd>Enter</kbd> kiểm tra/tiếp · <kbd>←</kbd> <kbd>→</kbd> chuyển câu · <kbd>B</kbd> đánh dấu · <kbd>H</kbd> gợi ý.</li></ul>
+<h4>4. Thi thử</h4><ul><li>Chọn phạm vi (theo bộ lọc hoặc cả 33 bệnh), số câu và thời gian. Câu được rút đều theo bệnh. Nộp bài mới chấm, sau đó xem lại theo câu sai / bỏ trống và luyện lại.</li></ul>
+<h4>5. Streak 🔥⚡</h4><ul><li>🔥 <b>Streak ngày</b>: số ngày liên tiếp em làm ít nhất 1 câu. ⚡ <b>Streak đúng</b>: số câu đúng liên tiếp, sai một câu là về 0.</li>
+<li>Tab <b>Tiến độ</b> có lịch 28 ngày, tỉ lệ đúng từng bệnh, nút ôn câu sai / câu mới cho từng bệnh.</li></ul>
+<p class="muted" style="font-size:13px">Tiến độ lưu trên trình duyệt của máy đang dùng (máy khác sẽ có tiến độ riêng).</p>
+<div class="row" style="justify-content:flex-end"><button class="btn pri" data-x>Đã hiểu</button></div>`;
+$('#helpBtn').onclick=()=>{const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="card help">${HELP}</div>`;document.body.appendChild(m);m.onclick=e=>{if(e.target===m||e.target.dataset.x!==undefined)m.remove()}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.modal')?.remove()});
+if(!S.helpSeen){S.helpSeen=1;save();setTimeout(()=>$('#helpBtn').click(),300)}
 if(!openG.size){openG.add(0);}
 show('lib');
 })();
