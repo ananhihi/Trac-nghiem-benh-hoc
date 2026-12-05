@@ -31,6 +31,7 @@ nav.tabs button .ic{margin-right:6px}
 main{max-width:1180px;margin:0 auto;padding:16px 16px 120px}
 .helpbtn{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:rgba(255,255,255,.15);color:#fff;font:italic 800 17px Georgia,serif;display:grid;place-items:center;margin-left:4px}
 .helpbtn:hover{background:rgba(255,255,255,.3)}
+.prbox{margin-top:10px;padding:10px 12px;border-radius:12px;background:#fdf0f4;border:1px solid #f3c6d4}
 .guide{font-size:13.5px;color:var(--mute);margin:-4px 0 12px;background:#fff;border:1px dashed #c9d4ea;border-radius:10px;padding:8px 12px}
 .help{max-width:640px!important;max-height:86vh;overflow:auto}
 .help h4{margin:14px 0 4px;color:var(--pri)}
@@ -205,7 +206,8 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 .days{display:flex;gap:4px;margin-top:6px}
 .days i{width:14px;height:14px;border-radius:4px;background:var(--soft);display:block}
 .days i.on{background:linear-gradient(140deg,#ffb020,#ff5a1f)}
-.days i.today{outline:2px solid #ffb020;outline-offset:1px}
+.zapCard .days i.ok{background:linear-gradient(140deg,#9b7bff,#6a3fe0)}.zapCard .days i.no{background:#f3a3ad}.days i.today{outline:2px solid #ffb020;outline-offset:1px}
+.zapCard .days i.today{outline-color:#9b7bff}
 .fire{color:#ff6a1f}.zap{color:#7a4bff}
 .cstreak{display:inline-flex;align-items:center;gap:4px;font-weight:800;color:#7a4bff;background:#f1ecff;border-radius:999px;padding:3px 10px;font-size:13px}
 .cstreak.hot{animation:pop .5s ease}
@@ -305,7 +307,8 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
     <div class="fsum hidden" id="fsum"></div>
     <div class="fbody">
     <div class="fgrid">
-      <div><p class="lbl">Mức độ / loại bộ</p><div class="chips" id="fLv"></div></div>
+      <div><p class="lbl">Mức độ / loại bộ</p><div class="chips" id="fLv"></div>
+        <div id="fPrW" class="prbox hidden"><p class="lbl" style="margin:0 0 6px">Chọn cặp bệnh <span style="text-transform:none;font-weight:500">(không chọn = tất cả 5 cặp)</span></p><div class="chips" id="fPr"></div></div></div>
       <div><p class="lbl">Tình trạng</p><div class="chips" id="fSt"></div></div>
     </div>
     <details class="adv" id="adv" style="margin-top:12px"><summary>＋ Lọc thêm: dạng câu, chủ đề, ca lâm sàng</summary>
@@ -381,8 +384,9 @@ const save=()=>{clearTimeout(saveT);saveT=setTimeout(()=>ls.set(KEY,JSON.stringi
 const status=id=>{const a=S.ans[id];return !a?'new':a.ok?'ok':'bad'};
 
 /* ---------- filter state ---------- */
-const F0=()=>({lv:[],st:[],ty:[],cs:[],tp:[],q:'',dup:true});
-let F=Object.assign(F0(),S.f||{});
+const PAIRS=[[13,14,'Hen phế quản – COPD'],[17,16,'Cushing – Addison'],[15,18,'Đái tháo đường – Basedow'],[32,31,'Tăng huyết áp – Suy tim'],[33,24,'Bệnh động mạch vành – Đột quỵ não']];
+const F0=()=>({lv:[],st:[],ty:[],cs:[],tp:[],pr:[],q:'',dup:true});
+let F=Object.assign(F0(),S.f||{});if(!F.pr)F.pr=[];
 let sel=new Set(S.sel||[]);
 const ST=[['new','Chưa làm'],['bad','Làm sai'],['ok','Đã đúng'],['bm','★ Đánh dấu']];
 const CS=[[0,'Lý thuyết'],[1,'Ca lâm sàng']];
@@ -391,6 +395,7 @@ Q.forEach(q=>{q._s=null});
 const searchText=q=>q._s||(q._s=norm([q.q,...q.o,...(q.st||[]),q.ex,q.h,q.ans||'',q.kt||''].join(' ')));
 function match(q,skip){
   if(skip!=='lv'&&F.lv.length&&!F.lv.includes(q.lv))return false;
+  if(skip!=='pr'&&q.lv==='P'&&F.pr.length&&!F.pr.some(i=>PAIRS[i][0]===q.d||PAIRS[i][1]===q.d))return false;
   if(skip!=='ty'&&F.ty.length&&!F.ty.includes(q.t))return false;
   if(skip!=='cs'&&F.cs.length&&!F.cs.includes(q.cs))return false;
   if(skip!=='tp'&&F.tp.length&&!F.tp.includes(q.tp))return false;
@@ -421,7 +426,7 @@ function confirmBox(title,msg,okText,cb){const m=document.createElement('div');m
 function persistF(){S.f={...F,qn:undefined};S.sel=[...sel];save()}
 function chipRow(el,items,arr,cls,countFn){
   el.innerHTML=items.map(([v,name])=>{const n=countFn?countFn(v):'';return `<button class="chip ${cls?cls(v):''} ${arr.includes(v)?'on':''}" data-v="${v}">${esc(name)}${n!==''?` <span class="n">${n}</span>`:''}</button>`}).join('');
-  el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;let v=b.dataset.v;if(typeof items[0][0]==='number')v=+v;const i=arr.indexOf(v);i<0?arr.push(v):arr.splice(i,1);persistF();renderLib()};
+  el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;let v=b.dataset.v;if(typeof items[0][0]==='number')v=+v;const i=arr.indexOf(v);i<0?arr.push(v):arr.splice(i,1);if(!F.lv.includes('P'))F.pr=[];persistF();renderLib()};
 }
 function cnt(field,v){let n=0;for(const q of Q){if(!match(q,field))continue;if(sel.size&&!sel.has(q.d))continue;
   if(field==='lv'?q.lv===v:field==='ty'?q.t===v:field==='cs'?q.cs===v:field==='tp'?q.tp===v:field==='st'?(v==='bm'?S.bm[q.id]:status(q.id)===v):0)n++}return n}
@@ -445,7 +450,7 @@ $('#quick').onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=
   if(a==='rand')startP(shuffle(Q.filter(q=>!q.dup&&!S.ans[q.id])).slice(0,20),'20 câu ngẫu nhiên chưa làm');
 };
 const GB=[['d','Bệnh'],['pair','Cặp bệnh'],['lv','Mức độ'],['t','Dạng câu'],['tp','Chủ đề']];
-const PAIRS=[[13,14,'Hen phế quản – COPD'],[17,16,'Cushing – Addison'],[15,18,'Đái tháo đường – Basedow'],[32,31,'Tăng huyết áp – Suy tim'],[33,24,'Bệnh động mạch vành – Đột quỵ não']];
+const PAIRS_=[[13,14,'Hen phế quản – COPD'],[17,16,'Cushing – Addison'],[15,18,'Đái tháo đường – Basedow'],[32,31,'Tăng huyết áp – Suy tim'],[33,24,'Bệnh động mạch vành – Đột quỵ não']];
 const GUIDE={d:'☑ Tích ô vuông để chọn bệnh (tích ô của nhóm = chọn cả nhóm), rồi bấm <b>▶ Luyện tập</b> ở thanh dưới. Muốn luyện ngay một bộ thì bấm nút mức độ như <b>▶ A · Dễ</b> cạnh tên bệnh. Bấm vào tên nhóm để mở / thu gọn.',
  pair:'Mỗi dòng là một cặp bệnh hay ra thi so sánh. <b>▶ Bộ cặp bệnh</b> = các câu soạn riêng cho cặp đó; <b>▶ Cả 2 bệnh</b> = mọi câu của hai bệnh (theo bộ lọc phía trên) để ôn phân biệt.',
  lv:'Mỗi dòng là một mức độ. Phạm vi là các bệnh đang tích ở chế độ “Bệnh” (chưa tích = cả 33 bệnh). Bấm nút xanh để luyện.',
@@ -455,13 +460,15 @@ function renderLib(){
   renderHero();
   $('#q').value=F.q;$('#fDup').checked=F.dup;
   chipRow($('#fLv'),M.levels.map(l=>[l.k,l.name]),F.lv,v=>'lvchip lv-'+v,v=>cnt('lv',v));
+  $('#fPrW').classList.toggle('hidden',!F.lv.includes('P'));
+  if(F.lv.includes('P'))chipRow($('#fPr'),PAIRS.map((x,i)=>[i,x[2]]),F.pr,()=>'lvchip lv-P',v=>Q.filter(q=>q.lv==='P'&&(q.d===PAIRS[v][0]||q.d===PAIRS[v][1])&&match(q,'pr')&&(!sel.size||sel.has(q.d))).length);
   chipRow($('#fSt'),ST,F.st,null,v=>cnt('st',v));
   chipRow($('#fTy'),Object.entries(M.types),F.ty,null,v=>cnt('ty',v));
   chipRow($('#fCs'),CS,F.cs,null,v=>cnt('cs',v));
   chipRow($('#fTp'),M.topics.map((t,i)=>[i,t]),F.tp,null,v=>cnt('tp',v));
   if(F.ty.length||F.cs.length||F.tp.length)$('#adv').open=true;
   const fc=!!S.fc;$('#filters').classList.toggle('closed',fc);$('#togF').textContent=fc?'▼ Mở bộ lọc':'▲ Thu gọn bộ lọc';$('#togF').setAttribute('aria-expanded',String(!fc));
-  const act=[...F.lv.map(k=>[`lv|${k}`,LVN[k],'lvchip lv-'+k]),...F.st.map(k=>[`st|${k}`,ST.find(x=>x[0]===k)[1],'']),...F.ty.map(k=>[`ty|${k}`,M.types[k],'']),...F.cs.map(k=>[`cs|${k}`,CS[k][1],'']),...F.tp.map(k=>[`tp|${k}`,M.topics[k],''])];
+  const act=[...F.lv.map(k=>[`lv|${k}`,LVN[k],'lvchip lv-'+k]),...F.pr.map(k=>[`pr|${k}`,PAIRS[k][2],'lvchip lv-P']),...F.st.map(k=>[`st|${k}`,ST.find(x=>x[0]===k)[1],'']),...F.ty.map(k=>[`ty|${k}`,M.types[k],'']),...F.cs.map(k=>[`cs|${k}`,CS[k][1],'']),...F.tp.map(k=>[`tp|${k}`,M.topics[k],''])];
   $('#fsum').classList.toggle('hidden',!fc);
   $('#fsum').innerHTML=act.length?act.map(([k,n,c])=>`<button class="chip on ${c}" data-rm="${k}" title="Bỏ lọc này">${esc(n)} ✕</button>`).join(''):'<span class="muted" style="font-size:13px">Chưa lọc gì – đang hiện tất cả mức độ và dạng câu.</span>';
   $('#groupBy').innerHTML=GB.map(([k,n])=>`<button data-k="${k}" class="${S.gb===k?'on':''}">${n}</button>`).join('');
@@ -474,7 +481,7 @@ function renderLib(){
 $('#groupBy').onclick=e=>{const b=e.target.closest('button');if(b){S.gb=b.dataset.k;save();renderLib()}};
 let qT=0;$('#q').oninput=e=>{clearTimeout(qT);qT=setTimeout(()=>{setQ(e.target.value);persistF();renderLib()},220)};
 $('#togF').onclick=()=>{S.fc=!S.fc;save();renderLib()};
-$('#fsum').onclick=e=>{const b=e.target.closest('[data-rm]');if(!b)return;const [f,v]=b.dataset.rm.split('|');const arr=F[f];const val=(f==='cs'||f==='tp')?+v:v;arr.splice(arr.indexOf(val),1);persistF();renderLib()};
+$('#fsum').onclick=e=>{const b=e.target.closest('[data-rm]');if(!b)return;const [f,v]=b.dataset.rm.split('|');const arr=F[f];const val=(f==='cs'||f==='tp'||f==='pr')?+v:v;arr.splice(arr.indexOf(val),1);persistF();renderLib()};
 $('#fDup').onchange=e=>{F.dup=e.target.checked;persistF();renderLib()};
 $('#clearF').onclick=()=>{F=F0();setQ('');sel.clear();persistF();renderLib()};
 let openG=new Set(JSON.parse(ls.get(KEY+'-open')||'[]'));
@@ -485,7 +492,8 @@ function renderTree(f){
   const byD={};f.forEach(q=>(byD[q.d]=byD[q.d]||[]).push(q));
   let h='';
   M.groups.forEach((g,gi)=>{
-    const ds=M.diseases.filter(d=>d.g===gi);const gq=ds.flatMap(d=>byD[d.n]||[]);
+    const active=F.lv.length||F.st.length||F.ty.length||F.cs.length||F.tp.length||F.q;
+    const ds=M.diseases.filter(d=>d.g===gi&&(!active||(byD[d.n]||[]).length));if(!ds.length)return;const gq=ds.flatMap(d=>byD[d.n]||[]);
     const allSel=ds.every(d=>sel.has(d.n)),someSel=ds.some(d=>sel.has(d.n));
     const open=openG.has(gi)||F.q;
     h+=`<div class="card gcard ${open?'open':''}" style="--gc:${GC[gi]}" data-g="${gi}"><div class="ghead" data-tg="${gi}">
@@ -499,7 +507,7 @@ function renderTree(f){
         <div class="lvs">${M.levels.filter(l=>lv[l.k]).map(l=>`<button class="chip lvchip lv-${l.k}" data-go="${d.n}|${l.k}" title="Luyện ngay ${esc(l.name)} – ${esc(d.name)}">▶ ${esc(l.name)} <span class="n">${lv[l.k]}</span></button>`).join('')||'<span class="muted" style="font-size:13px">Không có câu phù hợp bộ lọc</span>'}</div></div>`});
     h+='</div></div>';
   });
-  $('#tree').innerHTML=h;
+  $('#tree').innerHTML=h||'<div class="card empty">Không có câu nào khớp bộ lọc. Thử bỏ bớt bộ lọc.</div>';
   $$('#tree [data-ind]').forEach(c=>c.indeterminate=true);
 }
 $('#tree').onclick=e=>{
@@ -531,13 +539,13 @@ function renderBuckets(f){
 function updateBar(){
   const qs=selected();
   const scope=sel.size?`${sel.size} bệnh`:'Tất cả bệnh';
-  const extra=(F.lv.length?' · '+F.lv.join(', '):'')+(F.q?` · “${F.q}”`:'');
+  const extra=(F.lv.length?' · '+F.lv.map(k=>k==='P'&&F.pr.length?F.pr.map(i=>PAIRS[i][2]).join(', '):LVN[k]).join(', '):'')+(F.q?` · “${F.q}”`:'');
   $('#abSum').innerHTML=`<b>${qs.length.toLocaleString('vi')}</b> câu phù hợp <span class="muted">· ${esc(scope)}${esc(extra)}</span>`;
   $('#abGo').disabled=$('#abExam').disabled=$('#abList').disabled=!qs.length;
   $('#optShuf').checked=!!S.shuf;
 }
 $('#optShuf').onchange=e=>{S.shuf=e.target.checked;save()};
-function scopeTitle(){const parts=[];if(sel.size)parts.push(sel.size<=2?[...sel].map(DN).join(' + '):`${sel.size} bệnh`);else parts.push('Tất cả bệnh');if(F.lv.length)parts.push(F.lv.map(k=>LVN[k]).join(', '));if(F.st.length)parts.push(F.st.map(s=>ST.find(x=>x[0]===s)[1]).join(', '));if(F.q)parts.push('“'+F.q+'”');return parts.join(' · ')}
+function scopeTitle(){const parts=[];if(sel.size)parts.push(sel.size<=2?[...sel].map(DN).join(' + '):`${sel.size} bệnh`);else parts.push('Tất cả bệnh');if(F.lv.length)parts.push(F.lv.map(k=>k==='P'&&F.pr.length?'Cặp '+F.pr.map(i=>PAIRS[i][2]).join(', '):LVN[k]).join(', '));if(F.st.length)parts.push(F.st.map(s=>ST.find(x=>x[0]===s)[1]).join(', '));if(F.q)parts.push('“'+F.q+'”');return parts.join(' · ')}
 $('#abGo').onclick=()=>{const qs=selected();startP(S.shuf?shuffle(qs):qs,scopeTitle())};
 $('#abExam').onclick=()=>{examScope='filter';show('exam')};
 let listN=60;
@@ -621,7 +629,7 @@ const dkey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart
 function dayStreak(){const days=S.days||{};let n=0;const d=new Date();if(!days[dkey(d)])d.setDate(d.getDate()-1);while(days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
 function record(id,ok){const a=S.ans[id]||{n:0};a.n++;a.ok=ok?1:0;a.t=Date.now();S.ans[id]=a;
   S.days=S.days||{};const k=dkey();S.days[k]=(S.days[k]||0)+1;const ds=dayStreak();S.bestDay=Math.max(S.bestDay||0,ds);
-  S.cs=ok?(S.cs||0)+1:0;S.bestCs=Math.max(S.bestCs||0,S.cs);
+  S.cs=ok?(S.cs||0)+1:0;S.rec=(S.rec||[]).concat([ok?1:0]).slice(-7);S.bestCs=Math.max(S.bestCs||0,S.cs);
   if(ok&&[5,10,20,30,50,75,100,150,200].includes(S.cs))toast(`⚡ ${S.cs} câu đúng liên tiếp! Giỏi quá!`);
   if(S.days[k]===1&&ds>1)toast(`🔥 Chuỗi ${ds} ngày học liên tiếp!`);
   save()}
@@ -781,7 +789,7 @@ function heroCards(nDays){
     <div class="card scard"><div class="ring" style="--p:${d.length/all.length*100};--c:#1f4fd1;width:64px;height:64px"><span>${Math.round(d.length/all.length*100)}%</span></div><div><div class="sbig">${d.length.toLocaleString('vi')}<small>/${all.length.toLocaleString('vi')}</small></div><div class="muted">câu đã làm</div></div></div>
     <div class="card scard"><div class="ring" style="--p:${pct||0};--c:${tone(pct)};width:64px;height:64px"><span style="color:${tone(pct)}">${pct==null?'–':pct+'%'}</span></div><div><div class="sbig" style="font-size:20px">Tỉ lệ đúng</div><div class="muted">${ok} đúng · ${d.length-ok} sai</div></div></div>
     <div class="card scard stk fireCard"><div class="srow"><span class="sico">🔥</span><span class="snum">${ds}</span><span class="sunit">ngày<br>liên tiếp</span></div><div class="muted">${today?`Hôm nay ${today} câu`:ds?'Làm 1 câu để giữ chuỗi':'Bắt đầu chuỗi hôm nay'} · kỷ lục ${S.bestDay||0}</div><div class="days">${cal}</div></div>
-    <div class="card scard stk zapCard"><div class="srow"><span class="sico">⚡</span><span class="snum">${S.cs||0}</span><span class="sunit">câu đúng<br>liên tiếp</span></div><div class="muted">Kỷ lục ${S.bestCs||0} câu · sai là về 0</div></div>
+    <div class="card scard stk zapCard"><div class="srow"><span class="sico">⚡</span><span class="snum">${S.cs||0}</span><span class="sunit">câu đúng<br>liên tiếp</span></div><div class="muted">Kỷ lục ${S.bestCs||0} câu · sai là về 0</div><div class="days">${(()=>{const r=S.rec||[];let o='';for(let i=0;i<7;i++){const v=r[r.length-7+i];o+=`<i class="${v===1?'ok':v===0?'no':''} ${i===6&&r.length?'today':''}" title="${v===1?'Đúng':v===0?'Sai':'Chưa có'}"></i>`}return o})()}</div></div>
   </div>`;
 }
 function renderStats(){
@@ -809,7 +817,7 @@ function renderStats(){
 $('#v-stats').onclick=e=>{const w=e.target.closest('[data-w]'),nw=e.target.closest('[data-nw]');
   if(w)startP(Q.filter(q=>!q.dup&&q.d==w.dataset.w&&S.ans[q.id]&&!S.ans[q.id].ok),'Ôn câu sai – '+DN(+w.dataset.w),true);
   if(nw)startP(shuffle(Q.filter(q=>!q.dup&&q.d==nw.dataset.nw&&!S.ans[q.id])),'Câu mới – '+DN(+nw.dataset.nw));
-  if(e.target.id==='reset')confirmBox('Xóa toàn bộ tiến độ?','Mọi câu đã làm, đánh dấu và lịch sử thi sẽ bị xóa trên máy này.','Xóa hết',()=>{S.ans={};S.bm={};S.hist=[];S.sess=null;S.days={};S.cs=0;S.bestCs=0;S.bestDay=0;save();renderStats();toast('Đã xóa tiến độ')});
+  if(e.target.id==='reset')confirmBox('Xóa toàn bộ tiến độ?','Mọi câu đã làm, đánh dấu và lịch sử thi sẽ bị xóa trên máy này.','Xóa hết',()=>{S.ans={};S.bm={};S.hist=[];S.sess=null;S.days={};S.rec=[];S.cs=0;S.bestCs=0;S.bestDay=0;save();renderStats();toast('Đã xóa tiến độ')});
 };
 
 const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng</h3><button class="btn sm ghost" data-x aria-label="Đóng">✕</button></div>
