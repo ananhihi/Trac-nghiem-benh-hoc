@@ -68,6 +68,7 @@ def fix_text(s, field, sid):
     s = re.sub(r'([Đđ])iện nào đồ', r'\1iện não đồ', s)
     s = re.sub(r'thiếu máu nào (?=thoáng|cục)','thiếu máu não ', s)
     s = s.replace('thời gian là nào','thời gian là não')
+    s = s.replace('hay SÀI','hay SAI')
     s = re.sub(r'(?<![\wÀ-ỹ])'+STRONG+r' nào'+NOTQ, rep, s, flags=re.I)
     if field!='Question':
         s = re.sub(r'(?<![\wÀ-ỹ])'+WEAK+r' nào'+NOTQ, rep, s, flags=re.I)

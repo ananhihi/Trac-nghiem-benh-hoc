@@ -261,7 +261,7 @@
 "d": 1,
 "lv": "A",
 "t": "tf",
-"q": "Nhận định sau đây về các xét nghiệm đánh giá hội chứng viêm (như tốc độ máu lắng, sợi huyết, CRP) ở bệnh nhân Lupus ban đỏ hệ thống là ĐÚNG hay SÀI?\n\"Các xét nghiệm hội chứng viêm có giá trị quan trọng trong việc chẩn đoán xác định bệnh Lupus ban đỏ hệ thống.\"",
+"q": "Nhận định sau đây về các xét nghiệm đánh giá hội chứng viêm (như tốc độ máu lắng, sợi huyết, CRP) ở bệnh nhân Lupus ban đỏ hệ thống là ĐÚNG hay SAI?\n\"Các xét nghiệm hội chứng viêm có giá trị quan trọng trong việc chẩn đoán xác định bệnh Lupus ban đỏ hệ thống.\"",
 "o": [
 "Sai",
 "Đúng"
