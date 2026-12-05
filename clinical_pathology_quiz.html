@@ -29,7 +29,7 @@ nav.tabs{flex:none}nav.tabs button{white-space:nowrap}
 .brand .hdSrc{white-space:normal;max-width:430px;font-size:11.5px;line-height:1.35;opacity:.92;font-style:italic;margin-top:2px}
 @media (max-width:1100px) and (min-width:761px){nav.tabs button{padding:8px 9px}nav.tabs button .ic{margin-right:4px}.brand .hdSrc{max-width:none}}
 .brand svg{flex:none}
-@media (max-width:900px) and (min-width:761px){.hd{flex-wrap:wrap;row-gap:6px}.brand{flex:1 1 100%;white-space:normal}nav.tabs{margin-left:0;flex:1;justify-content:space-between}}
+
 @media (max-width:760px){header{position:relative}.brand{white-space:normal;min-width:0;flex:1}.brand .hdSrc{max-width:none;font-size:11px}}
 nav.tabs{display:flex;gap:4px;margin-left:auto}
 nav.tabs button{background:transparent;border:0;color:#fff;opacity:.85;padding:8px 14px;border-radius:999px;font-weight:600}
@@ -41,6 +41,7 @@ main{max-width:1180px;margin:0 auto;padding:16px 16px 120px}
 .prbox{margin-top:10px;padding:10px 12px;border-radius:12px;background:#fdf0f4;border:1px solid #f3c6d4}
 .guide{font-size:13.5px;color:var(--mute);margin:-4px 0 12px;background:#fff;border:1px dashed #c9d4ea;border-radius:10px;padding:8px 12px}
 .help{max-width:640px!important;max-height:86vh;overflow:auto}
+.hsrc{background:#eef4ff;border:1px solid #cfdcfb;border-radius:12px;padding:10px 12px;font-size:14px;color:#24407a;margin:4px 0 6px}
 .help h4{margin:14px 0 4px;color:var(--pri)}
 .help ul{margin:4px 0;padding-left:20px}.help li{margin:3px 0}
 .help kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;font-size:12px;background:var(--soft)}
@@ -363,11 +364,14 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 .fcempty{text-align:center;padding:40px 16px;color:var(--mute)}
 @media (max-width:600px){.fcacts{grid-template-columns:1fr 1fr}.fcacts .nav{display:none}.fcface{min-height:210px;padding:14px}.fcq{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.fccard,.fcmove.snap,.fcmove.fly,.fcbk{transition:none!important}.fcwrap.enter .fcmove{animation:none}}
+.actionbar .btn{white-space:nowrap}
+@media (max-width:1000px) and (min-width:761px){.actionbar .sum{flex:1 1 100%}.actionbar .sp{display:none}.actionbar .btn{flex:1;justify-content:center}}
+@media (max-width:760px){.actionbar .btn{flex-direction:column;gap:0;font-size:12.5px;line-height:1.2;padding:5px 4px;min-height:48px}.actionbar .btn .ai{font-size:17px}}
 </style>
 </head>
 <body>
 <header><div class="hd">
-  <div class="brand"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="rgba(255,255,255,.2)"/><path d="M25 10h14v15h15v14H39v15H25V39H10V25h15z" fill="#fff"/></svg><div>Trắc nghiệm Bệnh học<small id="hdSub"></small><small class="hdSrc">Ngân hàng câu hỏi được xây dựng dựa trên giáo trình Đại học Dược Hà Nội, bộ slide của thầy cô, đề cương của các anh/chị khóa trước</small></div></div>
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="rgba(255,255,255,.2)"/><path d="M25 10h14v15h15v14H39v15H25V39H10V25h15z" fill="#fff"/></svg><div>Trắc nghiệm Bệnh học<small id="hdSub"></small></div></div>
   <nav class="tabs" id="tabs">
     <button data-v="lib" class="on"><span class="ic">📚</span>Thư viện</button>
     <button data-v="prac"><span class="ic">✍️</span>Luyện tập</button>
@@ -426,10 +430,10 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 
 <div class="actionbar" id="abar"><div class="in">
   <div class="sum row" style="gap:14px"><span id="abSum"></span><label class="row" style="gap:6px;font-size:14px;flex-wrap:nowrap"><input type="checkbox" id="optShuf"> Trộn câu</label></div><span class="sp"></span>
-  <button class="btn" id="abList">📋 Danh sách</button>
-  <button class="btn" id="abExam">⏱️ Thi thử</button>
-  <button class="btn" id="abFc">🎴 Flashcard</button>
-  <button class="btn pri" id="abGo">▶ Luyện tập</button>
+  <button class="btn" id="abList"><span class="ai">📋</span>Danh sách</button>
+  <button class="btn" id="abExam"><span class="ai">⏱️</span>Thi thử</button>
+  <button class="btn" id="abFc"><span class="ai">🎴</span>Flashcard</button>
+  <button class="btn pri" id="abGo"><span class="ai">▶</span>Luyện tập</button>
 </div></div>
 
 <script>
@@ -1105,6 +1109,7 @@ function syncBox(){
 }
 
 const HELP=`<div class="row"><h3 style="flex:1">📖 Hướng dẫn sử dụng</h3><button class="btn sm ghost" data-x aria-label="Đóng">✕</button></div>
+<div class="hsrc">📚 Ngân hàng câu hỏi được xây dựng dựa trên giáo trình Đại học Dược Hà Nội, bộ slide của thầy cô, đề cương của các anh/chị khóa trước.</div>
 <h4>1. Chọn câu để học (tab Thư viện)</h4><ul>
 <li>Câu hỏi được xếp theo <b>9 nhóm → 33 bệnh</b>. Bấm tên nhóm để mở ra.</li>
 <li>Bấm nút mức độ cạnh tên bệnh (vd <b>▶ B · Trung bình</b>) để luyện ngay bộ đó.</li>
