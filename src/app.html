@@ -244,7 +244,14 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 @media (max-width:600px){.xopts{grid-template-columns:1fr}.xhero{padding:16px}.xhero h2{font-size:22px}.xclock{width:64px;height:64px}.xnums b{font-size:22px}}
 /* stats */
 .shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);gap:12px;margin-bottom:12px}
-.sico{font-size:34px;line-height:1;flex:none}.sbig small{white-space:nowrap}
+.sico{font-size:34px;line-height:1;flex:none}
+.scard.stk{flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding-left:20px}
+.srow{display:flex;align-items:center;gap:10px}
+.srow .sico{font-size:30px}
+.snum{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.sunit{font-size:13px;font-weight:700;line-height:1.2}
+.fireCard .snum,.fireCard .sunit{color:#e8590c}.zapCard .snum,.zapCard .sunit{color:#6a3fe0}
+.stk .muted{font-size:13px}.sbig small{white-space:nowrap}
 .scard{display:flex;align-items:center;gap:14px;padding:16px}
 .sbig{font-size:28px;font-weight:800;line-height:1.1}.sbig small{font-size:16px;color:var(--mute);font-weight:600}
 .fireCard{background:linear-gradient(140deg,#fff7ec,#fff);border-color:#ffd9a8}.fireCard .sbig{color:#ff6a1f}
@@ -267,7 +274,7 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 .slv{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
 .slvc{padding:12px 14px;border-top:4px solid var(--lc)}
 @media (max-width:900px){.shead{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:600px){.shead{grid-template-columns:1fr 1fr;gap:8px}.scard{flex-direction:row;align-items:center;gap:8px;padding:10px}.scard .ring{width:42px!important;height:42px!important}.scard .ring span{font-size:11px}.sbig{font-size:21px}.sbig small{display:block;font-size:11.5px;white-space:normal;line-height:1.25}.sico{font-size:22px}.scard .days{display:none}.scard .muted{font-size:12px;line-height:1.3}.sgrid{grid-template-columns:1fr}}
+@media (max-width:600px){.shead{grid-template-columns:1fr 1fr;gap:8px}.scard{flex-direction:row;align-items:center;gap:8px;padding:10px}.scard .ring{width:42px!important;height:42px!important}.scard .ring span{font-size:11px}.sbig{font-size:21px}.sbig small{display:block;font-size:11.5px;white-space:normal;line-height:1.25}.sico{font-size:22px}.srow .sico{font-size:22px}.snum{font-size:30px}.sunit{font-size:11.5px}.stk{align-items:flex-start;flex-direction:column}.scard .days{display:none}.scard .muted{font-size:12px;line-height:1.3}.sgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -772,8 +779,8 @@ function heroCards(nDays){
   return `<div class="shead">
     <div class="card scard"><div class="ring" style="--p:${d.length/all.length*100};--c:#1f4fd1;width:64px;height:64px"><span>${Math.round(d.length/all.length*100)}%</span></div><div><div class="sbig">${d.length.toLocaleString('vi')}<small>/${all.length.toLocaleString('vi')}</small></div><div class="muted">câu đã làm</div></div></div>
     <div class="card scard"><div class="ring" style="--p:${pct||0};--c:${tone(pct)};width:64px;height:64px"><span style="color:${tone(pct)}">${pct==null?'–':pct+'%'}</span></div><div><div class="sbig" style="font-size:20px">Tỉ lệ đúng</div><div class="muted">${ok} đúng · ${d.length-ok} sai</div></div></div>
-    <div class="card scard fireCard"><div class="sico">🔥</div><div style="min-width:0"><div class="sbig">${ds} <small style="color:#c2611d">ngày liên tiếp</small></div><div class="muted">${today?`hôm nay ${today} câu`:ds?'làm 1 câu để giữ chuỗi':'bắt đầu chuỗi hôm nay'} · kỷ lục ${S.bestDay||0}</div><div class="days">${cal}</div></div></div>
-    <div class="card scard zapCard"><div class="sico">⚡</div><div><div class="sbig">${S.cs||0} <small style="color:#6a3fe0">câu đúng liên tiếp</small></div><div class="muted">kỷ lục ${S.bestCs||0} câu · sai là về 0</div></div></div>
+    <div class="card scard stk fireCard"><div class="srow"><span class="sico">🔥</span><span class="snum">${ds}</span><span class="sunit">ngày<br>liên tiếp</span></div><div class="muted">${today?`Hôm nay ${today} câu`:ds?'Làm 1 câu để giữ chuỗi':'Bắt đầu chuỗi hôm nay'} · kỷ lục ${S.bestDay||0}</div><div class="days">${cal}</div></div>
+    <div class="card scard stk zapCard"><div class="srow"><span class="sico">⚡</span><span class="snum">${S.cs||0}</span><span class="sunit">câu đúng<br>liên tiếp</span></div><div class="muted">Kỷ lục ${S.bestCs||0} câu · sai là về 0</div></div>
   </div>`;
 }
 function renderStats(){
