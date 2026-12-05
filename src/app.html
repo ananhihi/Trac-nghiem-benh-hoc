@@ -210,7 +210,7 @@ mark{background:#fff0a8;border-radius:3px;padding:0 1px}
 .filters.closed .fbody{display:none}
 .streak{display:flex;align-items:center;gap:12px}
 .streak .big{font-size:26px;line-height:1}
-.days{display:flex;gap:4px;margin-top:6px}
+.days{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;max-width:100%}
 .days i{width:14px;height:14px;border-radius:4px;background:var(--soft);display:block}
 .days i.on{background:linear-gradient(140deg,#ffb020,#ff5a1f)}
 .zapCard .days i.ok{background:linear-gradient(140deg,#9b7bff,#6a3fe0)}.zapCard .days i.no{background:#f3a3ad}.days i.today{outline:2px solid #ffb020;outline-offset:1px}
@@ -889,7 +889,7 @@ function renderStats(){
   const ring=(a,c,sz=64)=>`<div class="ring" style="--p:${a.n?a.d/a.n*100:0};--c:${c};width:${sz}px;height:${sz}px"><span>${Math.round(a.n?a.d/a.n*100:0)}%</span></div>`;
   const tot=ag(all);
   let cal='';const days=S.days||{};for(let i=27;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const n=days[dkey(d)]||0;cal+=`<i class="${n?'on':''} ${i===0?'today':''}" title="${d.toLocaleDateString('vi')}: ${n} câu" style="${n?`opacity:${Math.min(1,.4+n/40)}`:''}"></i>`}
-  let h=heroCards(14)+`
+  let h=heroCards(7)+`
   <div class="slegend"><span><i style="background:#12924a"></i>Đúng ≥ 80%</span><span><i style="background:#e07a10"></i>50–79%</span><span><i style="background:#d1293d"></i>&lt; 50%</span><span class="muted">Thanh màu = phần đã làm (xanh đúng, đỏ sai)</span></div>
   <div class="sgrid">`;
   M.groups.forEach((g,gi)=>{const gq=all.filter(q=>q.g===gi),a=ag(gq);
