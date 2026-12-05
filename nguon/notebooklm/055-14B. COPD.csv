@@ -1,0 +1,79 @@
+﻿Question,Options,Correct answer,Rationale,Hint,Type,Also accepted,Key points
+"Theo hướng dẫn quốc tế (GOLD), bệnh phổi tắc nghẽn mạn tính (COPD) được định nghĩa là một bệnh lý có đặc điểm nổi bật nào sau đây về đường dẫn khí?","1. Tắc nghẽn đường dẫn khí có thể hồi phục hoàn toàn sau khi sử dụng thuốc giãn phế quản.
+2. Tắc nghẽn đường dẫn khí không hồi phục hoàn toàn và tiến triển nặng dần.
+3. Co thắt phế quản cấp tính chỉ xuất hiện thành cơn đột ngột và tự ngưng.
+4. Tắc nghẽn đường thở tạm thời do dị ứng thời tiết và có thể khỏi hoàn toàn.",Tắc nghẽn đường dẫn khí không hồi phục hoàn toàn và tiến triển nặng dần.,"COPD đặc trưng bởi sự giới hạn luồng khí thở ra kéo dài, không thể phục hồi hoàn toàn và có xu hướng xấu đi theo thời gian do đáp ứng viêm mạn tính.",Hãy chú ý đến tính chất hồi phục của luồng khí thở và diễn tiến của bệnh theo thời gian.,Multiple choice,,
+Yếu tố nguy cơ hàng đầu được đề cập nhiều nhất trong bệnh sinh và là nguyên nhân chủ yếu gây tử vong ở bệnh nhân COPD là gì?,"1. Sống trong môi trường đô thị có mức độ ô nhiễm không khí cao.
+2. Tiền sử chấn thương lồng ngực do tai nạn.
+3. Chế độ ăn giàu lipid và đường đơn kéo dài.
+4. Tiếp xúc với khói thuốc lá, thuốc lào (chủ động hoặc thụ động).","Tiếp xúc với khói thuốc lá, thuốc lào (chủ động hoặc thụ động).",Khói thuốc chiếm từ 80–90% nguyên nhân gây bệnh COPD và là yếu tố nguy cơ chính làm suy giảm nhanh chức năng hô hấp.,Cân nhắc yếu tố thói quen độc hại phổ biến tác động trực tiếp đến niêm mạc hô hấp qua đường hít.,Multiple choice,,
+Yếu tố di truyền được chứng minh rõ ràng nhất liên quan trực tiếp đến nguy cơ gia tăng mắc bệnh COPD là sự thiếu hụt bẩm sinh của chất nào?,"1. $\alpha_1$-antitrypsin
+2. C-reactive Protein (CRP)
+3. Tumor Necrosis Factor alpha (TNF-$\alpha$)
+4. Leukotriene B4 (LTB4)",$\alpha_1$-antitrypsin,"Đây là chất chủ yếu ức chế protease (như elastase); khi thiếu hụt bẩm sinh, protease sẽ phá hủy cấu trúc mô liên kết elastin ở phế nang gây khí phế thũng.",Đây là một chất đệm có vai trò chính trong việc ức chế enzyme tiêu protein (protease) bảo vệ nhu mô phổi.,Multiple choice,,
+"Đánh giá tính Đúng/Sai của phát biểu sau: ""Khác với tình trạng viêm vô khuẩn ở bệnh hen phế quản, bản chất tổn thương mạn tính trong COPD có liên quan chặt chẽ đến sự gia tăng bạch cầu trung tính và phản ứng khuếch đại với các chất độc hại nhiễm khuẩn.""","1. Sai
+2. Đúng",Đúng,"Viêm trong hen phế quản thường mang bản chất viêm dị ứng vô khuẩn (liên quan bạch cầu ái toan), còn COPD là phản ứng viêm nhiễm khuẩn/khuếch đại độc hại với sự tham gia nổi bật của bạch cầu trung tính và đại thực bào.",So sánh loại tế bào viêm ưu thế (bạch cầu trung tính vs bạch cầu ái toan) giữa hai bệnh lý hô hấp mạn tính này.,Multiple choice,,
+Những loại tế bào viêm nào dưới đây giữ vai trò chủ chốt trong mô hình viêm đặc trưng tại đường dẫn khí và nhu mô phổi ở bệnh nhân COPD?,"1. Tế bào Dưỡng bào (Mast cells) đóng vai trò khởi phát duy nhất.
+2. Đại thực bào (Macrophages)
+3. Bạch cầu trung tính (Neutrophils)
+4. Tế bào lympho T CD8+","Đại thực bào (Macrophages)
+Bạch cầu trung tính (Neutrophils)
+Tế bào lympho T CD8+","Đại thực bào tồn tại với số lượng lớn ở đường dẫn khí và nhu mô phổi, gia tăng giải phóng các chất trung gian hóa học gây viêm và protease.
+Bạch cầu trung tính tăng cao trong đờm bệnh nhân COPD, giải phóng các protease và làm tăng tiết nhầy ở đường hô hấp.
+Lympho T CD8+ tăng số lượng ở phế quản và nhu mô phổi, tiết interferon-$\gamma$ gây độc tế bào phế nang và phá hủy cấu trúc phổi.","Chọn các tế bào tham gia giải phóng protease, tiêu hủy cấu trúc phế nang và tăng tiết dịch nhầy mạn tính.",Multiple select,,
+"Để chẩn đoán xác định có rối loạn thông khí tắc nghẽn không hồi phục hoàn toàn ở bệnh nhân COPD, chỉ số $\text{FEV}_1/\text{FVC}$ sau test giãn phế quản phải đạt giá trị nào?","1. $\text{FEV}_1/\text{FVC} < 75\%$ nhưng test giãn phế quản dương tính
+2. $\text{FEV}_1/\text{FVC} \ge 80\%$
+3. $\text{FEV}_1/\text{FVC} > 90\%$
+4. $\text{FEV}_1/\text{FVC} < 70\%$ (hay $< 0{,}70$)","$\text{FEV}_1/\text{FVC} < 70\%$ (hay $< 0{,}70$)","Tiêu chuẩn vàng trên hô hấp ký để khẳng định tắc nghẽn đường dẫn khí cố định trong COPD là chỉ số $\text{FEV}_1/\text{FVC} < 0{,}70$ sau khi đã dùng thuốc giãn phế quản.",Đây là ngưỡng tỷ số giữa thể tích thở ra tối đa trong giây đầu và dung tích sống gắng sức được GOLD quy định.,Multiple choice,,
+"Ở bệnh nhân COPD thuộc thể Khí phế thũng chiếm ưu thế, thứ tự xuất hiện và đặc điểm của triệu chứng lâm sàng thường là gì?","1. Cơn khó thở kịch phát xuất hiện đột ngột về đêm và biến mất hoàn toàn sau vài giờ.
+2. Ho ra máu tươi lượng lớn đột ngột kèm sốt cao kéo dài.
+3. Ho khạc đờm nhiều kéo dài nhiều năm trước, sau đó mới bị khó thở.
+4. Khó thở xuất hiện trước, sau đó mới có ho và khạc đờm ít.","Khó thở xuất hiện trước, sau đó mới có ho và khạc đờm ít.","Khi tổn thương khí phế thũng (giãn phế nang) chiếm ưu thế, triệu chứng khó thở do giảm diện tích trao đổi khí sẽ rầm rộ ban đầu, ho khạc đờm chỉ xuất hiện sau và ít.",Căn nguyên của thể bệnh này là sự phá hủy phế nang làm giảm diện tích trao đổi khí trước khi tăng tiết dịch nhầy.,Multiple choice,,
+"Khi khám phổi ở một bệnh nhân COPD trong đợt cấp, bác sĩ có thể phát hiện được các dấu hiệu thực thể nào sau đây?","1. Lồng ngực hình thùng, gõ vang và rì rào phế nang giảm.
+2. Hội chứng đông đặc rõ rệt (Rung thanh tăng, gõ đục toàn bộ).
+3. Nghe phổi có ran rít và ran ngáy hai bên.
+4. Nghe phổi thấy xuất hiện ran ẩm.","Lồng ngực hình thùng, gõ vang và rì rào phế nang giảm.
+Nghe phổi có ran rít và ran ngáy hai bên.
+Nghe phổi thấy xuất hiện ran ẩm.","Hiện tượng ứ khí mạn tính trong phổi làm phế nang giãn rộng tạo nên hội chứng giãn phế nang (lồng ngực hình thùng, gõ vang, rì rào phế nang giảm).
+Tình trạng hẹp và co thắt đường dẫn khí trong đợt cấp tạo ra các tiếng ran rít, ran ngáy khi không khí qua đoạn hẹp.
+Sự tăng tiết dịch đờm và phản ứng viêm ứ đọng trong phế quản phế nang tạo ra ran ẩm khi thở.",Hãy tìm tập hợp các dấu hiệu của hội chứng giãn phế nang cùng sự hiện diện của các ran tắc nghẽn dịch tiết đường thở.,Multiple select,,
+"Theo phân loại mức độ tắc nghẽn đường hô hấp của GOLD (dựa trên chỉ số $\text{FEV}_1$ sau test giãn phế quản), bệnh nhân COPD được xếp vào Giai đoạn 3 (Mức độ nặng) khi trị số $\text{FEV}_1$ đạt mức nào?","1. $50\% \le \text{FEV}_1 < 80\%$ số lý thuyết
+2. $30\% \le \text{FEV}_1 < 50\%$ số lý thuyết
+3. $\text{FEV}_1 \ge 80\%$ số lý thuyết
+4. $\text{FEV}_1 < 30\%$ số lý thuyết",$30\% \le \text{FEV}_1 < 50\%$ số lý thuyết,GOLD phân loại mức độ nặng (Giai đoạn 3) khi chỉ số $\text{FEV}_1$ sau dùng thuốc giãn phế quản nằm trong khoảng từ $30\%$ đến dưới $50\%$ trị số lý thuyết.,"Xem xét thang phân loại 4 mức độ của GOLD, giai đoạn này nằm ngay trước giai đoạn rất nặng (< 30%).",Multiple choice,,
+Các chỉ số xét nghiệm và lâm sàng nào dưới đây được sử dụng để dự đoán tiên lượng nguy cơ tử vong tăng cao ở bệnh nhân COPD?,"1. Áp lực partial carbon dioxide máu động mạch $\text{PaCO}_2 > 46\text{ mmHg}$.
+2. Thể tích thở ra tối đa trong giây đầu $\text{FEV}_1 < 1\text{ L}$.
+3. Áp lực partial oxy máu động mạch $\text{PaO}_2 < 60\text{ mmHg}$.
+4. Tỷ số $\text{FEV}_1/\text{FVC} > 80\%$ sau test giãn phế quản.","Áp lực partial carbon dioxide máu động mạch $\text{PaCO}_2 > 46\text{ mmHg}$.
+Thể tích thở ra tối đa trong giây đầu $\text{FEV}_1 < 1\text{ L}$.
+Áp lực partial oxy máu động mạch $\text{PaO}_2 < 60\text{ mmHg}$.","Tăng $\text{CO}_2$ máu động mạch ($\text{PaCO}_2 > 46\text{ mmHg}$) thể hiện giảm thông khí phế nang nghiêm trọng và tăng nguy cơ tử vong.
+Chỉ số $\text{FEV}_1 < 1\text{ L}$ biểu hiện sự suy giảm chức năng thông khí nghiêm trọng và là một yếu tố dự báo tử vong quan trọng.
+Tình trạng thiếu oxy máu nặng với $\text{PaO}_2 < 60\text{ mmHg}$ phản ảnh suy hô hấp mạn tính làm tăng tỷ lệ tử vong.","Các chỉ số này thể hiện tình trạng suy giảm thể tích khí thở ra nghiêm trọng và biến đổi khí máu nặng (giảm $\text{O}_2$, tăng $\text{CO}_2$).",Multiple select,,
+"Vì sao ở bệnh nhân COPD giai đoạn rất nặng có suy hô hấp mạn tính, khi sử dụng liệu pháp oxy trị liệu tại nhà bắt buộc phải dùng oxy liều thấp qua xông mũi?","1. Nhằm hạn chế tình trạng khô niêm mạc mũi và nguy cơ gây chảy máu cam.
+2. Để tránh nguy cơ vỡ ngay lập tức các phế nang bị giãn.
+3. Vì oxy liều cao làm bất hoạt các thuốc giãn phế quản nhóm $\beta_2$-agonist.
+4. Do trung khu hô hấp của bệnh nhân đã trơ với $\text{CO}_2$ cao và chủ yếu dựa vào tín hiệu giảm $\text{O}_2$ máu để kích thích thở.",Do trung khu hô hấp của bệnh nhân đã trơ với $\text{CO}_2$ cao và chủ yếu dựa vào tín hiệu giảm $\text{O}_2$ máu để kích thích thở.,"Ở người COPD mạn tính nặng, nồng độ $\text{CO}_2$ máu cao kéo dài khiến trung tâm hô hấp ức chế phản ứng với $\text{CO}_2$; nếu cho thở oxy liều cao sẽ làm mất kích thích thở duy nhất từ tình trạng thiếu oxy, dẫn đến ngừng thở.",Liên quan đến phản ứng thích nghi mạn tính của trung tâm hô hấp đối với nồng độ $\text{CO}_2$ và $\text{O}_2$ trong máu.,Multiple choice,,
+"Dược chất nào vừa có tác dụng cắt đứt cầu nối disulfide làm giảm độ nhầy của đờm, vừa có vai trò là chất chống oxy hóa giúp làm giảm tần số đợt cấp ở bệnh nhân COPD?","1. Ipratropium bromide
+2. N-acetylcystein
+3. Bromhexin
+4. Salbutamol",N-acetylcystein,N-acetylcystein chứa nhóm thiosulphydryl tự do có khả năng cắt đứt cầu nối disulfide của mucoprotein trong đờm và hoạt động như một chất chống oxy hóa bảo vệ nhu mô phổi.,Tên hợp chất này thường xuất hiện trong nhóm thuốc long đờm có chứa tiền chất của glutathione.,Multiple choice,,
+Những biện pháp điều trị không dùng thuốc nào dưới đây được khuyến cáo áp dụng cho bệnh nhân COPD để hạn chế tiến triển và cải thiện chất lượng sống?,"1. Cai bỏ hoàn toàn thuốc lá, thuốc lào và tránh tiếp xúc môi trường ô nhiễm/khói bụi.
+2. Tập phục hồi chức năng hô hấp (tập thể dục, tập thở chúm môi, thở cơ hoành).
+3. Áp dụng chế độ ăn kiêng cắt giảm tối đa năng lượng để tránh béo phì.
+4. Tiêm vắc-xin phòng cúm hàng năm.","Cai bỏ hoàn toàn thuốc lá, thuốc lào và tránh tiếp xúc môi trường ô nhiễm/khói bụi.
+Tập phục hồi chức năng hô hấp (tập thể dục, tập thở chúm môi, thở cơ hoành).
+Tiêm vắc-xin phòng cúm hàng năm.","Bỏ thuốc lá là biện pháp duy nhất và quan trọng nhất giúp làm chậm đà suy giảm chức năng hô hấp ở người bệnh COPD.
+Phục hồi chức năng hô hấp giúp tăng sức bền cơ hô hấp, giảm ứ khí phổi và cải thiện khả năng vận động thể lực.
+Tiêm vắc-xin cúm giúp giảm nguy cơ nhiễm trùng hô hấp cấp, từ đó làm giảm tần suất xuất hiện đợt kịch phát và tỷ lệ tử vong.","Chọn các biện pháp liên quan đến việc loại bỏ nguyên nhân gây tổn thương, tăng cường chức năng cơ thở và phòng ngừa nhiễm trùng đường hô hấp.",Multiple select,,
+Biến chứng tim mạch mạn tính điển hình nhất xuất hiện ở giai đoạn muộn của COPD do tình trạng co thắt tiểu động mạch phổi và phá hủy mao mạch phế nang kéo dài là bệnh lý nào?,"1. Tâm phế mạn (phì đại và suy tim phải).
+2. Suy tim trái cấp tính do hẹp van hai lá.
+3. Viêm màng ngoài tim co thắt.
+4. Tăng huyết áp vô căn giai đoạn 3.",Tâm phế mạn (phì đại và suy tim phải).,"Tình trạng thiếu oxy mạn tính gây co thắt mạch phổi kết hợp giảm lưới mao mạch làm tăng áp lực động mạch phổi, lâu dần dẫn tới phì đại và suy thất phải (tâm phế mạn).",Tình trạng tăng áp lực động mạch phổi mạn tính sẽ làm tăng hậu gánh kéo dài cho ngăn tim nhận máu từ ngoại vi.,Multiple choice,,
+"Khi khai thác tiền sử và bệnh sử lâm sàng, những thông tin nào sau đây giúp định hướng chẩn đoán nghiêng về COPD nhiều hơn so với Hen phế quản?","1. Triệu chứng ho khạc đờm kéo dài ít nhất 3 tháng mỗi năm trong 2 năm liên tiếp.
+2. Tiền sử hút thuốc lá/thuốc lào nhiều năm (chỉ số Bao.Năm cao).
+3. Các cơn khó thở thường tự hết hoàn toàn hoặc hồi phục nhanh sau khi xịt thuốc giãn phế quản.
+4. Khó thở có tính chất tiến triển nặng dần liên tục theo thời gian và tăng lên khi gắng sức.","Triệu chứng ho khạc đờm kéo dài ít nhất 3 tháng mỗi năm trong 2 năm liên tiếp.
+Tiền sử hút thuốc lá/thuốc lào nhiều năm (chỉ số Bao.Năm cao).
+Khó thở có tính chất tiến triển nặng dần liên tục theo thời gian và tăng lên khi gắng sức.","Đây là tiêu chuẩn lâm sàng đặc trưng của viêm phế quản mạn tính - một thành tố chính nằm trong bệnh lý COPD.
+Tiền sử hút thuốc lá nặng là yếu tố nguy cơ căn bản nhất gặp ở 80-90% bệnh nhân COPD, trong khi hen phế quản liên quan nhiều đến cơ địa dị ứng.
+Khó thở liên tục và xấu dần theo năm tháng là đặc điểm của COPD, trái ngược với tính chất khó thở bộc phát thành cơn đột ngột rồi hết của hen.","Chú ý đến tiền sử thói quen độc hại, tính chất tiến triển cố định của khó thở và thời gian ho khạc đờm mạn tính.",Multiple select,,

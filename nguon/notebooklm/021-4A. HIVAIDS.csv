@@ -1,0 +1,91 @@
+﻿Question,Options,Correct answer,Rationale,Hint,Type,Also accepted,Key points
+"Trong hệ thống miễn dịch của cơ thể, loại tế bào chính bị virus HIV tấn công gây suy giảm nghiêm trọng về số lượng và rối loạn chức năng đầu tiên là gì?","1. Hồng cầu trưởng thành
+2. Tế bào lympho B
+3. Tế bào lympho T-CD8
+4. Tế bào lympho T-CD4",Tế bào lympho T-CD4,"HIV có ái tính đặc biệt với receptor CD4 trên bề mặt tế bào lympho T-CD4, dẫn đến phá hủy trực tiếp và gián tiếp dòng tế bào này, gây suy giảm miễn dịch trầm trọng.",Đây là loại tế bào lympho mang thụ thể bề mặt mà glycoprotein gp120 của HIV liên kết vào.,Multiple choice,,
+Kháng nguyên lớp vỏ nào của HIV đóng vai trò quyết định giúp virus gắn vào receptor CD4 trên màng tế bào đích?,"1. gp120
+2. p24
+3. p17
+4. gp41",gp120,Glycoprotein gp120 nằm ở lớp vỏ ngoài của HIV có chức năng đặc hiệu là tiếp cận và gắn vào receptor CD4 trên màng tế bào chủ.,Cấu trúc glycoprotein vỏ này gắn trực tiếp với vị trí nhận diện bề mặt tế bào lympho T.,Multiple choice,,
+Trẻ dưới 18 tháng tuổi sinh ra từ mẹ nhiễm HIV có thể dùng xét nghiệm tìm kháng thể kháng HIV trong máu để chẩn đoán xác định trẻ có nhiễm bệnh hay không. Nhận định này Đúng hay Sai?,"1. Sai
+2. Đúng",Sai,Trẻ sơ sinh nhận kháng thể IgG kháng HIV thụ động từ mẹ qua rau thai nên xét nghiệm kháng thể có thể dương tính giả; do đó phải dùng xét nghiệm trực tiếp tìm kháng nguyên/DNA (PCR) ở trẻ dưới 18 tháng.,Hãy xem xét sự truyền kháng thể thụ động từ mẹ sang thai nhi qua nhau thai.,Multiple choice,,
+Virus HIV lây truyền từ người sang người qua những con đường nào sau đây? (Chọn tất cả các đáp án đúng),"1. Qua côn trùng đốt như muỗi, kiến
+2. Đường quan hệ tình dục (đồng giới hoặc khác giới)
+3. Truyền từ mẹ sang con (qua nhau thai, khi sinh và cho con bú)
+4. Đường máu và các chế phẩm của máu","Đường quan hệ tình dục (đồng giới hoặc khác giới)
+Truyền từ mẹ sang con (qua nhau thai, khi sinh và cho con bú)
+Đường máu và các chế phẩm của máu","HIV có nồng độ cao trong tinh dịch và dịch âm đạo, dễ lây nhiễm qua các tổn thương niêm mạc khi quan hệ tình dục không an toàn.
+HIV có thể lây sang thai nhi qua rau thai, qua máu/dịch khi chuyển dạ và qua sữa mẹ trong quá trình nuôi con.
+Truyền máu, dùng chung bơm kim tiêm hoặc tiếp xúc vết thương hở với máu chứa HIV là con đường lây truyền trực tiếp và hiệu quả.",Nhớ lại ba con đường lây nhiễm sinh học chính của virus HIV đã được khuyến cáo.,Multiple select,,
+Giai đoạn nhiễm trùng khởi phát (giai đoạn 'cửa sổ') của nhiễm HIV có đặc điểm quan trọng nào sau đây?,"1. Nồng độ virus trong máu rất cao và nguy cơ lây nhiễm cao, dù các xét nghiệm kháng thể thông thường có thể âm tính.
+2. Kháng thể IgG đã xuất hiện với nồng độ rất cao làm virus hoàn toàn bị tiêu diệt.
+3. Bệnh nhân bắt buộc phải có các biểu hiện liệt thần kinh và u hạch Kaposi.
+4. Số lượng T-CD4 đã suy giảm nghiêm trọng xuống dưới $200/\text{mm}^3$ và xuất hiện nhiều triệu chứng AIDS.","Nồng độ virus trong máu rất cao và nguy cơ lây nhiễm cao, dù các xét nghiệm kháng thể thông thường có thể âm tính.","Ở giai đoạn cửa sổ (3 - 8 tuần đầu), HIV nhân lên mạnh mẽ gây tải lượng virus cao, nhưng cơ thể chưa kịp sản sinh đủ lượng kháng thể đạt ngưỡng phát hiện của test nhanh.",Thời kỳ này nguy hiểm đối với việc an toàn truyền máu do khả năng âm tính giả trên xét nghiệm sàng lọc kháng thể.,Multiple choice,,
+Một bệnh nhân nhiễm HIV được xác định đã chuyển sang giai đoạn AIDS khi đáp ứng tiêu chuẩn nào?,"1. Số lượng T-CD4 vẫn duy trì trên $500/\text{mm}^3$ máu và không có triệu chứng lâm sàng.
+2. Tỷ lệ T-CD4/T-CD8 đạt từ 1,5 đến 2,5.
+3. Số lượng tế bào T-CD4 giảm $< 200/\text{mm}^3$ máu hoặc xuất hiện các nhiễm trùng cơ hội nặng.
+4. Xét nghiệm huyết thanh xuất hiện kháng thể IgM chống p24 ở tuần thứ 3.",Số lượng tế bào T-CD4 giảm $< 200/\text{mm}^3$ máu hoặc xuất hiện các nhiễm trùng cơ hội nặng.,"AIDS là giai đoạn cuối của nhiễm HIV, đặc trưng bởi suy giảm miễn dịch nặng ($T-CD4 < 200/\text{mm}^3$) và sự bùng phát của các nhiễm trùng cơ hội hoặc u ác tính.",Chú ý ngưỡng số lượng tế bào T-CD4 nguy hiểm dẫn đến sự sụp đổ của hệ thống miễn dịch.,Multiple choice,,
+Chỉ số tỷ lệ tế bào $T-CD4 / T-CD8$ ở người bình thường và ở bệnh nhân AIDS biến đổi như thế nào?,"1. Bình thường $< 1$; ở bệnh nhân AIDS tỷ lệ này tăng lên $> 2,5$.
+2. Bình thường từ 3,0 – 5,0; ở bệnh nhân AIDS tỷ lệ này duy trì không đổi.
+3. Bình thường từ 0,5 – 1,0; ở bệnh nhân AIDS tỷ lệ này tăng rất cao.
+4. Bình thường từ 1,5 – 2,5; ở bệnh nhân AIDS tỷ lệ này giảm xuống $< 1$.","Bình thường từ 1,5 – 2,5; ở bệnh nhân AIDS tỷ lệ này giảm xuống $< 1$.","Ở người bình thường T-CD4 nhiều hơn T-CD8 nên tỷ lệ là 1,5 - 2,5. Khi bị HIV tiêu diệt T-CD4, chỉ số này đảo ngược xuống dưới 1.",Số lượng T-CD4 giảm nghiêm trọng trong khi T-CD8 ít biến đổi dẫn tới sự đảo ngược chỉ số này.,Multiple choice,,
+Các nhóm thuốc kháng virus (ARV) nào sau đây được áp dụng trong phác đồ điều trị đặc hiệu HIV/AIDS? (Chọn tất cả các đáp án đúng),"1. Nhóm kháng sinh diệt khuẩn beta-lactam
+2. Nhóm ức chế men sao chép ngược nucleoside (nRTIs) và không nucleoside (NNRTIs)
+3. Nhóm ức chế men Protease (PIs)
+4. Nhóm ức chế men Integrase","Nhóm ức chế men sao chép ngược nucleoside (nRTIs) và không nucleoside (NNRTIs)
+Nhóm ức chế men Protease (PIs)
+Nhóm ức chế men Integrase","Các thuốc này ngăn chặn quá trình sao chép RNA của virus thành DNA tổng hợp trong tế bào chủ.
+Thuốc ức chế men protease ngăn cản sự cắt phân chia chuỗi protein virus, làm cho hạt virus mới không hoàn thiện và không gây nhiễm.
+Thuốc làm ngưng quá trình tích hợp đoạn DNA của virus vào bộ gen DNA của tế bào chủ.",Nghĩ đến các enzym then chốt tham gia vào vòng đời nhân lên của Retrovirus.,Multiple select,,
+Enzym nào của HIV đóng vai trò xúc tác cho quá trình tích hợp bộ gen DNA của virus vào DNA của tế bào đích?,"1. Amylase
+2. Reverse Transcriptase (RT)
+3. Protease
+4. Integrase",Integrase,Enzym integrase xúc tác gắn đoạn DNA vừa được sao chép ngược của HIV nhập vào nhiễm sắc thể DNA của tế bào chủ.,Tên enzym này bắt nguồn từ thuật ngữ tiếng Anh có nghĩa là 'tích hợp'.,Multiple choice,,
+Hiện nay đã có vắc-xin phòng ngừa đặc hiệu virus HIV được cấp phép đưa vào sử dụng tiêm chủng rộng rãi. Nhận định này Đúng hay Sai?,"1. Sai
+2. Đúng",Sai,"Chưa có vắc-xin phòng HIV hiệu quả do virus thường xuyên thay đổi cấu trúc vỏ, có khả năng biến dị cao và các phân tử đường che đậy kháng nguyên.",Khả năng biến dị kháng nguyên nhanh chóng của lớp vỏ glycoprotein khiến việc tạo vắc-xin gặp rất nhiều khó khăn.,Multiple choice,,
+"Khi một người có nguy cơ cao phơi nhiễm với HIV (như bị kim tiêm dính máu chọc vào da), điều trị dự phòng sau phơi nhiễm (PEP) bằng ARV cần được tiến hành thời điểm nào là tốt nhất?","1. Chỉ cần uống 1 liều duy nhất trong vòng 24 giờ sau khi tiếp xúc.
+2. Chờ sau 2 tuần khi có kết quả xét nghiệm kháng thể dương tính rồi mới bắt đầu dùng thuốc trong 7 ngày.
+3. Càng sớm càng tốt, không quá 72 giờ và duy trì liên tục trong 4 tuần.
+4. Sau 1 tháng kể từ khi phơi nhiễm và uống kéo dài suốt đời.","Càng sớm càng tốt, không quá 72 giờ và duy trì liên tục trong 4 tuần.","Điều trị PEP cần được bắt đầu sớm nhất có thể (tốt nhất trong vài giờ đầu, tối đa 72 giờ) và dùng kéo dài 4 tuần để ngăn virus xâm nhập và nhân lên.",Thời gian vàng cho điều trị dự phòng phơi nhiễm khẩn cấp là mốc 72 giờ.,Multiple choice,,
+"Ở bệnh nhân HIV có lượng tế bào T-CD4 suy giảm xuống dưới $200/\text{mm}^3$, nguy cơ mắc nhiễm trùng cơ hội ở phổi đặc trưng nhất là bệnh nào?","1. Viêm âm đạo do nấm Candida
+2. Viêm phổi do Pneumocystis jirovecii (P. carinii)
+3. Viêm thực quản do Candida
+4. Nhiễm phức hợp Mycobacterium avium (MAC) lan tỏa",Viêm phổi do Pneumocystis jirovecii (P. carinii),Viêm phổi do Pneumocystis jirovecii là nhiễm trùng cơ hội điển hình và phổ biến nhất ở bệnh nhân AIDS có T-CD4 $< 200/\text{mm}^3$.,Đây là tác nhân gây viêm phổi vi nấm từng được mô tả đầu tiên trong các ca bệnh AIDS năm 1981.,Multiple choice,,
+Phức hợp liên quan AIDS (ARC - AIDS-Related Complex) ở giai đoạn tiền AIDS thường bao gồm các biểu hiện lâm sàng nào? (Chọn tất cả các đáp án đúng),"1. Sốt kéo dài, mệt mỏi, gầy sút $> 10\%$ trọng lượng cơ thể
+2. Tổn thương đông đặc toàn bộ hai phổi kèm tràn máu màng tim cấp tính
+3. Nhiễm Herpes simplex virus hoặc Varicella zoster virus tái phát nhiều lần
+4. Tiêu chảy kéo dài và viêm loét răng miệng kéo dài","Sốt kéo dài, mệt mỏi, gầy sút $> 10\%$ trọng lượng cơ thể
+Nhiễm Herpes simplex virus hoặc Varicella zoster virus tái phát nhiều lần
+Tiêu chảy kéo dài và viêm loét răng miệng kéo dài","Sốt không rõ nguyên nhân và sụt cân nhanh $> 10\%$ thể trọng là dấu hiệu toàn thân đặc trưng của ARC.
+Sự suy giảm miễn dịch nhẹ - trung bình làm các virus nhóm Herpes bùng phát và tái nhiễm liên tục trên da, niêm mạc.
+Tổn thương niêm mạc đường tiêu hóa và miệng kéo dài dai dẳng là triệu chứng cận AIDS thường gặp.","Xem xét các dấu hiệu toàn thân, tiêu hóa và da niêm mạc dai dẳng xuất hiện trước khi bùng phát AIDS đầy đủ.",Multiple select,,
+Bệnh ác tính thường gặp nhất đặc trưng cho giai đoạn AIDS (do sự bùng phát ung thư mạch máu dưới da và hạch) là gì?,"1. Kaposi sarcoma
+2. Carcinoma tế bào tuyến giáp
+3. Ung thư phế quản tế bào nhỏ
+4. Ung thư tế bào gan nguyên phát (HCC)",Kaposi sarcoma,"Kaposi sarcoma là một dạng ung thư mạch máu biểu hiện bằng các nốt/mảng màu tím xám trên da và niêm mạc, rất đặc trưng ở người suy giảm miễn dịch do AIDS.",Khối u này tạo nên các tổn thương sẫm màu tím bầm trên da và hạch lympho.,Multiple choice,,
+"Trong các phác đồ dự phòng nhiễm trùng cơ hội cho bệnh nhân nhiễm HIV, thuốc Isoniazid được chỉ định chủ yếu để dự phòng bệnh nào?","1. Viêm phổi do Pneumocystis jirovecii
+2. Nhiễm Cytomegalovirus (CMV)
+3. Nhiễm nấm Candida toàn thân
+4. Bệnh Lao (Tuberculosis)",Bệnh Lao (Tuberculosis),Isoniazid (INH) được sử dụng rộng rãi để điều trị dự phòng lao bùng phát ở người nhiễm HIV có nguy cơ cao.,Đây là thuốc hàng đầu trong phác đồ điều trị và dự phòng vi khuẩn Mycobacterium.,Multiple choice,,
+"Cơ chế tác dụng của nhóm thuốc NNRTIs (ức chế sao chép ngược không nucleoside) như efavirenz, nevirapine là gì?","1. Ngăn cản sự hòa màng và chui vào trong tế bào chủ của virus.
+2. Cạnh tranh vị trí gắn với các nucleoside tự nhiên làm ngưng kéo dài chuỗi DNA.
+3. Gắn trực tiếp và biến đổi trung tâm hoạt động của enzym Reverse Transcriptase.
+4. Ức chế enzym Protease cắt phân chia chuỗi polyprotein.",Gắn trực tiếp và biến đổi trung tâm hoạt động của enzym Reverse Transcriptase.,NNRTIs ức chế RT trực tiếp bằng cách gắn thẳng vào vị trí hoạt động của enzym mà không cần tranh chấp với các nucleoside nội bào.,"Khác với NRTIs, nhóm này gắn trực tiếp vào enzym mà không cần cấu trúc giả nucleoside.",Multiple choice,,
+"Nguyên tắc điều trị ARV hiện nay khuyến cáo phối hợp ít nhất 3 loại thuốc kháng virus, khởi động ngay khi phát hiện nhiễm HIV và phải uống liên tục suốt đời. Nhận định này Đúng hay Sai?","1. Sai
+2. Đúng",Đúng,"Việc phối hợp ít nhất 3 thuốc ARV giúp chế ngự tối đa sự nhân lên của virus, hạn chế tối đa nguy cơ đột biến kháng thuốc và duy trì hệ miễn dịch.",Hãy suy ngẫm về nguyên tắc phối hợp thuốc nhằm tránh hiện tượng kháng thuốc của virus.,Multiple choice,,
+Những biện pháp nào sau đây thuộc về dự phòng không đặc hiệu lây nhiễm HIV trong cộng đồng? (Chọn tất cả các đáp án đúng),"1. Không dùng chung bơm kim tiêm và tiệt trùng đúng quy trình các dụng cụ y tế
+2. Sử dụng bao cao su đúng cách khi quan hệ tình dục
+3. Kiểm tra và sàng lọc HIV nghiêm ngặt đối với máu và chế phẩm máu trước khi truyền
+4. Tiêm vắc-xin phòng HIV định kỳ 6 tháng một lần cho người có nguy cơ cao","Không dùng chung bơm kim tiêm và tiệt trùng đúng quy trình các dụng cụ y tế
+Sử dụng bao cao su đúng cách khi quan hệ tình dục
+Kiểm tra và sàng lọc HIV nghiêm ngặt đối với máu và chế phẩm máu trước khi truyền","Loại bỏ hoàn toàn con đường lây truyền chéo qua máu và dụng cụ sắc nhọn dính máu.
+Sử dụng bao cao su giúp ngăn ngừa sự tiếp xúc trực tiếp với dịch sinh dục chứa HIV.
+Đảm bảo an toàn truyền máu là biện pháp kiểm soát nguồn lây y tế quan trọng.",Dự phòng không đặc hiệu tập trung vào việc cắt đứt các đường lây truyền virus.,Multiple select,,
+"Để giảm thiểu tối đa nguy cơ lây truyền HIV từ mẹ sang con, phụ nữ mang thai nhiễm HIV cần được can thiệp biện pháp nào?","1. Cho trẻ bú mẹ hoàn toàn trong 6 tháng đầu để tăng cường sức đề kháng tự nhiên mà không cần dùng thuốc.
+2. Ngừng toàn bộ thuốc ARV trong 3 tháng đầu để tránh gây dị tật thai nhi.
+3. Chỉ cần sinh mổ chủ động mà không cần dùng thuốc kháng ARV.
+4. Điều trị thuốc ARV (như zidovudine/nevirapine) cho mẹ trong thai kỳ, kiểm soát lúc sinh và không cho con bú sữa mẹ.","Điều trị thuốc ARV (như zidovudine/nevirapine) cho mẹ trong thai kỳ, kiểm soát lúc sinh và không cho con bú sữa mẹ.","Phác đồ ARV làm giảm tải lượng virus xuống mức rất thấp, kết hợp quản lý quá trình sinh và thay thế sữa mẹ bằng sữa công thức sẽ giảm tỷ lệ lây truyền xuống dưới 2%.","Cần kết hợp giữa điều trị thuốc kháng virus, can thiệp lúc sinh và phương pháp nuôi trẻ.",Multiple choice,,
+"Kháng thể kháng HIV thuộc lớp (typ) nào thường xuất hiện ổn định trong huyết thanh ở giai đoạn nhiễm trùng tiềm tàng, giúp dễ dàng phát hiện bằng các test sàng lọc?","1. IgE
+2. IgD
+3. IgG
+4. IgM",IgG,"Ở giai đoạn mạn tính/tiềm tàng (kéo dài nhiều năm), kháng thể đặc hiệu kháng HIV chủ yếu thuộc lớp IgG, tồn tại bền vững trong máu.",Đây là lớp kháng thể chính trong đáp ứng miễn dịch thứ phát kéo dài.,Multiple choice,,

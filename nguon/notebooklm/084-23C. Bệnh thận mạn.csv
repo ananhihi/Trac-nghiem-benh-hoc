@@ -1,0 +1,109 @@
+﻿Question,Options,Correct answer,Rationale,Hint,Type,Also accepted,Key points
+"Một bệnh nhân nam 58 tuổi có kết quả xét nghiệm mức lọc cầu thận ước tính (eGFR) là $52\text{ mL/phút/1,73m}^2$ kéo dài liên tục trong 4 tháng, không phát hiện bất thường về cấu trúc thận hay đạm niệu. Theo định nghĩa và tiêu chuẩn chẩn đoán của KDIGO, tình trạng của bệnh nhân này được kết luận như thế nào?","1. Được xếp vào giai đoạn tổn thương thận nghi ngờ và cần sinh thiết thận để xác định.
+2. Chưa đủ tiêu chuẩn chẩn đoán bệnh thận mạn vì không có protein niệu hoặc tổn thương cấu trúc thận.
+3. Chỉ được chẩn đoán là suy thận cấp tiến triển vì thời gian theo dõi 4 tháng là chưa đủ.
+4. Đã đủ tiêu chuẩn chẩn đoán bệnh thận mạn vì giảm MLCT dưới $60\text{ mL/phút/1,73m}^2$ kéo dài trên 3 tháng.","Đã đủ tiêu chuẩn chẩn đoán bệnh thận mạn vì giảm MLCT dưới $60\text{ mL/phút/1,73m}^2$ kéo dài trên 3 tháng.","Theo định nghĩa, bất kỳ trường hợp nào có mức lọc cầu thận giảm dưới $60\text{ mL/phút/1,73m}^2$ kéo dài trên 3 tháng (dù có hay không có dấu hiệu tổn thương thận khác) đều đủ điều kiện chẩn đoán bệnh thận mạn.",Chú ý mốc thời gian tối thiểu 3 tháng và ngưỡng MLCT độc lập cho phép chẩn đoán bệnh thận mạn.,Multiple choice,,
+"Tính độ thanh thải Creatinin (CrCl) theo công thức Cockcroft-Gault cho một bệnh nhân nữ 60 tuổi, nặng $50\text{ kg}$, có nồng độ Creatinin máu $\text{sCr} = 2{,}0\text{ mg/dL}$. Giá trị CrCl tính được là bao nhiêu?","1. $19{,}8\text{ mL/phút}$
+2. $31{,}5\text{ mL/phút}$
+3. $23{,}6\text{ mL/phút}$
+4. $27{,}8\text{ mL/phút}$","$23{,}6\text{ mL/phút}$","Công thức Cockcroft-Gault cho nữ: $\text{CrCl} = \frac{(140 - \text{tuổi}) \times \text{cân nặng} \times 0{,}85}{72 \times \text{sCr}} = \frac{(140 - 60) \times 50 \times 0{,}85}{72 \times 2{,}0} = \frac{80 \times 50 \times 0{,}85}{144} = \frac{3400}{144} \approx 23{,}61\text{ mL/phút}$.","Nhớ áp dụng hệ số hiệu chỉnh 0,85 dành riêng cho giới tính nữ trong công thức Cockcroft-Gault.",Multiple choice,,
+"Theo phân loại giai đoạn bệnh thận mạn của KDIGO 2012, một bệnh nhân có mức lọc cầu thận (MLCT) là $35\text{ mL/phút/1,73m}^2$ được xếp vào giai đoạn nào?","1. Giai đoạn 3a
+2. Giai đoạn 4
+3. Giai đoạn 3b
+4. Giai đoạn 2",Giai đoạn 3b,"KDIGO 2012 chia giai đoạn 3 thành 3a ($45 - 59\text{ mL/phút/1,73m}^2$) và 3b ($30 - 44\text{ mL/phút/1,73m}^2$). Do đó $35\text{ mL/phút/1,73m}^2$ thuộc giai đoạn 3b.","Giai đoạn 3 theo KDIGO 2012 được tách thành hai tiểu giai đoạn với mốc phân chia ở mức 45 mL/phút/1,73m².",Multiple choice,,
+"Những nguyên nhân nào dưới đây góp phần trực tiếp gây nên tình trạng thiếu máu mạn tính, không hồi phục ở bệnh nhân suy thận mạn?","1. Giảm hấp thu các nguyên liệu tạo máu như sắt, vitamin B12 và acid folic do rối loạn tiêu hóa.
+2. Giảm tổng hợp Erythropoietin (EPO) do tổn thương các nephron chức năng ở thận.
+3. Tăng bài tiết renin làm hủy hoại trực tiếp màng tế bào hồng cầu trong lòng mạch.
+4. Hội chứng ure máu cao gây ức chế tủy xương và làm giảm đời sống hồng cầu.","Giảm hấp thu các nguyên liệu tạo máu như sắt, vitamin B12 và acid folic do rối loạn tiêu hóa.
+Giảm tổng hợp Erythropoietin (EPO) do tổn thương các nephron chức năng ở thận.
+Hội chứng ure máu cao gây ức chế tủy xương và làm giảm đời sống hồng cầu.","Độc tố uremic gây tổn thương niêm mạc tiêu hóa, chán ăn, buồn nôn, dẫn đến thiếu hụt nguyên liệu tổng hợp hồng cầu.
+Thận đảm nhiệm sản xuất khoảng 90% EPO cơ thể; suy giảm nephron làm thiếu hụt EPO, gây giảm biệt hóa dòng hồng cầu.
+Tích tụ các độc tố uremic trong máu làm tăng phá hủy hồng cầu ngoại vi (rút ngắn đời sống xuống còn ~60 ngày) và ức chế tủy xương tạo máu.","Cân nhắc cả nguyên nhân nội tiết (hormone thận), tác động của độc tố uremic lên tủy xương/hồng cầu và khâu dinh dưỡng.",Multiple select,,
+Cơ chế chính dẫn đến tình trạng loạn dưỡng xương và cường cận giáp thứ phát ở bệnh nhân suy thận mạn là gì?,"1. Ứ đọng Acid Uric tại các khớp $\rightarrow$ kích thích tuyến cận giáp tăng tiết calcitonin gây hủy xương.
+2. Giảm tổng hợp $1,25(\text{OH})_2\text{D}_3$ tại ống thận $\rightarrow$ giảm hấp thu $\text{Ca}^{2+}$ ở ruột $\rightarrow$ hạ $\text{Ca}^{2+}$ máu $\rightarrow$ kích thích tuyến cận giáp tăng tiết $\text{PTH}$.
+3. Tăng tổng hợp Erythropoietin $\rightarrow$ ức chế quá trình khoáng hóa xương và gây tiêu xương lan tỏa.
+4. Tăng đào thải Calci qua nước tiểu $\rightarrow$ tăng $\text{Ca}^{2+}$ máu $\rightarrow$ ức chế hoạt động của tế bào tạo xương.","Giảm tổng hợp $1,25(\text{OH})_2\text{D}_3$ tại ống thận $\rightarrow$ giảm hấp thu $\text{Ca}^{2+}$ ở ruột $\rightarrow$ hạ $\text{Ca}^{2+}$ máu $\rightarrow$ kích thích tuyến cận giáp tăng tiết $\text{PTH}$.","Ống thận bị suy thoái làm giảm enzyme biến đổi Vitamin D thành dạng hoạt tính $1,25(\text{OH})_2\text{D}_3$, dẫn đến giảm hấp thu calci ở ruột, hạ calci máu và kích hoạt tuyến cận giáp tăng tiết PTH để huy động calci từ xương.",Hãy theo dõi chuỗi phản ứng bắt đầu từ việc giảm sản xuất dạng hoạt tính của Vitamin D tại ống thận.,Multiple choice,,
+"Hầu hết bệnh nhân bệnh thận mạn có kích thước thận teo nhỏ trên siêu âm. Tuy nhiên, những bệnh lý nào sau đây là ngoại lệ khi có thể gặp kích thước thận bình thường hoặc to dù đã có suy thận mạn?","1. Viêm cầu thận mạn do liên cầu
+2. Bệnh thận đa nang
+3. Bệnh thận Lupus
+4. Bệnh thận do đái tháo đường","Bệnh thận đa nang
+Bệnh thận Lupus
+Bệnh thận do đái tháo đường","Sự phát triển liên tục của các nang chứa dịch làm thể tích toàn bộ hai thận tăng lên rất lớn mặc dù nhu mô thận lành bị chèn ép suy thoái.
+Tổn thương viêm thâm nhiễm mô kẽ và lắng đọng phức hợp miễn dịch cấp/mạn trong Lupus có thể giữ cho kích thước thận không bị teo nhỏ.
+Tình trạng phì đại cầu thận và biến đổi cấu trúc màng đáy do đái tháo đường làm thận duy trì hoặc tăng kích thước ngay cả khi đã suy chức năng.","Tìm các nguyên nhân gây thâm nhiễm, phì đại cấu trúc hoặc tích tụ dạng nang trong nhu mô thận.",Multiple select,,
+Phát biểu nào sau đây đúng về cơ chế và mục tiêu kiểm soát tăng huyết áp ở bệnh nhân bệnh thận mạn?,"1. Cơ chế chính là do thiếu hụt erythropoietin; mục tiêu huyết áp luôn duy trì dưới $110/70\text{ mmHg}$ cho mọi giai đoạn.
+2. Tăng huyết áp chỉ xuất hiện ở giai đoạn 1 và tự biến mất ở giai đoạn 5; mục tiêu là không cần dùng thuốc.
+3. Cơ chế chính do ứ đọng nước, muối và hoạt hóa hệ RAAS; mục tiêu huyết áp là $< 130/80\text{ mmHg}$ nếu tỷ lệ Albumin/Creatinine nước tiểu (UACR) $> 30\text{ mg/g}$.
+4. Cơ chế do giảm sản xuất renin tại phức hợp cạnh cầu thận; mục tiêu huyết áp là $< 140/90\text{ mmHg}$ khi UACR $> 300\text{ mg/g}$.","Cơ chế chính do ứ đọng nước, muối và hoạt hóa hệ RAAS; mục tiêu huyết áp là $< 130/80\text{ mmHg}$ nếu tỷ lệ Albumin/Creatinine nước tiểu (UACR) $> 30\text{ mg/g}$.","Tăng huyết áp trong CKD xuất phát từ ứ muối nước và tăng tiết renin. Khi có đạm niệu ($UACR > 30\text{ mg/g}$), mục tiêu kiểm soát huyết áp nghiêm ngặt hơn ($< 130/80\text{ mmHg}$) để bảo vệ màng lọc cầu thận.",Xét đến ảnh hưởng của mức độ đạm niệu (UACR) đến ngưỡng huyết áp mục tiêu được khuyến cáo.,Multiple choice,,
+Bệnh nhân mắc bệnh thận mạn giai đoạn 4 - 5 thường xuất hiện những rối loạn điện giải và thăng bằng kiềm toan nào sau đây?,"1. Giảm Calcium máu và tăng Phospho máu
+2. Toan chuyển hóa (đặc biệt khi MLCT $< 25\text{ mL/phút}$)
+3. Kiềm chuyển hóa do tăng tái hấp thu Bicarbonate vượt ngưỡng
+4. Tăng Potassium (Kali) máu","Giảm Calcium máu và tăng Phospho máu
+Toan chuyển hóa (đặc biệt khi MLCT $< 25\text{ mL/phút}$)
+Tăng Potassium (Kali) máu","Tích số $[\text{Ca}] \times [\text{P}]$ hằng định; sự giảm đào thải phospho tại thận gây tăng phospho máu, phối hợp với giảm hấp thu calci ở ruột làm calci máu giảm.
+Thận suy giảm khả năng bài tiết các acid cố định ($H^+$) và giảm tái hấp thu/sản xuất bicarbonate, dẫn đến toan máu chuyển hóa.
+Giảm số lượng nephron và giảm mức lọc cầu thận làm suy giảm khả năng bài tiết $\text{K}^+$ ở ống thận xa, gây nguy cơ tăng kali máu nguy hiểm.","Nhớ lại quy luật biến thiên đối lập giữa Calcium và Phospho, cũng như khả năng bài tiết $H^+$ và $K^+$ của thận khi suy nặng.",Multiple select,,
+"Trong phân loại nguyên nhân gây bệnh thận mạn, trường hợp nào sau đây được xếp vào nhóm 'Bệnh thận thứ phát do bệnh toàn thân'?","1. Loạn dưỡng xơ cơ động mạch thận
+2. Bệnh thận Lupus ban đỏ hệ thống
+3. Thận đa nang di truyền
+4. Bệnh cầu thận tổn thương tối thiểu nguyên phát",Bệnh thận Lupus ban đỏ hệ thống,Lupus ban đỏ hệ thống là một bệnh tự miễn toàn thân gây tổn thương thứ phát tại cầu thận và mô kẽ thận.,Chọn bệnh lý mà tổn thương thận là hậu quả của một bệnh lý tự miễn hoặc chuyển hóa ảnh hưởng toàn cơ thể.,Multiple choice,,
+"Phát biểu nào sau đây đúng hay sai về việc sử dụng thuốc chống đái tháo đường Metformin ở bệnh nhân có bệnh thận mạn?
+
+'Metformin được khuyến cáo chống chỉ định hoặc dừng sử dụng khi mức lọc cầu thận (eGFR) giảm dưới $60\text{ mL/phút/1,73m}^2$ (hoặc theo một số hướng dẫn là dưới $30\text{ mL/phút/1,73m}^2$) do nguy cơ ngộ độc gây nhiễm toan lactic nặng.'","1. Đúng
+2. Sai",Đúng,"Metformin thải trừ qua thận; khi MLCT giảm sâu, thuốc bị tích lũy làm tăng nguy cơ biến chứng nhiễm toan lactic tử vong cao, do đó bắt buộc phải chỉnh liều hoặc chống chỉ định theo mốc MLCT quy định.",Suy ngẫm về đường thải trừ của Metformin và nguy cơ biến chứng chuyển hóa nghiêm trọng khi chức năng thận suy giảm.,Multiple choice,,
+"Dựa trên các nguyên tắc điều trị bệnh thận mạn theo giai đoạn, những biện pháp nào dưới đây là thích hợp ở bệnh nhân giai đoạn 4 (MLCT $15 - 29\text{ mL/phút/1,73m}^2$)?","1. Đánh giá, phát hiện và điều trị các biến chứng của suy thận mạn (như thiếu máu, loạn dưỡng xương, rối loạn điện giải).
+2. Chuẩn bị các điều kiện cho điều trị thay thế thận (tạo cầu nối động-tĩnh mạch AVF, tư vấn lọc máu/ghép thận).
+3. Khống chế lượng đạm (protein) trong chế độ ăn khoảng $0{,}8\text{ g/kg/ngày}$ và ưu tiên đạm có giá trị sinh học cao.
+4. Bắt buộc tiến hành lọc máu chu kỳ ngay lập tức dù bệnh nhân hoàn toàn không có triệu chứng ure máu cao.","Đánh giá, phát hiện và điều trị các biến chứng của suy thận mạn (như thiếu máu, loạn dưỡng xương, rối loạn điện giải).
+Chuẩn bị các điều kiện cho điều trị thay thế thận (tạo cầu nối động-tĩnh mạch AVF, tư vấn lọc máu/ghép thận).
+Khống chế lượng đạm (protein) trong chế độ ăn khoảng $0{,}8\text{ g/kg/ngày}$ và ưu tiên đạm có giá trị sinh học cao.","Ở giai đoạn 4, các biến chứng đã xuất hiện rõ rệt và cần được can thiệp tích cực để cải thiện chất lượng sống.
+Giai đoạn 4 là thời điểm quan trọng để chuẩn bị tâm lý và đường vào mạch máu trước khi bệnh nhân tiến triển sang giai đoạn 5.
+Khi MLCT $< 30\text{ mL/phút}$, giảm lượng protein nhập vào giúp làm giảm tích tụ nitơ phi protein và giảm tải áp lực lọc cho các nephron còn lại.","Giai đoạn 4 là giai đoạn suy giảm nặng, vừa phải điều trị biến chứng vừa phải chuẩn bị cho phương án thay thế thận tương lai.",Multiple select,,
+"Trong bệnh thận mạn, tại sao cùng sản sinh tại phức hợp cạnh cầu thận và mô kẽ thận nhưng nồng độ Renin lại tăng cao trong khi Erythropoietin (EPO) lại giảm sút nghiêm trọng?","1. Renin và EPO chuyển hóa lẫn nhau; khi Renin tăng sẽ làm thoái hóa hoàn toàn các phân tử EPO trong máu.
+2. Renin được sản xuất từ gan nên không bị ảnh hưởng bởi tổn thương thận, còn EPO chỉ sản xuất duy nhất tại thận.
+3. Erythropoietin bị phân hủy bởi nồng độ Glucose máu tăng cao, còn Renin bị kích thích bởi tình trạng hạ huyết áp kéo dài.
+4. Tổn thương nhu mô gây giảm tưới máu thận kích thích phản ứng tăng tiết Renin để nâng huyết áp, trong khi các tế bào mô kẽ sản xuất EPO bị xơ hóa và phá hủy làm giảm tổng hợp EPO.","Tổn thương nhu mô gây giảm tưới máu thận kích thích phản ứng tăng tiết Renin để nâng huyết áp, trong khi các tế bào mô kẽ sản xuất EPO bị xơ hóa và phá hủy làm giảm tổng hợp EPO.","Giảm dòng máu đến cầu thận do xơ mạch/tổn thương kích thích phức hợp cạnh cầu thận tăng tiết Renin; ngược lại, sự sụt giảm số lượng nephron và xơ hóa mô kẽ làm mất các tế bào chịu trách nhiệm sản xuất EPO.",Phân biệt giữa phản ứng sinh lý thần kinh-nội tiết khi thận bị thiếu tưới máu (Renin) và sự mất mát cơ học của các tế bào nội tiết mô kẽ (EPO).,Multiple choice,,
+Hội chứng Ure máu cao (Uremic Syndrome) ở bệnh nhân suy thận mạn giai đoạn cuối biểu hiện lâm sàng phức tạp trên nhiều hệ cơ quan. Những triệu chứng nào dưới đây thuộc hội chứng này?,"1. Cơ xương khớp: tăng mật độ xương bất thường gây cứng khớp toàn thân.
+2. Hô pháp: khó thở, nhịp thở Kussmaul (sâu, nhanh) do nhiễm toan chuyển hóa.
+3. Thần kinh: nhức đầu, mệt mỏi, lơ mơ, vật vã, co giật và hôn mê.
+4. Tiêu hóa: chán ăn, buồn nôn, nôn, hơi thở có mùi khai, tiêu chảy hoặc xuất huyết tiêu hóa.","Hô pháp: khó thở, nhịp thở Kussmaul (sâu, nhanh) do nhiễm toan chuyển hóa.
+Thần kinh: nhức đầu, mệt mỏi, lơ mơ, vật vã, co giật và hôn mê.
+Tiêu hóa: chán ăn, buồn nôn, nôn, hơi thở có mùi khai, tiêu chảy hoặc xuất huyết tiêu hóa.","Tình trạng toan máu nặng kích thích trung tâm hô hấp tăng thông khí bù trừ bằng kiểu thở Kussmaul.
+Độc tố uremic tích tụ qua màng mạch máu não gây nhiễm độc thần kinh trung ương từ mức độ nhẹ đến coma.
+Ure tăng cao chuyển hóa thành ammonia gây viêm đét niêm mạc đường tiêu hóa và tạo mùi khai đặc trưng.","Nhận diện các tác động của độc tố nitơ phi protein tích tụ lên não, niêm mạc ống tiêu hóa và trung tâm hô hấp.",Multiple select,,
+"Theo tiêu chuẩn KDIGO, mục tiêu điều trị thiếu máu ở bệnh nhân bệnh thận mạn bằng các chất kích thích tạo hồng cầu (ESA/EPO) là nâng nồng độ Hemoglobin (Hb) đạt mức bao nhiêu?","1. $11 - 12\text{ g/dL}$ (hoặc không vượt quá $13\text{ g/dL}$)
+2. $9 - 10\text{ g/dL}$
+3. $7 - 8\text{ g/dL}$
+4. $14 - 16\text{ g/dL}$",$11 - 12\text{ g/dL}$ (hoặc không vượt quá $13\text{ g/dL}$),Khuyến cáo điều trị thiếu máu trong CKD duy trì Hb ở mức $11 - 12\text{ g/dL}$; nâng Hb quá cao ($> 13\text{ g/dL}$) làm tăng nguy cơ biến cố tắc mạch và nguy cơ tim mạch.,Cân bằng giữa việc cải thiện triệu chứng thiếu máu và việc tránh nguy cơ huyết khối tim mạch do máu quá đặc.,Multiple choice,,
+"Để phân biệt một tình trạng Suy thận cấp (AKI) với một đợt tiến triển nặng của Bệnh thận mạn (CKD) trên lâm sàng, dấu hiệu cận lâm sàng nào sau đây mang giá trị gợi ý bệnh mạn tính cao nhất?","1. Nồng độ Creatinin máu tăng đột ngột gấp 2 lần so với mốc bình thường trong 48 giờ.
+2. Nước tiểu có màu đỏ đại thể do đái máu hồng cầu.
+3. Hình ảnh siêu âm ghi nhận hai thận teo nhỏ, nhu mô tăng âm, mất phân biệt vỏ tủy.
+4. Có biểu hiện phù toàn thân mềm, ấn lõm.","Hình ảnh siêu âm ghi nhận hai thận teo nhỏ, nhu mô tăng âm, mất phân biệt vỏ tủy.",Hình ảnh hai thận teo nhỏ và biến đổi cấu trúc nhu mô kéo dài là bằng chứng hình thái học vững chắc nhất của tổn thương thận mạn tính không hồi phục.,Dựa vào biến đổi cấu trúc hình thái mạn tính khó đảo ngược của nhu mô thận trên hình ảnh học.,Multiple choice,,
+"Ở bệnh nhân có mức lọc cầu thận bình thường hoặc tăng (MLCT $\ge 60\text{ mL/phút/1,73m}^2$), điều kiện nào sau đây cho phép xác định bệnh nhân đó mắc Bệnh thận mạn giai đoạn 1 hoặc 2?","1. Có bất thường cấu trúc thận phát hiện qua hình ảnh học (như thận đa nang, sẹo xơ thận) kéo dài trên 3 tháng.
+2. Xét nghiệm Creatinin máu ngẫu nhiên tăng nhẹ trong một lần kiểm tra sức khỏe và trở về bình thường sau 3 ngày.
+3. Tỷ lệ Albumin/Creatinine nước tiểu (UACR) $> 30\text{ mg/g}$ hoặc Albumin nước tiểu 24h (UAE) $> 30\text{ mg/24h}$ kéo dài trên 3 tháng.
+4. Tiền sử đã từng được ghép thận.","Có bất thường cấu trúc thận phát hiện qua hình ảnh học (như thận đa nang, sẹo xơ thận) kéo dài trên 3 tháng.
+Tỷ lệ Albumin/Creatinine nước tiểu (UACR) $> 30\text{ mg/g}$ hoặc Albumin nước tiểu 24h (UAE) $> 30\text{ mg/24h}$ kéo dài trên 3 tháng.
+Tiền sử đã từng được ghép thận.","Bất thường cấu trúc thận kéo dài $> 3$ tháng là một tiêu chuẩn chẩn đoán tổn thương thận độc lập.
+Đạm niệu micro-albuminuria là chỉ dấu nhạy khẳng định tổn thương màng lọc cầu thận kéo dài ngay cả khi MLCT chưa giảm dưới 60.
+Bệnh nhân đã ghép thận luôn được xếp vào nhóm có bệnh thận mạn theo định nghĩa của KDIGO.","Chú ý đến các chỉ dấu tổn thương thận (đạm niệu, hình ảnh học, mô bệnh học) tồn tại ít nhất 3 tháng.",Multiple select,,
+Vai trò của Sinh thiết thận trong chẩn đoán và quản lý Bệnh thận mạn được quy định như thế nào?,"1. Là thủ thuật bắt buộc phải làm cho tất cả bệnh nhân suy thận mạn giai đoạn 5 trước khi chạy thận nhân tạo.
+2. Có giá trị chẩn đoán nguyên nhân và mô bệnh học ở giai đoạn sớm, nhưng không có chỉ định ở giai đoạn suy thận nặng (giai đoạn 4 - 5).
+3. Không có bất kỳ giá trị nào trong bệnh lý thận mạn tính.
+4. Chỉ được thực hiện khi mức lọc cầu thận giảm dưới $15\text{ mL/phút/1,73m}^2$.","Có giá trị chẩn đoán nguyên nhân và mô bệnh học ở giai đoạn sớm, nhưng không có chỉ định ở giai đoạn suy thận nặng (giai đoạn 4 - 5).","Sinh thiết thận giúp xác định tổn thương nguyên phát khi thận chưa teo; ở giai đoạn nặng, thận đã xơ hóa teo nhỏ, sinh thiết nguy cơ biến cố chảy máu rất cao và không làm thay đổi hướng điều trị.",Cân nhắc sự thay đổi giữa lợi ích chẩn đoán nguyên nhân và nguy cơ biến chứng chảy máu khi thận đã xơ hóa teo nhỏ.,Multiple choice,,
+"Một bệnh nhân nam 62 tuổi mắc bệnh thận mạn giai đoạn 4 ($eGFR = 22\text{ mL/phút/1,73m}^2$) kèm tăng huyết áp và đạm niệu ($UACR = 180\text{ mg/g}$). Chế độ dinh dưỡng và kiểm soát huyết áp nào sau đây là phù hợp nhất?","1. Kiêng hoàn toàn đạm ($0\text{ g/đạm}$) và không cần kiểm soát huyết áp vì thận đã mất chức năng.
+2. Ăn mặn tự do để kích thích đi tiểu và duy trì huyết áp mục tiêu $< 140/90\text{ mmHg}$.
+3. Ăn giàu protein ($> 1{,}5\text{ g/kg/ngày}$) để bù đạm mất qua nước tiểu và duy trì huyết áp $< 150/90\text{ mmHg}$.
+4. Chế độ ăn giảm đạm ($0{,}8\text{ g/kg/ngày}$), ăn nhạt và kiểm soát huyết áp mục tiêu $< 130/80\text{ mmHg}$.","Chế độ ăn giảm đạm ($0{,}8\text{ g/kg/ngày}$), ăn nhạt và kiểm soát huyết áp mục tiêu $< 130/80\text{ mmHg}$.","Ở giai đoạn 4 có UACR $> 30\text{ mg/g}$, hạn chế protein nhập ($0{,}8\text{ g/kg/ngày}$) và hạ huyết áp nghiêm ngặt ($< 130/80\text{ mmHg}$) là khuyến cáo chuẩn để làm chậm tiến triển suy thận.",Kết hợp giữa mục tiêu huyết áp khi có Albumin niệu và nguyên tắc tiết giảm Protein ở giai đoạn MLCT dưới 30.,Multiple choice,,
+Những cơ chế nào sau đây giải thích tình trạng toan chuyển hóa (Metabolic Acidosis) xuất hiện ở bệnh nhân suy thận mạn tiến triển?,"1. Giảm tổng hợp và bài tiết $\text{NH}_3$ tại ống thận, dẫn đến giảm gắn kết thải trừ acid cố định.
+2. Tích tụ các gốc acid cố định (như phosphate, sulfate, urate) do cầu thận giảm lọc.
+3. Giảm khả năng bài tiết ion $H^+$ của các tế bào ống thận.
+4. Tăng tái hấp thu quá mức ion Bicarbonate ($HCO_3^-$) tại ống thận gần.","Giảm tổng hợp và bài tiết $\text{NH}_3$ tại ống thận, dẫn đến giảm gắn kết thải trừ acid cố định.
+Tích tụ các gốc acid cố định (như phosphate, sulfate, urate) do cầu thận giảm lọc.
+Giảm khả năng bài tiết ion $H^+$ của các tế bào ống thận.","Thận suy làm giảm sản xuất ammonia (chất đệm quan trọng giúp kết hợp $H^+$ thành $NH_4^+$ để đào thải).
+Cầu thận suy giảm lọc làm giữ lại các anion acid cố định trong máu, làm giảm khoảng trống anion và hạ pH máu.
+Ống thận bị tổn thương giảm khả năng vận chuyển bài tiết $H^+$ vào lòng ống để thải ra ngoài.","Chú ý đến cả 3 khâu: chức năng lọc của cầu thận với acid cố định, chức năng bài tiết $H^+$ và sản xuất đệm $\text{NH}_3$ của ống thận.",Multiple select,,
+Nhóm nguyên nhân nào dưới đây gây ra bệnh thận mạn thuộc loại 'Bệnh mạch máu thận thứ phát'?,"1. Viêm mạch máu do ANCA (ANCA vasculitis)
+2. Loạn dưỡng xơ cơ động mạch thận
+3. Sỏi niệu gây tắc nghẽn
+4. Xơ vữa động mạch thận và tăng huyết áp",Xơ vữa động mạch thận và tăng huyết áp,Tăng huyết áp và xơ vữa động mạch là các bệnh lý hệ thống mạch máu gây tổn thương xơ cứng vi mạch thận thứ phát.,Tìm yếu tố mạch máu nảy sinh từ bệnh lý tim mạch chuyển hóa phổ biến toàn thân.,Multiple choice,,

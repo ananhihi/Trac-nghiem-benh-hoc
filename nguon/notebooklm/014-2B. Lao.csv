@@ -1,0 +1,99 @@
+﻿Question,Options,Correct answer,Rationale,Hint,Type,Also accepted,Key points
+"Về đặc điểm sinh học, tại sao vi khuẩn lao (*Mycobacterium tuberculosis*) lại thường gây ra các tổn thương nặng nề nhất tại vùng đỉnh phổi và thùy trên của phổi?","1. Vi khuẩn lao là vi khuẩn hiếu khí bắt buộc, trong khi vùng đỉnh và thùy trên phổi là nơi có phân áp oxy cao nhất.
+2. Vùng đỉnh phổi có hệ thống mạch máu phong phú nhất nên vi khuẩn theo đường máu tập trung về đây nhiều nhất.
+3. Tế bào đại thực bào tại vùng đỉnh phổi có khả năng thực bào kém hơn so với đại thực bào ở các vùng phổi khác.
+4. Đường phế quản đi vào thùy trên ngắn và thẳng hơn nên vi khuẩn dễ xâm nhập hơn.","Vi khuẩn lao là vi khuẩn hiếu khí bắt buộc, trong khi vùng đỉnh và thùy trên phổi là nơi có phân áp oxy cao nhất.","Vi khuẩn lao phát triển mạnh ở môi trường giàu oxy, và các vùng thùy trên/đỉnh phổi có tỷ lệ thông khí/tưới máu tạo nên nồng độ oxy cao thích hợp cho sự nhân lên của chúng.",Hãy suy ngẫm về nhu cầu chuyển hóa năng lượng và điều kiện sống tối ưu của vi khuẩn lao.,Multiple choice,,
+Một bệnh nhân nhiễm HIV giai đoạn tiến triển có số lượng tế bào $TCD4 < 200\text{ tế bào/mm}^3$ bị mắc bệnh lao. Kết quả phản ứng da với tuberculin (phản ứng Mantoux) ở bệnh nhân này nhiều khả năng sẽ như thế nào và vì sao?,"1. Không thay đổi so với người có hệ miễn dịch bình thường vì vắc-xin BCG đã tạo miễn dịch vĩnh viễn.
+2. Âm tính giả, do hệ miễn dịch bị suy giảm nặng nên không đủ tế bào TCD4 để tạo ra phản ứng quá mẫn muộn tại da.
+3. Dương tính mạnh, do vi khuẩn lao nhân lên nhanh chóng kích thích sản xuất lượng lớn kháng thể thể dịch.
+4. Luôn dương tính, vì phản ứng Mantoux chỉ phụ thuộc vào sự có mặt của độc tố vi khuẩn chứ không phụ thuộc vào tế bào miễn dịch của ký chủ.","Âm tính giả, do hệ miễn dịch bị suy giảm nặng nên không đủ tế bào TCD4 để tạo ra phản ứng quá mẫn muộn tại da.","Phản ứng Mantoux bản chất là đáp ứng miễn dịch qua trung gian tế bào (quá mẫn typ IV) phụ thuộc vào $TCD4$; khi $TCD4$ suy giảm nghiêm trọng, cơ thể không thể khởi phát phản ứng viêm da dù đang nhiễm lao.",Cân nhắc bản chất đáp ứng miễn dịch qua trung gian tế bào của phản ứng Mantoux và vai trò của tế bào chỉ huy $TCD4$.,Multiple choice,,
+Những triệu chứng toàn thân nào sau đây nằm trong bệnh cảnh 'nhiễm độc lao' điển hình ở bệnh nhân lao phổi người lớn?,"1. Gầy sút cân, chán ăn và mệt mỏi kéo dài.
+2. Vã mồ hôi nhiều về đêm (mồ hôi trộm).
+3. Sốt nhẹ kéo dài thường xuất hiện về chiều.
+4. Sốt cao đột ngột $39 - 40^\circ\text{C}$ kèm rét run dữ dội.","Gầy sút cân, chán ăn và mệt mỏi kéo dài.
+Vã mồ hôi nhiều về đêm (mồ hôi trộm).
+Sốt nhẹ kéo dài thường xuất hiện về chiều.","Các độc tố của vi khuẩn kết hợp với phản ứng viêm mạn tính làm tăng dị hóa protid, gây sụt cân và suy nhược cơ thể.
+Rối loạn thần kinh thực vật do nhiễm độc mạn tính gây ra hiện tượng tăng tiết mồ hôi đặc trưng vào ban đêm.
+Tình trạng sốt nhẹ về chiều phản ứng với sự giải phóng mạn tính các chất gây sốt nội sinh dưới tác động của độc tố vi khuẩn lao.","Nhiễm độc lao đặc trưng bởi các triệu chứng toàn thân mạn tính, tiến triển âm thầm chứ không rầm rộ như nhiễm trùng cấp tính.",Multiple select,,
+"Khi xét nghiệm nhuộm soi đờm trực tiếp theo phương pháp Ziehl-Neelsen cho kết quả $AFB(+)$, chữ viết tắt $AFB$ phản ánh đặc tính vi sinh quan trọng nào của vi khuẩn lao?","1. Trực khuẩn sinh bào tử sống mạn tính (Active Spore Bacilli).
+2. Cầu khuẩn Gram âm kháng kháng sinh (Antibiotic Fast Bacteria).
+3. Trực khuẩn kháng cồn và kháng acid (Acid-Fast Bacilli).
+4. Vi khuẩn kị khí bắt buộc sống trong phế nang (Anaerobic Fast Bacilli).",Trực khuẩn kháng cồn và kháng acid (Acid-Fast Bacilli).,Thành tế bào giàu lipid và acid mycolic giúp vi khuẩn giữ màu nhuộm fuchsin ngay cả khi tẩy bằng dung dịch acid và cồn.,Chú ý đến tên gọi thuật ngữ tiếng Anh mô tả khả năng giữ màu nhuộm đặc trưng trước dung dịch tẩy cồn-acid.,Multiple choice,,
+"Trên phim X-quang phổi chuẩn của một bệnh nhân lao phổi tiến triển, bác sĩ phát hiện hình ảnh 'một vùng sáng tròn được giới hạn bởi bờ cản quang xung quanh'. Đây là dạng tổn thương đặc trưng nào?","1. U lao
+2. Hang lao
+3. Đám thâm nhiễm
+4. Nốt vôi hóa",Hang lao,"Hang lao hình thành khi tổn thương hoại tử bã đậu bị thoát ra ngoài qua đường phế quản, để lại một khoảng trống chứa khí được bao quanh bởi vỏ xơ cản quang.",Tổn thương này xuất hiện khi khối hoại tử bã đậu hóa lỏng và vỡ vào phế quản xả hết chất hoại tử ra ngoài.,Multiple choice,,
+"Xét nghiệm công thức máu của bệnh nhân lao phổi thường ghi nhận số lượng bạch cầu tổng số bình thường hoặc tăng nhẹ, kèm theo tăng tỷ lệ bạch cầu lympho và tăng tốc độ máu lắng ($VSS$). Giá trị lâm sàng của các chỉ số này là gì?","1. Cho biết vi khuẩn lao đã kháng với thuốc Isoniazid và Rifampicin.
+2. Giúp phân biệt chính xác bệnh lao phổi với bệnh u phổi ác tính.
+3. Là tiêu chuẩn vàng để khẳng định bệnh nhân bị lao phổi cấp tính.
+4. Không có giá trị chẩn đoán xác định lao vì đây là các chỉ số viêm không đặc hiệu, có thể gặp trong nhiều bệnh lý khác.","Không có giá trị chẩn đoán xác định lao vì đây là các chỉ số viêm không đặc hiệu, có thể gặp trong nhiều bệnh lý khác.","Sự tăng bạch cầu lympho và $VSS$ chỉ phản ánh tình trạng phản ứng viêm mạn tính của cơ thể, không đủ để khẳng định nguyên nhân do vi khuẩn lao.",Phân biệt giữa xét nghiệm định hướng phản ứng viêm mạn tính và xét nghiệm chẩn đoán căn nguyên đặc hiệu.,Multiple choice,,
+"Trong nguyên tắc điều trị bệnh lao, mục đích quan trọng nhất của việc phối hợp từ $4 - 5$ loại thuốc chống lao trong giai đoạn tấn công là gì?","1. Tiêu diệt nhanh lượng lớn vi khuẩn lao ở các trạng thái chuyển hóa khác nhau nhằm tránh bùng phát bệnh.
+2. Rút ngắn tổng thời gian điều trị toàn bộ phác đồ xuống còn $1 - 2$ tuần.
+3. Giảm bớt hoàn toàn các tác dụng phụ không mong muốn của từng loại thuốc.
+4. Ngăn ngừa sự xuất hiện của các chủng vi khuẩn lao kháng thuốc.","Tiêu diệt nhanh lượng lớn vi khuẩn lao ở các trạng thái chuyển hóa khác nhau nhằm tránh bùng phát bệnh.
+Ngăn ngừa sự xuất hiện của các chủng vi khuẩn lao kháng thuốc.","Các thuốc khác nhau tác động lên quần thể vi khuẩn nằm ở các vị trí và nhịp độ nhân lên khác nhau (trong đại thực bào, trong chất bã đậu, hay ngoài tế bào).
+Vi khuẩn lao dễ đột biến kháng thuốc nếu dùng đơn độc; việc phối hợp nhiều thuốc triệt tiêu các đột biến kháng đột xuất của vi khuẩn.",Hãy suy ngẫm về sự đa dạng của các quần thể vi khuẩn lao và nguy cơ đột biến gen kháng thuốc khi dùng thiếu thuốc.,Multiple select,,
+"Theo nguyên tắc dùng thuốc điều trị lao, bệnh nhân được hướng dẫn uống toàn bộ các thuốc chống lao đường uống vào cùng một thời điểm trong ngày, xa bữa ăn. Lý do khoa học của quy định này là gì?","1. Đạt đỉnh nồng độ thuốc tối đa trong máu cùng lúc để tối ưu hóa hiệu quả diệt khuẩn và tránh tương tác làm giảm hấp thu do thức ăn.
+2. Duy trì nồng độ thuốc thấp ổn định suốt 24 giờ để giảm độc tính cho gan.
+3. Giúp thuốc kích thích niêm mạc dạ dày tiết ra acid để tiêu diệt vi khuẩn lao tại chỗ.
+4. Tránh hiện tượng các thuốc chống lao trung hòa lẫn nhau nếu ở trong dạ dày quá lâu.",Đạt đỉnh nồng độ thuốc tối đa trong máu cùng lúc để tối ưu hóa hiệu quả diệt khuẩn và tránh tương tác làm giảm hấp thu do thức ăn.,Tác dụng diệt vi khuẩn lao phụ thuộc vào đỉnh nồng độ thuốc trong huyết tương; uống cùng lúc lúc đói giúp thuốc hấp thu đồng thì và đạt đỉnh nồng độ tối ưu.,Liên hệ giữa cách dùng dồn liều một lần vào lúc đói với khái niệm nồng độ đỉnh trong dược động học thuốc diệt khuẩn.,Multiple choice,,
+"Theo Chương trình Chống lao Quốc gia, phác đồ chuẩn $A1$ ($2RHEZ/4RHE$) dành cho người lớn mắc lao không có kháng thuốc được quy định thực hiện như thế nào?","1. Giai đoạn tấn công 2 tháng với 4 thuốc (Rifampicin, Isoniazid, Ethambutol, Pyrazinamid); giai đoạn duy trì 4 tháng với 3 thuốc (Rifampicin, Isoniazid, Ethambutol).
+2. Giai đoạn tấn công 4 tháng với 4 thuốc; giai đoạn duy trì 2 tháng với 2 thuốc.
+3. Giai đoạn tấn công 2 tháng với Streptomycin và Isoniazid; giai đoạn duy trì 4 tháng với Rifampicin và Ethambutol.
+4. Uống liên tục cả 5 loại thuốc chống lao trong suốt 6 tháng điều trị.","Giai đoạn tấn công 2 tháng với 4 thuốc (Rifampicin, Isoniazid, Ethambutol, Pyrazinamid); giai đoạn duy trì 4 tháng với 3 thuốc (Rifampicin, Isoniazid, Ethambutol).","Con số trước các chữ cái chỉ số tháng điều trị tương ứng cho giai đoạn tấn công (2 tháng với 4 thuốc $R, H, E, Z$) và duy trì (4 tháng với 3 thuốc $R, H, E$).",Giải mã các ký hiệu chữ và số trong công thức phác đồ $2RHEZ / 4RHE$ theo đúng quy ước giai đoạn tấn công và duy trì.,Multiple choice,,
+"Trong phác đồ điều trị lao màng não hoặc lao xương khớp ở người lớn (Phác đồ $B1$: $2RHEZ/10RHE$), người ta có thể cân nhắc thay thế Ethambutol ($E$) bằng loại thuốc nào trong giai đoạn tấn công để tăng khả năng thâm nhập mô?","1. Bismuth
+2. Streptomycin
+3. Ciprofloxacin
+4. Penicillin V",Streptomycin,"Đối với thể lao màng não nặng, Streptomycin có thể được cân nhắc thay thế cho Ethambutol trong giai đoạn tấn công để nâng cao hiệu quả diệt khuẩn.",Đây là một thuốc tiêm thuộc nhóm aminoglycosid có ký hiệu là chữ $S$ trong phác đồ điều trị lao cổ điển.,Multiple choice,,
+Những đối tượng bệnh nhân nào dưới đây thuộc nhóm nguy cơ cao dễ chuyển từ trạng thái 'nhiễm lao tiềm tàng' sang 'bệnh lao hoạt động'?,"1. Bệnh nhân đái tháo đường hoặc suy dinh dưỡng nặng.
+2. Người sử dụng thuốc corticoid hoặc thuốc ức chế miễn dịch kéo dài.
+3. Người bị nhiễm HIV/AIDS.
+4. Người lớn khỏe mạnh có phản ứng da Mantoux dương tính đơn độc không kèm triệu chứng.","Bệnh nhân đái tháo đường hoặc suy dinh dưỡng nặng.
+Người sử dụng thuốc corticoid hoặc thuốc ức chế miễn dịch kéo dài.
+Người bị nhiễm HIV/AIDS.","Rối loạn chuyển hóa và thiếu hụt dinh dưỡng làm suy yếu đáp ứng miễn dịch tự nhiên và miễn dịch thích ứng của cơ thể.
+Các thuốc này làm ức chế hoạt tính của tế bào TCD4 và đại thực bào, tạo điều kiện cho vi khuẩn lao nhân lên.
+Sự suy giảm miễn dịch tế bào nghiêm trọng ở bệnh nhân HIV khiến vi khuẩn lao tiềm ẩn mất khả năng bị khống chế và tái bùng phát.",Hãy chọn những yếu tố làm suy giảm hoặc ức chế đáp ứng miễn dịch qua trung gian tế bào của ký chủ.,Multiple select,,
+Cấu trúc tổn thương vi thể đặc hiệu được gọi là 'nang lao' hình thành trong cơ chế bệnh sinh của lao bao gồm các thành phần cơ bản nào?,"1. Trung tâm là chất hoại tử bã đậu, xung quanh là tế bào khổng lồ (Langhans), tế bào bán liên, tế bào lympho và tế bào xơ.
+2. Tập hợp các tế bào ác tính dạng biểu mô lắng đọng nhiều muội than.
+3. Tế bào hồng cầu bị vỡ kết tụ lại thành khối huyết khối lắng đọng calci.
+4. Trung tâm là ổ mủ chứa nhiều bạch cầu đa nhân trung tính thoái hóa, xung quanh là màng giả fibrin.","Trung tâm là chất hoại tử bã đậu, xung quanh là tế bào khổng lồ (Langhans), tế bào bán liên, tế bào lympho và tế bào xơ.","Nang lao là tổn thương đặc trưng của phản ứng viêm hạt do miễn dịch trung gian tế bào, với cấu trúc hoại tử bã đậu ở giữa được vây quanh bởi các đại thực bào biến đổi và lympho bào.",Cấu trúc này có chất hoại tử dạng như phô-mai ở tâm và các tế bào nhiều nhân đặc trưng xung quanh.,Multiple choice,,
+Bệnh nhân lao phổi có tổn thương xơ hang rộng ở vùng rốn phổi đứng trước nguy cơ đối mặt với biến chứng ho ra máu cực kỳ nguy hiểm nào sau đây?,"1. Ho ra máu sét đánh, do tổn thương ăn thủng các động mạch lớn gây mất máu cấp tính và ngạt thở cấp.
+2. Ho ra máu do thiếu vitamin C mạn tính.
+3. Trào ngược máu vào dạ dày gây thủng ổ loét tá tràng.
+4. Ho ra máu rỉ sét, do tăng áp lực mao mạch vỡ lượng máu nhỏ hòa lẫn đờm.","Ho ra máu sét đánh, do tổn thương ăn thủng các động mạch lớn gây mất máu cấp tính và ngạt thở cấp.","Tổn thương lao ở rốn phổi dễ làm thủng các nhánh động mạch phổi lớn, gây ra hiện tượng ộc máu xối xả tràn ngập đường thở dẫn tới tử vong nhanh chóng.",Cân nhắc sự cố vỡ các mạch máu kích thước lớn tại vùng trung thất/rốn phổi gây diễn biến cấp tính nghiêm trọng.,Multiple choice,,
+Loại vắc-xin nào hiện nay được sử dụng phổ biến trong dự phòng đặc hiệu bệnh lao cho trẻ em và hiệu lực bảo vệ của nó đạt mức nào?,"1. Vắc-xin tái tổ hợp mRNA, tạo miễn dịch vĩnh viễn suốt đời chống lại mọi thể lao ở mọi lứa tuổi.
+2. Serum chứa kháng thể đa clon tiêm truyền trực tiếp hàng năm.
+3. Vắc-xin chứa độc tố lao đã giải độc (Toxoid), chỉ có tác dụng trong vòng 6 tháng.
+4. Vắc-xin BCG (chứa vi khuẩn lao giảm độc lực), giúp ngăn ngừa các thể lao nặng (lao màng tăng, lao kê) với hiệu lực khoảng 5 - 10 năm.","Vắc-xin BCG (chứa vi khuẩn lao giảm độc lực), giúp ngăn ngừa các thể lao nặng (lao màng tăng, lao kê) với hiệu lực khoảng 5 - 10 năm.","BCG làm từ chủng *M. bovis* giảm độc lực, có giá trị chủ yếu giúp bảo vệ trẻ em khỏi các thể lao lan tràn nguy hiểm trong những năm đầu đời.",Hãy nhớ lại tên loại vắc-xin tiêm cho trẻ sơ sinh ở vai trái trong chương trình tiêm chủng mở rộng.,Multiple choice,,
+Dự phòng lao bằng thuốc chống lao ($INH$ - Isoniazid) đơn trị liệu được chỉ định bắt buộc và ưu tiên hàng đầu cho nhóm đối tượng nào ở Việt Nam?,"1. Tất cả mọi người dân sinh sống trong cộng đồng nơi có người mắc lao.
+2. Bệnh nhân nhiễm HIV bị nhiễm lao tiềm ẩn (chưa có triệu chứng lao hoạt động).
+3. Bệnh nhân lao phổi $AFB(+)$ đang trong giai đoạn tấn công.
+4. Trẻ em đã tiêm vắc-xin BCG đầy đủ.",Bệnh nhân nhiễm HIV bị nhiễm lao tiềm ẩn (chưa có triệu chứng lao hoạt động).,"Ở các nước có tỷ lệ mắc lao cao như Việt Nam, dự phòng bằng Isoniazid áp dụng chủ yếu cho người nhiễm HIV để ngăn chuyển từ nhiễm lao sang bệnh lao.",Nhóm đối tượng có hệ miễn dịch bị suy giảm nghiêm trọng do virus phá hủy tế bào TCD4.,Multiple choice,,
+"Để chẩn đoán xác định một bệnh nhân mắc bệnh lao phổi trên lâm sàng, bác sĩ dựa vào những bằng chứng chính nào sau đây?","1. Số lượng hồng cầu trong máu giảm dưới $2.000.000/\text{mm}^3$.
+2. Hình ảnh X-quang phổi xuất hiện các tổn thương gợi ý lao tiến triển (hang, đám thâm nhiễm, nốt ở vùng đỉnh phổi).
+3. Các triệu chứng lâm sàng nghi lao (toàn thân sốt nhẹ về chiều, ho kéo dài, ho ra máu, đau ngực...).
+4. Bằng chứng vi sinh tìm thấy vi khuẩn lao trong đờm/bệnh phẩm (nhuộm soi $AFB(+)$, nuôi cấy hoặc PCR positive).","Hình ảnh X-quang phổi xuất hiện các tổn thương gợi ý lao tiến triển (hang, đám thâm nhiễm, nốt ở vùng đỉnh phổi).
+Các triệu chứng lâm sàng nghi lao (toàn thân sốt nhẹ về chiều, ho kéo dài, ho ra máu, đau ngực...).
+Bằng chứng vi sinh tìm thấy vi khuẩn lao trong đờm/bệnh phẩm (nhuộm soi $AFB(+)$, nuôi cấy hoặc PCR positive).","Chẩn đoán hình ảnh giúp xác định vị trí, hình thái và mức độ tổn thương nhu mô phổi do vi khuẩn lao gây ra.
+Triệu chứng lâm sàng cung cấp định hướng chẩn đoán ban đầu quan trọng để chỉ định các xét nghiệm chuyên sâu.
+Việc tìm thấy sự có mặt của vi khuẩn lao hoặc chất di truyền của chúng là tiêu chuẩn vàng có giá trị xác định chắc chắn nhất.",Chẩn đoán bệnh lao đòi hỏi sự kết hợp giữa tam giác: Lâm sàng - Hình ảnh học - Vi sinh học.,Multiple select,,
+Đặc điểm cấu tạo nào của thành tế bào vi khuẩn lao (*Mycobacterium tuberculosis*) giúp chúng có khả năng chống lại môi trường acid của dịch vị dạ dày và tồn tại nhiều tháng ở môi trường bên ngoài?,"1. Lớp màng ngoài kị nước chứa hàm lượng cao lipid và acid mycolic.
+2. Lớp peptidoglycan cực mỏng không có màng phospholipid.
+3. Lớp vỏ capsule dầy làm bằng tinh bột thuần khiết.
+4. Khả năng tiết ra chất kiềm mạnh để trung hòa acid dịch vị.",Lớp màng ngoài kị nước chứa hàm lượng cao lipid và acid mycolic.,"Acid mycolic và cấu trúc lipid dày dặn tạo nên vỏ bọc bảo vệ vi khuẩn khỏi sự tác động của hóa chất, acid và đáp ứng miễn dịch tự nhiên.",Chú ý đến loại acid béo chuỗi dài đặc trưng cấu tạo nên thành tế bào của họ *Mycobacteria*.,Multiple choice,,
+Sự khác biệt cốt lõi trong giai đoạn duy trì giữa phác đồ điều trị lao trẻ em ($A2$: $2RHEZ/4RH$) và phác đồ điều trị lao người lớn ($A1$: $2RHEZ/4RHE$) là gì?,"1. Trẻ em phải dùng thêm Streptomycin liên tục trong suốt 4 tháng duy trì.
+2. Thời gian duy trì của trẻ em kéo dài 12 tháng thay vì 4 tháng.
+3. Trẻ em không cần dùng Isoniazid vì dễ gây dị ứng.
+4. Giai đoạn duy trì ở trẻ em chỉ dùng 2 thuốc (Rifampicin và Isoniazid), loại bỏ Ethambutol để tránh nguy cơ tác dụng phụ gây viêm dây thần kinh thị giác khó phát hiện ở trẻ.","Giai đoạn duy trì ở trẻ em chỉ dùng 2 thuốc (Rifampicin và Isoniazid), loại bỏ Ethambutol để tránh nguy cơ tác dụng phụ gây viêm dây thần kinh thị giác khó phát hiện ở trẻ.",Phác đồ A2 rút gọn còn 2 thuốc $RH$ trong 4 tháng duy trì để tối ưu độc tính và độ an toàn cho đối tượng trẻ nhỏ.,So sánh các ký hiệu thuốc trong thành phần $4RH$ của trẻ em và $4RHE$ của người lớn.,Multiple choice,,
+"Quan sát thấy hình ảnh 'nốt vôi hóa rất đậm, đường kính $2 - 5\text{ mm}$ nằm ở đỉnh phổi' trên phim X-quang của một người đi khám sức khỏe định kỳ. Hình ảnh này phản ánh quá trình tổn thương nào?","1. Tổn thương sơ nhiễm hoặc ổ lao cũ đã thuyên giảm, chất bã đậu được calci hóa tạo thành nốt vôi hóa lành tính.
+2. Một khối ung thư phổi giai đoạn di căn.
+3. Bệnh nhân đang bị lao kê cấp tính lan tràn theo đường máu.
+4. Ổ hoại tử mới hình thành đang phát tán vi khuẩn lao vào máu.","Tổn thương sơ nhiễm hoặc ổ lao cũ đã thuyên giảm, chất bã đậu được calci hóa tạo thành nốt vôi hóa lành tính.","Khi cơ thể khống chế được vi khuẩn lao, tổn thương sơ nhiễm sẽ vôi hóa lắng đọng calci, để lại nốt mờ đậm ổn định qua nhiều năm.",Đây là dấu vết 'sẹo' cũ còn lắng đọng khoáng chất sau khi cơ thể đã khống chế xong tổn thương lao sơ nhiễm.,Multiple choice,,
+Những giải pháp nào dưới đây có vai trò trực tiếp trong việc cắt đứt nguồn lây truyền bệnh lao ra cộng đồng?,"1. Cho toàn bộ người dân uống thuốc chống lao định kỳ hàng năm.
+2. Thực hiện tốt kiểm soát nhiễm khuẩn, thông thoáng không khí tại các phòng khám và cơ sở y tế.
+3. Giáo dục bệnh nhân lao nâng cao ý thức vệ sinh, không khạc nhổ bừa bãi và đeo khẩu trang khi tiếp xúc.
+4. Phát hiện sớm và điều trị khỏi hoàn toàn cho các bệnh nhân lao phổi $AFB(+)$.","Thực hiện tốt kiểm soát nhiễm khuẩn, thông thoáng không khí tại các phòng khám và cơ sở y tế.
+Giáo dục bệnh nhân lao nâng cao ý thức vệ sinh, không khạc nhổ bừa bãi và đeo khẩu trang khi tiếp xúc.
+Phát hiện sớm và điều trị khỏi hoàn toàn cho các bệnh nhân lao phổi $AFB(+)$.","Làm sạch và pha loãng nồng độ hạt chứa vi khuẩn trong không khí giúp bảo vệ những người xung quanh khỏi bị lây nhiễm.
+Ngăn chặn giọt bắn chứa vi khuẩn lao phát tán ra môi trường xung quanh là biện pháp cắt đứt đường lây hô hấp.
+Bệnh nhân lao phổi $AFB(+)$ là nguồn lây chính; chữa khỏi cho họ sẽ triệt tiêu nguồn phát tán vi khuẩn vào không khí.",Hãy chọn các biện pháp tác động vào nguồn lây (người bệnh) và đường truyền lây (không khí/giọt bắn).,Multiple select,,

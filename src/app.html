@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trắc nghiệm Bệnh học</title>
+<!--__ICONS__-->
+<meta name="theme-color" content="#1f4fd1">
+<style>
+:root{
+  --bg:#f4f6fb;--card:#fff;--ink:#1b2333;--mute:#5d6880;--line:#e3e8f2;--soft:#eef2fa;
+  --pri:#1f4fd1;--pri2:#0f9b8e;--ok:#12924a;--okbg:#e6f6ec;--bad:#d1293d;--badbg:#fdeaec;--warn:#c27a00;--warnbg:#fff6e0;
+  --r:14px;--sh:0 1px 2px rgba(20,30,60,.06),0 4px 16px rgba(20,30,60,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.hidden{display:none!important}
+a{color:var(--pri)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:30;background:linear-gradient(100deg,#1f4fd1,#0f9b8e);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.hd{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;white-space:nowrap}
+.brand small{display:block;font-weight:400;opacity:.85;font-size:12px}
+nav.tabs{display:flex;gap:4px;margin-left:auto}
+nav.tabs button{background:transparent;border:0;color:#fff;opacity:.85;padding:8px 14px;border-radius:999px;font-weight:600}
+nav.tabs button.on{background:rgba(255,255,255,.22);opacity:1}
+nav.tabs button .ic{margin-right:6px}
+main{max-width:1180px;margin:0 auto;padding:16px 16px 120px}
+@media (max-width:760px){
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;margin:0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:40}
+  nav.tabs button{color:var(--mute);display:flex;flex-direction:column;align-items:center;font-size:11px;padding:4px 8px;border-radius:10px;opacity:1}
+  nav.tabs button .ic{margin:0;font-size:19px}
+  nav.tabs button.on{background:var(--soft);color:var(--pri)}
+  main{padding:12px 10px 150px}
+}
+/* ---------- generic ---------- */
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+.btn:hover{border-color:#c5cee0}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.pri:hover{filter:brightness(1.07)}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.ghost{background:transparent;border-color:transparent}
+.btn.sm{min-height:32px;padding:4px 10px;font-size:13px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;color:var(--ink);min-height:32px;user-select:none}
+.chip .n{font-weight:500;color:var(--mute);font-size:12px}
+.chip.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.chip.on .n{color:#dfe7ff}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.lbl{font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--soft);color:var(--mute);white-space:nowrap}
+.muted{color:var(--mute)}
+.sp{flex:1}
+input[type=search],input[type=number],select{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;min-height:40px}
+input[type=search]{width:100%}
+.bar{height:6px;border-radius:9px;background:var(--soft);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar .g{background:var(--ok)}.bar .r{background:#f08a96}
+/* level colors */
+.lv{font-weight:800}
+.lv-A{--lc:#12924a}.lv-B{--lc:#1a86d6}.lv-C{--lc:#e07a10}.lv-D{--lc:#8a5a2b}.lv-E{--lc:#6a4bd6}.lv-N{--lc:#0b8fa3}.lv-P{--lc:#b0174f}.lv-T{--lc:#c48a00}
+.tag.lv{background:color-mix(in srgb,var(--lc) 14%,#fff);color:var(--lc)}
+.chip.lvchip{border-color:color-mix(in srgb,var(--lc) 35%,#fff);color:var(--lc)}
+.chip.lvchip.on{background:var(--lc);color:#fff;border-color:var(--lc)}
+/* ---------- library ---------- */
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.stat{padding:12px 14px}
+.stat b{display:block;font-size:22px;line-height:1.2}
+.stat span{font-size:12.5px;color:var(--mute)}
+@media (max-width:760px){.hero{grid-template-columns:repeat(2,1fr)}}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filters{padding:14px;margin-bottom:14px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin-top:12px}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr}}
+.grouptabs{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:4px 0 10px}
+.gcard{margin-bottom:12px;overflow:hidden}
+.ghead{display:flex;align-items:center;gap:10px;padding:12px 14px;border-left:6px solid var(--gc);cursor:pointer;user-select:none}
+.ghead h3{margin:0;font-size:16px}
+.ghead .cnt{color:var(--mute);font-size:13px}
+.ghead .caret{transition:transform .2s;color:var(--mute)}
+.gcard.open .caret{transform:rotate(90deg)}
+.gbody{display:none;border-top:1px solid var(--line)}
+.gcard.open .gbody{display:block}
+.drow{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;padding:10px 14px;border-top:1px solid var(--soft);align-items:center}
+.drow:first-child{border-top:0}
+.drow .nm{font-weight:650;cursor:pointer}
+.drow .nm small{color:var(--mute);font-weight:500;margin-left:4px}
+.drow .lvs{grid-column:2/4;display:flex;gap:5px;flex-wrap:wrap}
+.drow .prog{width:120px}
+.drow .prog .t{font-size:11.5px;color:var(--mute);text-align:right}
+.drow.sel{background:#f3f7ff}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--pri);cursor:pointer;margin:0}
+.bucket{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--soft)}
+.bucket:first-child{border-top:0}
+.bucket .nm{font-weight:650;flex:1}
+/* action bar */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(20,30,60,.08)}
+.actionbar .in{max-width:1180px;margin:0 auto;padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.actionbar .sum{font-size:14px}
+.actionbar .sum b{font-size:16px}
+@media (max-width:760px){.actionbar{bottom:58px}.actionbar .in{padding:8px 10px;gap:6px}.actionbar .sp{display:none}.actionbar .sum{flex:1 1 100%;display:flex;justify-content:space-between}.actionbar .btn{flex:1;justify-content:center;padding:6px 6px;font-size:14px}.qtext{font-size:16px}main{padding-bottom:190px}}
+/* list */
+.qlist .qi{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:10px 14px;border-top:1px solid var(--soft);cursor:pointer}
+.qlist .qi:hover{background:#f8faff}
+.qlist .qi .meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:3px}
+.st-dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:#d6dce8}
+.st-dot.ok{background:var(--ok)}.st-dot.bad{background:var(--bad)}
+/* ---------- practice ---------- */
+.pwrap{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:980px){.pwrap{grid-template-columns:1fr}.side{display:none}.side.show{display:block;position:fixed;inset:auto 0 0 0;z-index:60;max-height:70vh;overflow:auto;border-radius:18px 18px 0 0}}
+.ptop{display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.ptop .ttl{font-weight:700}
+.qcard{padding:18px 20px;border-top:5px solid var(--gc,#1f4fd1)}
+@media (max-width:760px){.qcard{padding:14px}}
+.qmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qtext{font-size:17px;font-weight:600;line-height:1.55;margin:4px 0 12px}
+.stmts{background:var(--soft);border-radius:10px;padding:10px 14px;margin:0 0 12px}
+.stmts div{padding:3px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 14px;min-height:50px;transition:border-color .12s,background .12s}
+.opt:hover:not(:disabled){border-color:#9db3ec;background:#f8faff}
+.opt .k{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--soft);color:var(--pri);font-size:14px}
+.opt.multi .k{border-radius:8px}
+.opt .tx{padding-top:3px}
+.opt.picked{border-color:var(--pri);background:#eef3ff}
+.opt.picked .k{background:var(--pri);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right .k{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.missed{border-style:dashed;border-color:var(--ok)}
+.opt .oe{display:block;font-size:13.5px;color:var(--mute);margin-top:4px;font-weight:400}
+.opt:disabled{cursor:default}
+.hintbox,.expl,.kt,.fixbox{border-radius:12px;padding:12px 14px;margin-top:12px}
+.hintbox{background:var(--warnbg);border:1px solid #f1dca6}
+.expl{background:#f5f8ff;border:1px solid #dbe4fb}
+.expl h4,.kt h4,.fixbox h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--pri)}
+.kt{background:#fffbea;border:1px solid #f3e3a3}
+.kt h4{color:var(--warn)}
+.fixbox{background:var(--okbg);border:1px solid #bfe5cd}
+.fixbox h4{color:var(--ok)}
+.verdict{font-weight:800;font-size:16px;margin-top:12px}
+.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+.pnav{display:flex;gap:8px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.kbd{font-size:12px;color:var(--mute)}
+@media (max-width:760px){.kbd{display:none}}
+.side{padding:14px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;max-height:52vh;overflow:auto;padding:2px}
+.grid button{border:1px solid var(--line);background:#fff;border-radius:7px;height:32px;font-size:12px;font-weight:600;padding:0}
+.grid button.ok{background:var(--okbg);border-color:#9fd8b4;color:var(--ok)}
+.grid button.bad{background:var(--badbg);border-color:#f2b3bb;color:var(--bad)}
+.grid button.ans{background:#eef3ff;border-color:#b5c7f3;color:var(--pri)}
+.grid button.cur{outline:2.5px solid var(--pri);outline-offset:1px}
+.grid button.bm{box-shadow:inset 0 -3px 0 #f2b100}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.star{background:none;border:0;font-size:22px;line-height:1;color:#c3cad8;padding:2px 6px}
+.star.on{color:#f2b100}
+.pbar{height:6px;background:var(--soft);border-radius:9px;overflow:hidden;flex:1;min-width:120px}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,#1f4fd1,#0f9b8e)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px}
+.timer.low{color:var(--bad)}
+/* ---------- exam setup / result ---------- */
+.setup{padding:18px;max-width:720px}
+.setup h2{margin:0 0 4px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.seg button{border:0;background:transparent;padding:8px 14px;font-weight:600;min-height:40px}
+.seg button.on{background:var(--pri);color:#fff}
+.score{font-size:44px;font-weight:800;line-height:1}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{padding:8px 10px;border-top:1px solid var(--soft);text-align:left}
+.tbl th.num{text-align:right}.tbl th{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.tbl td.num{text-align:right;font-variant-numeric:tabular-nums}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(15,22,40,.45);display:grid;place-items:center;z-index:100;padding:16px}
+.modal .card{max-width:440px;width:100%;padding:18px}
+.modal h3{margin:0 0 8px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:140px;background:#1b2333;color:#fff;padding:10px 16px;border-radius:10px;z-index:120;font-size:14px;box-shadow:var(--sh)}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+h2.sec{font-size:18px;margin:6px 0 10px}
+details.adv summary{cursor:pointer;font-weight:650;color:var(--pri);list-style:none}
+details.adv summary::-webkit-details-marker{display:none}
+mark{background:#fff0a8;border-radius:3px;padding:0 1px}
+</style>
+</head>
+<body>
+<header><div class="hd">
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="rgba(255,255,255,.2)"/><path d="M25 10h14v15h15v14H39v15H25V39H10V25h15z" fill="#fff"/></svg><div>Trắc nghiệm Bệnh học<small id="hdSub"></small></div></div>
+  <nav class="tabs" id="tabs">
+    <button data-v="lib" class="on"><span class="ic">📚</span>Thư viện</button>
+    <button data-v="prac"><span class="ic">✍️</span>Luyện tập</button>
+    <button data-v="exam"><span class="ic">⏱️</span>Thi thử</button>
+    <button data-v="stats"><span class="ic">📊</span>Tiến độ</button>
+  </nav>
+</div></header>
+
+<main>
+<!-- ================= LIBRARY ================= -->
+<section id="v-lib">
+  <div class="hero" id="hero"></div>
+  <div class="quick" id="quick"></div>
+
+  <div class="card filters">
+    <div class="row">
+      <div style="flex:1;min-width:220px"><input type="search" id="q" placeholder="🔎 Tìm theo từ khóa trong câu hỏi, đáp án, giải thích… (vd: troponin, Framingham)"></div>
+      <button class="btn sm" id="clearF">Xóa bộ lọc</button>
+    </div>
+    <div class="fgrid">
+      <div><p class="lbl">Mức độ / loại bộ</p><div class="chips" id="fLv"></div></div>
+      <div><p class="lbl">Tình trạng</p><div class="chips" id="fSt"></div></div>
+    </div>
+    <details class="adv" id="adv" style="margin-top:12px"><summary>＋ Lọc thêm: dạng câu, chủ đề, ca lâm sàng</summary>
+      <div class="fgrid">
+        <div><p class="lbl">Dạng câu</p><div class="chips" id="fTy"></div></div>
+        <div><p class="lbl">Lý thuyết / ca lâm sàng</p><div class="chips" id="fCs"></div></div>
+        <div style="grid-column:1/-1"><p class="lbl">Chủ đề (gán tự động theo từ khóa)</p><div class="chips" id="fTp"></div></div>
+        <div style="grid-column:1/-1"><label class="row" style="gap:8px"><input type="checkbox" id="fDup" checked> Ẩn câu gần trùng với câu đã có ở bộ khác</label></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="grouptabs"><span class="lbl" style="margin:0 6px 0 0">Nhóm theo</span><div class="seg" id="groupBy"></div><span class="sp"></span><button class="btn sm" id="expandAll">Mở tất cả</button></div>
+  <div id="tree"></div>
+  <div id="listWrap" class="card qlist hidden" style="margin-top:14px"></div>
+</section>
+
+<!-- ================= PRACTICE ================= -->
+<section id="v-prac" class="hidden"></section>
+<!-- ================= EXAM ================= -->
+<section id="v-exam" class="hidden"></section>
+<!-- ================= STATS ================= -->
+<section id="v-stats" class="hidden"></section>
+</main>
+
+<div class="actionbar" id="abar"><div class="in">
+  <div class="sum row" style="gap:14px"><span id="abSum"></span><label class="row" style="gap:6px;font-size:14px;flex-wrap:nowrap"><input type="checkbox" id="optShuf"> Trộn câu</label></div><span class="sp"></span>
+  <button class="btn" id="abList">📋 Danh sách</button>
+  <button class="btn" id="abExam">⏱️ Thi thử</button>
+  <button class="btn pri" id="abGo">▶ Luyện tập</button>
+</div></div>
+
+<script>
+/*__DATA__*/
+</script>
+<script>
+(()=>{
+'use strict';
+const {meta:M, questions:Q}=window.QB;
+const byId=Object.create(null); Q.forEach((q,i)=>{byId[q.id]=q;q._i=i});
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^\w*])\*(?!\s)([^*\n]+?)\*(?!\w)/g,'$1<i>$2</i>').replace(/\n/g,'<br>');
+const L='ABCDEFGH';
+const GC=['#0b8fa3','#8a5a2b','#b0174f','#1a86d6','#e07a10','#c48a00','#6a4bd6','#12924a','#e0245e'];
+const LVN=Object.fromEntries(M.levels.map(l=>[l.k,l.name]));
+const DN=d=>M.diseases[d-1].name;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---------- storage ---------- */
+const KEY='benhhoc-quiz-v2';
+let mem={};
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}};
+let S={ans:{},bm:{},sel:[],f:null,gb:'d',shuf:false,sess:null,exam:null,hist:[]};
+try{const s=JSON.parse(ls.get(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
+// migrate v1 (ngân hàng cũ -> E-xxx)
+try{const o=JSON.parse(ls.get('benhhoc-quiz-v1')||'null');if(o&&!S.migr){for(const k in (o.ans||{}))if(byId['E-'+k]&&!S.ans['E-'+k])S.ans['E-'+k]={ok:o.ans[k].ok?1:0,n:1,t:0};for(const k in (o.flag||{}))if(o.flag[k]&&byId['E-'+k])S.bm['E-'+k]=1;S.migr=1}}catch(e){}
+let saveT=0;const save=()=>{clearTimeout(saveT);saveT=setTimeout(()=>ls.set(KEY,JSON.stringify(S)),150)};
+const status=id=>{const a=S.ans[id];return !a?'new':a.ok?'ok':'bad'};
+
+/* ---------- filter state ---------- */
+const F0=()=>({lv:[],st:[],ty:[],cs:[],tp:[],q:'',dup:true});
+let F=Object.assign(F0(),S.f||{});
+let sel=new Set(S.sel||[]);
+const ST=[['new','Chưa làm'],['bad','Làm sai'],['ok','Đã đúng'],['bm','★ Đánh dấu']];
+const CS=[[0,'Lý thuyết'],[1,'Ca lâm sàng']];
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
+Q.forEach(q=>{q._s=null});
+const searchText=q=>q._s||(q._s=norm([q.q,...q.o,...(q.st||[]),q.ex,q.h,q.ans||'',q.kt||''].join(' ')));
+function match(q,skip){
+  if(skip!=='lv'&&F.lv.length&&!F.lv.includes(q.lv))return false;
+  if(skip!=='ty'&&F.ty.length&&!F.ty.includes(q.t))return false;
+  if(skip!=='cs'&&F.cs.length&&!F.cs.includes(q.cs))return false;
+  if(skip!=='tp'&&F.tp.length&&!F.tp.includes(q.tp))return false;
+  if(F.dup&&q.dup)return false;
+  if(skip!=='st'&&F.st.length){const s=status(q.id);if(!F.st.some(x=>x==='bm'?S.bm[q.id]:x===s))return false}
+  if(F.q){const t=searchText(q);if(!F.qn.every(w=>t.includes(w)))return false}
+  return true;
+}
+const setQ=v=>{F.q=v.trim();F.qn=norm(F.q).split(/\s+/).filter(Boolean)};setQ(F.q||'');
+const filtered=()=>Q.filter(q=>match(q));
+const selected=()=>{const f=filtered();return sel.size?f.filter(q=>sel.has(q.d)):f};
+
+/* ---------- views ---------- */
+let view='lib';
+function show(v){
+  if(v==='prac'&&!P){toast('Chọn bệnh hoặc bộ câu ở Thư viện rồi bấm ▶ Luyện tập nha');v='lib'}
+  view=v;$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  ['lib','prac','exam','stats'].forEach(x=>$('#v-'+x).classList.toggle('hidden',x!==v));
+  $('#abar').classList.toggle('hidden',v!=='lib');
+  if(v==='lib')renderLib();if(v==='prac')renderP();if(v==='exam')renderExam();if(v==='stats')renderStats();
+  window.scrollTo(0,0);
+}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)};
+function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function confirmBox(title,msg,okText,cb){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="card"><h3>${esc(title)}</h3><p class="muted">${esc(msg)}</p><div class="row" style="justify-content:flex-end"><button class="btn" data-x>Hủy</button><button class="btn pri" data-ok>${esc(okText)}</button></div></div>`;document.body.appendChild(m);m.onclick=e=>{if(e.target===m||e.target.dataset.x!==undefined){m.remove()}else if(e.target.dataset.ok!==undefined){m.remove();cb()}}}
+
+/* ---------- LIBRARY ---------- */
+function persistF(){S.f={...F,qn:undefined};S.sel=[...sel];save()}
+function chipRow(el,items,arr,cls,countFn){
+  el.innerHTML=items.map(([v,name])=>{const n=countFn?countFn(v):'';return `<button class="chip ${cls?cls(v):''} ${arr.includes(v)?'on':''}" data-v="${v}">${esc(name)}${n!==''?` <span class="n">${n}</span>`:''}</button>`}).join('');
+  el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;let v=b.dataset.v;if(typeof items[0][0]==='number')v=+v;const i=arr.indexOf(v);i<0?arr.push(v):arr.splice(i,1);persistF();renderLib()};
+}
+function cnt(field,v){let n=0;for(const q of Q){if(!match(q,field))continue;if(sel.size&&!sel.has(q.d))continue;
+  if(field==='lv'?q.lv===v:field==='ty'?q.t===v:field==='cs'?q.cs===v:field==='tp'?q.tp===v:field==='st'?(v==='bm'?S.bm[q.id]:status(q.id)===v):0)n++}return n}
+function renderHero(){
+  const all=Q.filter(q=>!q.dup),done=all.filter(q=>S.ans[q.id]),ok=done.filter(q=>S.ans[q.id].ok);
+  const bm=Object.keys(S.bm).filter(k=>S.bm[k]&&byId[k]).length;
+  $('#hdSub').textContent=`${Q.length.toLocaleString('vi')} câu · 33 bệnh · 9 nhóm`;
+  $('#hero').innerHTML=[['📘',all.length.toLocaleString('vi'),'câu (không tính trùng)'],['✅',done.length.toLocaleString('vi'),`đã làm · ${all.length?Math.round(done.length/all.length*100):0}% ngân hàng`],['🎯',done.length?Math.round(ok.length/done.length*100)+'%':'–','tỉ lệ đúng'],['⭐',bm,'câu đánh dấu']]
+    .map(([i,b,s])=>`<div class="card stat"><b>${i} ${b}</b><span>${s}</span></div>`).join('');
+  const wrong=Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok).length;
+  let h='';
+  if(S.sess&&S.sess.ids&&S.sess.ids.length)h+=`<button class="btn pri" data-a="resume">▶ Tiếp tục: ${esc(S.sess.title)} (câu ${S.sess.pos+1}/${S.sess.ids.length})</button>`;
+  h+=`<button class="btn" data-a="wrong" ${wrong?'':'disabled'}>🔁 Ôn lại câu sai (${wrong})</button>`;
+  h+=`<button class="btn" data-a="bm" ${bm?'':'disabled'}>⭐ Câu đánh dấu (${bm})</button>`;
+  h+=`<button class="btn" data-a="rand">🎲 20 câu chưa làm ngẫu nhiên</button>`;
+  $('#quick').innerHTML=h;
+}
+$('#quick').onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;
+  if(a==='resume'){P=restoreSess();show('prac')}
+  if(a==='wrong')startP(Q.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok),'Ôn lại câu sai',true);
+  if(a==='bm')startP(Q.filter(q=>S.bm[q.id]),'Câu đánh dấu');
+  if(a==='rand')startP(shuffle(Q.filter(q=>!q.dup&&!S.ans[q.id])).slice(0,20),'20 câu ngẫu nhiên chưa làm');
+};
+const GB=[['d','Bệnh'],['lv','Mức độ'],['t','Dạng câu'],['tp','Chủ đề']];
+function renderLib(){
+  renderHero();
+  $('#q').value=F.q;$('#fDup').checked=F.dup;
+  chipRow($('#fLv'),M.levels.map(l=>[l.k,l.name]),F.lv,v=>'lvchip lv-'+v,v=>cnt('lv',v));
+  chipRow($('#fSt'),ST,F.st,null,v=>cnt('st',v));
+  chipRow($('#fTy'),Object.entries(M.types),F.ty,null,v=>cnt('ty',v));
+  chipRow($('#fCs'),CS,F.cs,null,v=>cnt('cs',v));
+  chipRow($('#fTp'),M.topics.map((t,i)=>[i,t]),F.tp,null,v=>cnt('tp',v));
+  if(F.ty.length||F.cs.length||F.tp.length)$('#adv').open=true;
+  $('#groupBy').innerHTML=GB.map(([k,n])=>`<button data-k="${k}" class="${S.gb===k?'on':''}">${n}</button>`).join('');
+  const f=filtered();
+  S.gb==='d'?renderTree(f):renderBuckets(f);
+  updateBar();
+  if(!$('#listWrap').classList.contains('hidden'))renderList();
+}
+$('#groupBy').onclick=e=>{const b=e.target.closest('button');if(b){S.gb=b.dataset.k;save();renderLib()}};
+let qT=0;$('#q').oninput=e=>{clearTimeout(qT);qT=setTimeout(()=>{setQ(e.target.value);persistF();renderLib()},220)};
+$('#fDup').onchange=e=>{F.dup=e.target.checked;persistF();renderLib()};
+$('#clearF').onclick=()=>{F=F0();setQ('');sel.clear();persistF();renderLib()};
+let openG=new Set(JSON.parse(ls.get(KEY+'-open')||'[]'));
+const saveOpen=()=>ls.set(KEY+'-open',JSON.stringify([...openG]));
+function progBar(qs){const d=qs.filter(q=>S.ans[q.id]),ok=d.filter(q=>S.ans[q.id].ok).length,n=qs.length||1;
+  return `<div class="bar"><i class="g" style="width:${ok/n*100}%"></i><i class="r" style="width:${(d.length-ok)/n*100}%"></i></div><div class="t">${d.length}/${qs.length} đã làm${d.length?` · ${Math.round(ok/d.length*100)}% đúng`:''}</div>`}
+function renderTree(f){
+  const byD={};f.forEach(q=>(byD[q.d]=byD[q.d]||[]).push(q));
+  let h='';
+  M.groups.forEach((g,gi)=>{
+    const ds=M.diseases.filter(d=>d.g===gi);const gq=ds.flatMap(d=>byD[d.n]||[]);
+    const allSel=ds.every(d=>sel.has(d.n)),someSel=ds.some(d=>sel.has(d.n));
+    const open=openG.has(gi)||F.q;
+    h+=`<div class="card gcard ${open?'open':''}" style="--gc:${GC[gi]}" data-g="${gi}"><div class="ghead" data-tg="${gi}">
+      <input type="checkbox" data-gsel="${gi}" ${allSel?'checked':''} ${!allSel&&someSel?'data-ind="1"':''} aria-label="Chọn cả nhóm">
+      <div style="flex:1"><h3>${gi+1}. ${esc(g)}</h3><span class="cnt">${ds.length} bệnh · ${gq.length} câu phù hợp</span></div>
+      <div style="width:150px" class="prog">${progBar(gq)}</div><span class="caret">▶</span></div><div class="gbody">`;
+    ds.forEach(d=>{const dq=byD[d.n]||[];const lv={};dq.forEach(q=>lv[q.lv]=(lv[q.lv]||0)+1);
+      h+=`<div class="drow ${sel.has(d.n)?'sel':''}"><input type="checkbox" data-dsel="${d.n}" ${sel.has(d.n)?'checked':''} aria-label="Chọn ${esc(d.name)}">
+        <div class="nm" data-dsel2="${d.n}">${d.n}. ${esc(d.name)}<small>${dq.length} câu</small></div>
+        <div class="prog">${progBar(dq)}</div>
+        <div class="lvs">${M.levels.filter(l=>lv[l.k]).map(l=>`<button class="chip lvchip lv-${l.k}" data-go="${d.n}|${l.k}" title="Luyện ngay ${esc(l.name)} – ${esc(d.name)}">▶ ${esc(l.name)} <span class="n">${lv[l.k]}</span></button>`).join('')||'<span class="muted" style="font-size:13px">Không có câu phù hợp bộ lọc</span>'}</div></div>`});
+    h+='</div></div>';
+  });
+  $('#tree').innerHTML=h;
+  $$('#tree [data-ind]').forEach(c=>c.indeterminate=true);
+}
+$('#tree').onclick=e=>{
+  const t=e.target;
+  if(t.dataset.gsel!==undefined){const gi=+t.dataset.gsel,ds=M.diseases.filter(d=>d.g===gi);const on=t.checked;ds.forEach(d=>on?sel.add(d.n):sel.delete(d.n));persistF();renderLib();return}
+  if(t.dataset.dsel!==undefined){const n=+t.dataset.dsel;t.checked?sel.add(n):sel.delete(n);persistF();renderLib();return}
+  const nm=t.closest('[data-dsel2]');if(nm){const n=+nm.dataset.dsel2;sel.has(n)?sel.delete(n):sel.add(n);persistF();renderLib();return}
+  const go=t.closest('[data-go]');if(go){const [d,lv]=go.dataset.go.split('|');const qs=filtered().filter(q=>q.d==d&&q.lv===lv);startP(S.shuf?shuffle(qs):qs,`${DN(+d)} · ${LVN[lv]}`);return}
+  const bk=t.closest('[data-bk]');if(bk){const [k,v]=bk.dataset.bk.split('|');const qs=selected().filter(q=>String(k==='lv'?q.lv:k==='t'?q.t:q.tp)===v);startP(S.shuf?shuffle(qs):qs,bk.dataset.title);return}
+  const hd=t.closest('[data-tg]');if(hd){const gi=+hd.dataset.tg;openG.has(gi)?openG.delete(gi):openG.add(gi);saveOpen();hd.parentElement.classList.toggle('open')}
+};
+$('#expandAll').onclick=()=>{if(S.gb!=='d')return;const all=openG.size<9;openG=new Set(all?[0,1,2,3,4,5,6,7,8]:[]);saveOpen();$('#expandAll').textContent=all?'Thu gọn tất cả':'Mở tất cả';renderLib()};
+function renderBuckets(f){
+  const qs=sel.size?f.filter(q=>sel.has(q.d)):f;
+  const defs={lv:M.levels.map(l=>[l.k,l.name]),t:Object.entries(M.types),tp:M.topics.map((t,i)=>[String(i),t])}[S.gb];
+  const key=q=>String(S.gb==='lv'?q.lv:S.gb==='t'?q.t:q.tp);
+  const grp={};qs.forEach(q=>(grp[key(q)]=grp[key(q)]||[]).push(q));
+  const scope=sel.size?`${sel.size} bệnh đã chọn`:'tất cả 33 bệnh';
+  $('#tree').innerHTML=`<div class="card"><div class="ghead" style="--gc:#1f4fd1;cursor:default"><div style="flex:1"><h3>Phân theo ${esc(GB.find(x=>x[0]===S.gb)[1].toLowerCase())}</h3><span class="cnt">Phạm vi: ${scope}${sel.size?' (bỏ chọn ở chế độ "Bệnh")':''}</span></div></div>`+
+    defs.filter(([k])=>grp[k]).map(([k,n])=>`<div class="bucket ${S.gb==='lv'?'lv-'+k:''}"><span class="nm">${S.gb==='lv'?`<span class="tag lv">${esc(n)}</span>`:esc(n)}</span><div style="width:160px" class="prog">${progBar(grp[k])}</div><button class="btn sm pri" data-bk="${S.gb}|${k}" data-title="${esc(n)}">▶ ${grp[k].length} câu</button></div>`).join('')+
+    (Object.keys(grp).length?'':'<div class="empty">Không có câu nào khớp bộ lọc.</div>')+'</div>';
+}
+function updateBar(){
+  const qs=selected();
+  const scope=sel.size?`${sel.size} bệnh`:'Tất cả bệnh';
+  const extra=(F.lv.length?' · '+F.lv.join(', '):'')+(F.q?` · “${F.q}”`:'');
+  $('#abSum').innerHTML=`<b>${qs.length.toLocaleString('vi')}</b> câu phù hợp <span class="muted">· ${esc(scope)}${esc(extra)}</span>`;
+  $('#abGo').disabled=$('#abExam').disabled=$('#abList').disabled=!qs.length;
+  $('#optShuf').checked=!!S.shuf;
+}
+$('#optShuf').onchange=e=>{S.shuf=e.target.checked;save()};
+function scopeTitle(){const parts=[];if(sel.size)parts.push(sel.size<=2?[...sel].map(DN).join(' + '):`${sel.size} bệnh`);else parts.push('Tất cả bệnh');if(F.lv.length)parts.push(F.lv.map(k=>LVN[k]).join(', '));if(F.st.length)parts.push(F.st.map(s=>ST.find(x=>x[0]===s)[1]).join(', '));if(F.q)parts.push('“'+F.q+'”');return parts.join(' · ')}
+$('#abGo').onclick=()=>{const qs=selected();startP(S.shuf?shuffle(qs):qs,scopeTitle())};
+$('#abExam').onclick=()=>{examScope='filter';show('exam')};
+let listN=60;
+$('#abList').onclick=()=>{const w=$('#listWrap');w.classList.toggle('hidden');listN=60;if(!w.classList.contains('hidden')){renderList();w.scrollIntoView({behavior:'smooth'})}};
+function hl(s){if(!F.qn||!F.qn.length)return esc(s);let r=esc(s);F.q.split(/\s+/).filter(w=>w.length>1).forEach(w=>{r=r.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>')});return r}
+function renderList(){
+  const qs=selected();
+  $('#listWrap').innerHTML=`<div class="row" style="padding:12px 14px"><b>Danh sách ${qs.length} câu</b><span class="muted">· bấm vào một câu để luyện từ câu đó</span><span class="sp"></span><button class="btn sm" id="closeList">Đóng</button></div>`+
+    qs.slice(0,listN).map((q,i)=>`<div class="qi" data-i="${i}"><span class="st-dot ${status(q.id)}"></span><div><div>${hl(q.q.length>220?q.q.slice(0,220)+'…':q.q)}</div><div class="meta"><span class="tag lv lv-${q.lv}">${esc(LVN[q.lv])}${q.sub?' · '+q.sub:''}</span><span class="tag">${esc(DN(q.d))}</span><span class="tag">${esc(M.types[q.t])}</span>${q.cs?'<span class="tag">Ca lâm sàng</span>':''}${S.bm[q.id]?'<span class="tag" style="color:#b88400">★</span>':''}<span class="tag" style="background:none">${esc(q.id)}</span></div></div></div>`).join('')+
+    (qs.length>listN?`<div style="padding:12px;text-align:center"><button class="btn" id="more">Xem thêm ${Math.min(60,qs.length-listN)} câu</button></div>`:'');
+}
+$('#listWrap').onclick=e=>{if(e.target.id==='closeList'){$('#listWrap').classList.add('hidden');return}if(e.target.id==='more'){listN+=60;renderList();return}
+  const it=e.target.closest('.qi');if(it){const qs=selected();startP(qs,scopeTitle(),false,+it.dataset.i)}};
+
+/* ---------- PRACTICE ---------- */
+let P=null; // {ids,pos,title,st:{id:{sel,done,ok,showH}},instant}
+function startP(qs,title,wrongMode,pos=0){
+  if(!qs.length){toast('Không có câu nào trong phạm vi này');return}
+  P={ids:qs.map(q=>q.id),pos,title,st:{},wrongMode:!!wrongMode};
+  saveSess();show('prac');
+}
+function saveSess(){if(!P)return;S.sess={ids:P.ids,pos:P.pos,title:P.title};save()}
+function restoreSess(){const s=S.sess;return s?{ids:s.ids.filter(i=>byId[i]),pos:Math.min(s.pos,s.ids.length-1),title:s.title,st:{}}:null}
+function optHTML(q,st,mode){ // mode: 'prac' | 'exam' | 'review'
+  const done=st.done,multi=q.t==='multi',picked=st.sel||[];
+  return q.o.map((o,i)=>{
+    let c='opt'+(multi?' multi':'');
+    if(done){const isA=q.a.includes(i),isP=picked.includes(i);if(isA&&isP)c+=' right';else if(isP)c+=' wrong';else if(isA)c+=multi?' right missed':' right'}
+    else if(picked.includes(i))c+=' picked';
+    const oe=done&&q.oe&&q.oe[i]?`<span class="oe">${fmt(q.oe[i])}</span>`:'';
+    return `<button class="${c}" data-o="${i}" ${done?'disabled':''}><span class="k">${L[i]}</span><span class="tx">${fmt(o)}${oe}</span></button>`}).join('');
+}
+function qHead(q,showMeta=true){
+  return `<div class="qmeta">${showMeta?`<span class="tag" style="background:color-mix(in srgb,${GC[q.g]} 14%,#fff);color:${GC[q.g]}">${esc(DN(q.d))}</span><span class="tag lv lv-${q.lv}">${esc(LVN[q.lv])}${q.sub?' · '+q.sub:''}</span>`:''}<span class="tag">${esc(M.types[q.t])}</span>${showMeta&&q.cs?'<span class="tag">Ca lâm sàng</span>':''}${showMeta?`<span class="tag" style="background:none">${esc(q.id)}</span>`:''}</div>
+  <div class="qtext">${fmt(q.q)}</div>${q.st?`<div class="stmts">${q.st.map(s=>`<div>${fmt(s)}</div>`).join('')}</div>`:''}`;
+}
+function explHTML(q,st){
+  const ok=st.ok;let h='';
+  if(q.t==='short')h+=`<div class="expl"><h4>Đáp án</h4>${fmt(q.ans||'')}</div>`;
+  else h+=`<div class="verdict ${ok?'ok':'bad'}">${ok?'✔ Chính xác!':'✘ Chưa đúng'} — Đáp án: ${q.a.map(i=>L[i]).join(', ')}</div>`;
+  if(q.ex)h+=`<div class="expl"><h4>Giải thích</h4>${fmt(q.ex)}</div>`;
+  if(q.ste)h+=`<div class="expl"><h4>Từng mệnh đề</h4>${q.st.map((s,i)=>`<div><b>${esc(s.split('.')[0])}.</b> ${fmt(q.ste[i])}</div>`).join('')}</div>`;
+  if(q.fix)h+=`<div class="fixbox"><h4>Phát biểu đúng là</h4>${fmt(q.fix)}</div>`;
+  if(q.kt)h+=`<div class="kt"><h4>Điểm cần nhớ</h4>${fmt(q.kt)}</div>`;
+  h+=`<div class="src">Nguồn: ${esc(q.src)}${q.lowconf?' · (bệnh được gán tự động, độ tin cậy thấp)':''}</div>`;
+  return h;
+}
+function renderP(){
+  if(!P)return;const q=byId[P.ids[P.pos]];const st=P.st[q.id]||(P.st[q.id]={sel:[]});
+  const n=P.ids.length,doneN=Object.values(P.st).filter(s=>s.done).length,okN=Object.values(P.st).filter(s=>s.ok).length;
+  const v=$('#v-prac');
+  v.innerHTML=`<div class="ptop"><button class="btn sm" data-a="back">← Thư viện</button><span class="ttl">${esc(P.title)}</span><span class="sp"></span><span class="muted" style="font-size:13px">Phiên này: ${doneN} làm · ${okN} đúng</span></div>
+  <div class="ptop"><span><b>Câu ${P.pos+1}</b>/${n}</span><div class="pbar"><i style="width:${(P.pos+1)/n*100}%"></i></div><button class="btn sm" data-a="grid">▦ Bảng câu</button></div>
+  <div class="pwrap"><div><div class="card qcard" style="--gc:${GC[q.g]}">
+    <div class="row" style="align-items:flex-start"><div style="flex:1">${qHead(q)}</div><button class="star ${S.bm[q.id]?'on':''}" data-a="bm" title="Đánh dấu (B)">★</button></div>
+    ${q.t==='multi'&&!st.done?'<div class="muted" style="font-size:13.5px;margin:-4px 0 8px">Chọn <b>tất cả</b> đáp án đúng rồi bấm <b>Kiểm tra</b>.</div>':''}
+    ${q.t==='short'?'':`<div class="opts">${optHTML(q,st,'prac')}</div>`}
+    ${!st.done&&q.h?(st.showH?`<div class="hintbox">💡 ${fmt(q.h)}</div>`:`<div style="margin-top:10px"><button class="btn sm ghost" data-a="hint">💡 Xem gợi ý (H)</button></div>`):''}
+    ${st.done?explHTML(q,st):''}
+    <div class="pnav"><button class="btn" data-a="prev" ${P.pos?'':'disabled'}>← Trước</button>
+      ${!st.done&&q.t==='multi'?`<button class="btn pri" data-a="check" ${st.sel.length?'':'disabled'}>Kiểm tra</button>`:''}
+      ${!st.done&&q.t==='short'?`<button class="btn pri" data-a="reveal">Xem đáp án</button>`:''}
+      ${st.done&&q.t==='short'&&st.self==null?`<button class="btn ok" data-a="selfok">Mình trả lời đúng</button><button class="btn" data-a="selfbad">Mình trả lời sai</button>`:''}
+      ${!st.done&&q.t!=='multi'&&q.t!=='short'?`<button class="btn ghost" data-a="skip">Bỏ qua</button>`:''}
+      <span class="sp"></span><span class="kbd">Phím: 1–${Math.min(q.o.length||4,8)} chọn · Enter kiểm tra · ←/→ chuyển · B đánh dấu</span>
+      <button class="btn ${st.done?'pri':''}" data-a="next">${P.pos<n-1?'Tiếp →':'Kết thúc'}</button></div>
+  </div></div>
+  <aside class="card side" id="side"><div class="row" style="margin-bottom:8px"><b>Bảng câu</b><span class="sp"></span><button class="btn sm ghost" data-a="grid">✕</button></div>
+    <div class="grid">${P.ids.map((id,i)=>{const s=P.st[id];const c=s&&s.done?(s.ok?'ok':'bad'):s&&s.sel&&s.sel.length?'ans':'';return `<button class="${c} ${i===P.pos?'cur':''} ${S.bm[id]?'bm':''}" data-j="${i}">${i+1}</button>`}).join('')}</div>
+    <div class="legend"><span><i style="background:var(--okbg);border:1px solid #9fd8b4"></i>Đúng</span><span><i style="background:var(--badbg);border:1px solid #f2b3bb"></i>Sai</span><span><i style="background:#fff;border:1px solid var(--line);box-shadow:inset 0 -3px 0 #f2b100"></i>Đánh dấu</span></div>
+    <div class="row" style="margin-top:12px"><button class="btn sm" data-a="redo" ${Object.values(P.st).some(s=>s.done&&!s.ok)?'':'disabled'}>🔁 Làm lại câu sai phiên này</button></div>
+  </aside></div>`;
+  const cur=v.querySelector('.grid .cur');if(cur)cur.scrollIntoView({block:'nearest'});
+}
+function grade(q,st){
+  st.done=true;
+  st.ok=q.a.length===st.sel.length&&q.a.every(i=>st.sel.includes(i));
+  record(q.id,st.ok);
+}
+function record(id,ok){const a=S.ans[id]||{n:0};a.n++;a.ok=ok?1:0;a.t=Date.now();S.ans[id]=a;save()}
+function finishP(){
+  const ds=Object.values(P.st).filter(s=>s.done),ok=ds.filter(s=>s.ok).length;
+  const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div class="card"><h3>🎉 Xong phiên luyện tập</h3><p>Em đã làm <b>${ds.length}</b>/${P.ids.length} câu, đúng <b>${ok}</b> câu${ds.length?` (${Math.round(ok/ds.length*100)}%)`:''}.</p>
+  <div class="row" style="justify-content:flex-end"><button class="btn" data-x="lib">Về thư viện</button>${ds.length>ok?'<button class="btn pri" data-x="redo">Làm lại câu sai</button>':''}</div></div>`;
+  document.body.appendChild(m);m.onclick=e=>{const x=e.target.dataset.x;if(e.target===m){m.remove();return}if(!x)return;m.remove();if(x==='lib')show('lib');if(x==='redo')redoWrong()};
+}
+function redoWrong(){const ids=P.ids.filter(id=>P.st[id]&&P.st[id].done&&!P.st[id].ok);startP(ids.map(i=>byId[i]),'Làm lại câu sai – '+P.title,true)}
+function go(i){if(!P)return;P.pos=Math.max(0,Math.min(P.ids.length-1,i));saveSess();renderP();window.scrollTo({top:0,behavior:'smooth'})}
+$('#v-prac').onclick=e=>{
+  const q=byId[P.ids[P.pos]],st=P.st[q.id];
+  const o=e.target.closest('[data-o]');
+  if(o&&!st.done){const i=+o.dataset.o;
+    if(q.t==='multi'){const k=st.sel.indexOf(i);k<0?st.sel.push(i):st.sel.splice(k,1);renderP()}
+    else{st.sel=[i];grade(q,st);renderP()}return}
+  const j=e.target.closest('[data-j]');if(j){go(+j.dataset.j);$('#side')?.classList.remove('show');return}
+  const a=e.target.closest('[data-a]')?.dataset.a;if(!a)return;
+  if(a==='back')show('lib');
+  if(a==='prev')go(P.pos-1);
+  if(a==='next'){if(P.pos<P.ids.length-1)go(P.pos+1);else finishP()}
+  if(a==='skip')go(P.pos+1);
+  if(a==='check'){grade(q,st);renderP()}
+  if(a==='hint'){st.showH=1;renderP()}
+  if(a==='reveal'){st.done=true;renderP()}
+  if(a==='selfok'||a==='selfbad'){st.self=a==='selfok';st.ok=st.self;record(q.id,st.ok);renderP()}
+  if(a==='bm'){S.bm[q.id]?delete S.bm[q.id]:S.bm[q.id]=1;save();renderP()}
+  if(a==='grid')$('#side').classList.toggle('show');
+  if(a==='redo')redoWrong();
+};
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(document.querySelector('.modal'))return;
+  if(view==='prac'&&P){const q=byId[P.ids[P.pos]],st=P.st[q.id];
+    const k=e.key.toUpperCase();let idx=-1;if(/^[1-8]$/.test(k))idx=+k-1;else if(/^[A-H]$/.test(k)&&k!=='B'&&k!=='H')idx=L.indexOf(k);
+    if(idx>=0&&idx<q.o.length&&!st.done){$(`#v-prac [data-o="${idx}"]`)?.click();e.preventDefault();return}
+    if(e.key==='Enter'){if(!st.done&&q.t==='multi'&&st.sel.length)$('#v-prac [data-a=check]').click();else if(!st.done&&q.t==='short')$('#v-prac [data-a=reveal]').click();else $('#v-prac [data-a=next]').click();e.preventDefault()}
+    if(e.key==='ArrowRight')go(P.pos+1);if(e.key==='ArrowLeft')go(P.pos-1);
+    if(k==='B')$('#v-prac [data-a=bm]').click();if(k==='H')$('#v-prac [data-a=hint]')?.click();
+  }
+  if(view==='exam'&&E&&!E.done){const q=byId[E.ids[E.pos]];const k=e.key;
+    if(/^[1-8]$/.test(k)&&+k<=q.o.length){$(`#v-exam [data-o="${+k-1}"]`)?.click();e.preventDefault()}
+    if(k==='ArrowRight')egoto(E.pos+1);if(k==='ArrowLeft')egoto(E.pos-1);}
+});
+
+/* ---------- EXAM ---------- */
+let E=S.exam&&S.exam.ids&&S.exam.ids.every(i=>byId[i])?S.exam:null, examScope='filter', exTimer=0;
+const esave=()=>{S.exam=E;save()};
+let EC={n:60,scope:'filter',min:0,uniq:true};
+function renderExam(){
+  const v=$('#v-exam');clearInterval(exTimer);
+  if(E&&!E.done)return renderExamRun();
+  if(E&&E.done&&E.showRes)return renderExamRes();
+  const pool=EC.scope==='filter'?selected():Q.filter(q=>!q.dup);
+  const n=Math.min(EC.n,pool.length);const mins=EC.min||Math.ceil(n*1);
+  v.innerHTML=`<div class="card setup"><h2>⏱️ Thi thử</h2><p class="muted">Rút ngẫu nhiên câu hỏi, có đồng hồ, chỉ chấm điểm khi nộp bài. Câu được chia đều theo bệnh trong phạm vi em chọn.</p>
+   <p class="lbl">Phạm vi</p><div class="seg" id="eScope"><button data-v="filter" class="${EC.scope==='filter'?'on':''}">Theo bộ lọc ở Thư viện (${selected().length})</button><button data-v="all" class="${EC.scope==='all'?'on':''}">Toàn bộ 33 bệnh (${Q.filter(q=>!q.dup).length})</button></div>
+   ${EC.scope==='filter'?`<p class="muted" style="font-size:13px;margin:6px 0 0">${esc(scopeTitle())} · <a href="#" id="toLib">đổi bộ lọc</a></p>`:''}
+   <p class="lbl" style="margin-top:16px">Số câu</p><div class="seg" id="eN">${[20,40,60,120].map(x=>`<button data-v="${x}" class="${EC.n===x?'on':''}">${x}</button>`).join('')}</div>
+   <p class="lbl" style="margin-top:16px">Thời gian</p><div class="row"><input type="number" id="eMin" min="1" max="300" value="${mins}" style="width:100px"> <span class="muted">phút (mặc định 1 phút/câu)</span></div>
+   <div class="row" style="margin-top:20px"><button class="btn pri" id="eStart" ${n?'':'disabled'}>Bắt đầu thi ${n} câu</button>${E&&E.done?'<button class="btn" id="eLast">Xem lại bài thi trước</button>':''}</div></div>`;
+  $('#eScope').onclick=e=>{const b=e.target.closest('button');if(b){EC.scope=b.dataset.v;renderExam()}};
+  $('#eN').onclick=e=>{const b=e.target.closest('button');if(b){EC.n=+b.dataset.v;EC.min=0;renderExam()}};
+  $('#eMin').onchange=e=>{EC.min=Math.max(1,+e.target.value||1)};
+  $('#toLib')&&($('#toLib').onclick=e=>{e.preventDefault();show('lib')});
+  $('#eLast')&&($('#eLast').onclick=()=>{E.showRes=1;renderExam()});
+  $('#eStart').onclick=()=>{
+    const byD={};pool.forEach(q=>(byD[q.d]=byD[q.d]||[]).push(q));Object.keys(byD).forEach(k=>byD[k]=shuffle(byD[k]));
+    const keys=shuffle(Object.keys(byD));const pick=[];let r=0;while(pick.length<n){let added=false;for(const k of keys){if(byD[k][r]&&pick.length<n){pick.push(byD[k][r]);added=true}}if(!added)break;r++}
+    E={ids:shuffle(pick).map(q=>q.id),sel:{},pos:0,end:Date.now()+(EC.min||n)*60000,dur:(EC.min||n),done:false,bm:{}};esave();renderExam()};
+}
+function egoto(i){E.pos=Math.max(0,Math.min(E.ids.length-1,i));esave();renderExamRun()}
+function renderExamRun(){
+  const v=$('#v-exam'),q=byId[E.ids[E.pos]],sel=E.sel[q.id]||[];const n=E.ids.length,ansN=Object.values(E.sel).filter(x=>x.length).length;
+  v.innerHTML=`<div class="ptop"><b>Bài thi thử · ${n} câu</b><span class="sp"></span><span class="timer" id="tmr"></span><button class="btn pri sm" data-a="submit">Nộp bài</button></div>
+  <div class="ptop"><span><b>Câu ${E.pos+1}</b>/${n} · đã trả lời ${ansN}</span><div class="pbar"><i style="width:${ansN/n*100}%"></i></div><button class="btn sm" data-a="grid">▦ Bảng câu</button></div>
+  <div class="pwrap"><div><div class="card qcard">
+    <div class="row" style="align-items:flex-start"><div style="flex:1">${qHead(q,false)}</div><button class="star ${E.bm[q.id]?'on':''}" data-a="flag" title="Đánh dấu để xem lại">★</button></div>
+    ${q.t==='multi'?'<div class="muted" style="font-size:13.5px;margin:-4px 0 8px">Chọn tất cả đáp án đúng.</div>':''}
+    ${q.t==='short'?'<div class="muted">Câu tự luận ngắn – không chấm trong bài thi, em xem đáp án khi nộp bài.</div>':`<div class="opts">${optHTML(q,{sel},'exam')}</div>`}
+    <div class="pnav"><button class="btn" data-a="prev" ${E.pos?'':'disabled'}>← Trước</button><span class="sp"></span><button class="btn pri" data-a="next" ${E.pos<n-1?'':'disabled'}>Tiếp →</button></div>
+  </div></div>
+  <aside class="card side" id="side"><div class="row" style="margin-bottom:8px"><b>Bảng câu</b><span class="sp"></span><button class="btn sm ghost" data-a="grid">✕</button></div>
+  <div class="grid">${E.ids.map((id,i)=>`<button class="${(E.sel[id]||[]).length?'ans':''} ${i===E.pos?'cur':''} ${E.bm[id]?'bm':''}" data-j="${i}">${i+1}</button>`).join('')}</div>
+  <div class="legend"><span><i style="background:#eef3ff;border:1px solid #b5c7f3"></i>Đã trả lời</span><span><i style="background:#fff;border:1px solid var(--line);box-shadow:inset 0 -3px 0 #f2b100"></i>Đánh dấu</span></div>
+  <button class="btn sm" style="margin-top:12px" data-a="quit">Hủy bài thi</button></aside></div>`;
+  const tick=()=>{const left=Math.max(0,E.end-Date.now());const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;const t=$('#tmr');if(t){t.textContent=`⏱ ${m}:${String(s).padStart(2,'0')}`;t.classList.toggle('low',left<60000)}if(!left){clearInterval(exTimer);submitExam(true)}};
+  clearInterval(exTimer);tick();exTimer=setInterval(tick,1000);
+}
+$('#v-exam').onclick=e=>{
+  if(!E)return;
+  if(E.done&&E.showRes)return examResClick(e);
+  if(E.done)return;
+  const q=byId[E.ids[E.pos]];
+  const o=e.target.closest('[data-o]');if(o){const i=+o.dataset.o;let s=E.sel[q.id]||[];if(q.t==='multi'){s=s.includes(i)?s.filter(x=>x!==i):[...s,i]}else s=s[0]===i?[]:[i];E.sel[q.id]=s;esave();renderExamRun();return}
+  const j=e.target.closest('[data-j]');if(j){egoto(+j.dataset.j);$('#side')?.classList.remove('show');return}
+  const a=e.target.closest('[data-a]')?.dataset.a;
+  if(a==='prev')egoto(E.pos-1);if(a==='next')egoto(E.pos+1);
+  if(a==='grid')$('#side').classList.toggle('show');
+  if(a==='flag'){E.bm[q.id]?delete E.bm[q.id]:E.bm[q.id]=1;esave();renderExamRun()}
+  if(a==='submit'){const left=E.ids.filter(id=>!(E.sel[id]||[]).length&&byId[id].t!=='short').length;confirmBox('Nộp bài?',left?`Em còn ${left} câu chưa trả lời. Nộp luôn nha?`:'Em đã trả lời hết, nộp bài nhé?','Nộp bài',()=>submitExam(false))}
+  if(a==='quit')confirmBox('Hủy bài thi?','Kết quả bài đang làm sẽ không được lưu.','Hủy bài',()=>{clearInterval(exTimer);E=null;esave();renderExam()});
+};
+function submitExam(auto){
+  clearInterval(exTimer);E.done=true;E.showRes=1;E.rf='all';
+  E.res={};E.ids.forEach(id=>{const q=byId[id],s=E.sel[id]||[];if(q.t==='short'){E.res[id]=null;return}const ok=s.length===q.a.length&&q.a.every(i=>s.includes(i));E.res[id]=s.length?ok:null;if(s.length)record(id,ok)});
+  const sc=E.ids.filter(id=>E.res[id]).length;S.hist=(S.hist||[]).concat([{t:Date.now(),n:E.ids.length,ok:sc}]).slice(-30);
+  esave();if(auto)toast('Hết giờ! Bài đã được nộp tự động.');renderExam();
+}
+function renderExamRes(){
+  const v=$('#v-exam');const ids=E.ids,n=ids.filter(id=>byId[id].t!=='short').length,ok=ids.filter(id=>E.res[id]===true).length,bad=ids.filter(id=>E.res[id]===false).length,blank=n-ok-bad;
+  const byG={};ids.forEach(id=>{const q=byId[id];if(q.t==='short')return;const k=q.d;byG[k]=byG[k]||{n:0,ok:0};byG[k].n++;if(E.res[id])byG[k].ok++});
+  const score=(ok/n*10).toFixed(1);
+  const list=ids.map((id,i)=>[id,i]).filter(([id])=>E.rf==='all'||(E.rf==='bad'?E.res[id]===false:E.rf==='blank'?E.res[id]==null:E.rf==='ok'?E.res[id]===true:E.bm[id]));
+  v.innerHTML=`<div class="card setup" style="max-width:none"><div class="row"><div><div class="score">${score}<span style="font-size:20px" class="muted">/10</span></div><div class="muted">${ok} đúng · ${bad} sai · ${blank} bỏ trống · ${n} câu</div></div><span class="sp"></span>
+   <button class="btn" data-a="new">Làm bài mới</button><button class="btn pri" data-a="prac" ${bad+blank?'':'disabled'}>🔁 Luyện lại ${bad+blank} câu sai/bỏ trống</button></div>
+   <h2 class="sec" style="margin-top:18px">Theo bệnh</h2><table class="tbl"><tr><th>Bệnh</th><th class="num" style="text-align:right">Đúng</th><th style="width:40%"></th></tr>${Object.entries(byG).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).map(([d,x])=>`<tr><td>${esc(DN(+d))}</td><td class="num">${x.ok}/${x.n}</td><td><div class="bar"><i class="g" style="width:${x.ok/x.n*100}%"></i><i class="r" style="width:${(1-x.ok/x.n)*100}%"></i></div></td></tr>`).join('')}</table></div>
+   <div class="card" style="margin-top:14px"><div class="row" style="padding:12px 14px"><b>Xem lại bài</b><span class="sp"></span><div class="chips" id="rf">${[['all','Tất cả'],['bad','Sai'],['blank','Bỏ trống'],['ok','Đúng'],['bm','★ Đánh dấu']].map(([k,t])=>`<button class="chip ${E.rf===k?'on':''}" data-rf="${k}">${t}</button>`).join('')}</div></div>
+   ${list.map(([id,i])=>{const q=byId[id];return `<div style="padding:14px;border-top:1px solid var(--soft)"><div class="muted" style="font-size:13px;margin-bottom:4px">Câu ${i+1} · ${E.res[id]===true?'<b style="color:var(--ok)">Đúng</b>':E.res[id]===false?'<b style="color:var(--bad)">Sai</b>':'<b>Bỏ trống</b>'}</div>${qHead(q)}${q.t==='short'?'':`<div class="opts">${optHTML(q,{sel:E.sel[id]||[],done:true})}</div>`}${explHTML(q,{ok:E.res[id]===true})}</div>`}).join('')||'<div class="empty">Không có câu nào.</div>'}</div>`;
+}
+function examResClick(e){
+  const rf=e.target.closest('[data-rf]');if(rf){E.rf=rf.dataset.rf;esave();renderExamRes();return}
+  const a=e.target.closest('[data-a]')?.dataset.a;
+  if(a==='new'){E.showRes=0;esave();renderExam()}
+  if(a==='prac'){const ids=E.ids.filter(id=>E.res[id]!==true);startP(ids.map(i=>byId[i]),'Luyện lại câu sai bài thi',true)}
+}
+
+/* ---------- STATS ---------- */
+function renderStats(){
+  const v=$('#v-stats');const all=Q.filter(q=>!q.dup);
+  const row=(name,qs,act)=>{const d=qs.filter(q=>S.ans[q.id]),ok=d.filter(q=>S.ans[q.id].ok).length;const pct=d.length?Math.round(ok/d.length*100):null;
+    return `<tr><td>${name}</td><td class="num">${d.length}/${qs.length}</td><td class="num">${pct==null?'–':pct+'%'}</td><td style="width:30%"><div class="bar"><i class="g" style="width:${ok/qs.length*100}%"></i><i class="r" style="width:${(d.length-ok)/qs.length*100}%"></i></div></td><td>${act||''}</td></tr>`};
+  let h=`<h2 class="sec">📊 Tiến độ học</h2><div class="card" style="overflow:auto"><table class="tbl"><tr><th>Nhóm / bệnh</th><th class="num">Đã làm</th><th class="num">Đúng</th><th></th><th></th></tr>`;
+  M.groups.forEach((g,gi)=>{const gq=all.filter(q=>q.g===gi);h+=row(`<b style="color:${GC[gi]}">${gi+1}. ${esc(g)}</b>`,gq);
+    M.diseases.filter(d=>d.g===gi).forEach(d=>{const dq=all.filter(q=>q.d===d.n);const wrong=dq.filter(q=>S.ans[q.id]&&!S.ans[q.id].ok).length,nw=dq.filter(q=>!S.ans[q.id]).length;
+      h+=row(`<span style="padding-left:14px">${d.n}. ${esc(d.name)}</span>`,dq,`<span class="row" style="gap:4px;flex-wrap:nowrap">${wrong?`<button class="btn sm" data-w="${d.n}">Ôn ${wrong} câu sai</button>`:''}${nw?`<button class="btn sm" data-nw="${d.n}">${nw} câu mới</button>`:''}</span>`)})});
+  h+=`</table></div><h2 class="sec" style="margin-top:18px">Theo mức độ</h2><div class="card"><table class="tbl"><tr><th>Mức độ</th><th class="num">Đã làm</th><th class="num">Đúng</th><th></th><th></th></tr>${M.levels.map(l=>row(`<span class="tag lv lv-${l.k}">${esc(l.name)}</span>`,all.filter(q=>q.lv===l.k))).join('')}</table></div>`;
+  if(S.hist&&S.hist.length)h+=`<h2 class="sec" style="margin-top:18px">Lịch sử thi thử</h2><div class="card"><table class="tbl"><tr><th>Thời gian</th><th class="num">Điểm</th><th class="num">Đúng</th></tr>${S.hist.slice().reverse().map(x=>`<tr><td>${new Date(x.t).toLocaleString('vi')}</td><td class="num"><b>${(x.ok/x.n*10).toFixed(1)}</b></td><td class="num">${x.ok}/${x.n}</td></tr>`).join('')}</table></div>`;
+  h+=`<div class="row" style="margin-top:18px"><button class="btn" id="reset">🗑 Xóa toàn bộ tiến độ</button><span class="muted" style="font-size:13px">Tiến độ được lưu trên trình duyệt của máy này.</span></div>`;
+  v.innerHTML=h;
+}
+$('#v-stats').onclick=e=>{const w=e.target.closest('[data-w]'),nw=e.target.closest('[data-nw]');
+  if(w)startP(Q.filter(q=>!q.dup&&q.d==w.dataset.w&&S.ans[q.id]&&!S.ans[q.id].ok),'Ôn câu sai – '+DN(+w.dataset.w),true);
+  if(nw)startP(shuffle(Q.filter(q=>!q.dup&&q.d==nw.dataset.nw&&!S.ans[q.id])),'Câu mới – '+DN(+nw.dataset.nw));
+  if(e.target.id==='reset')confirmBox('Xóa toàn bộ tiến độ?','Mọi câu đã làm, đánh dấu và lịch sử thi sẽ bị xóa trên máy này.','Xóa hết',()=>{S.ans={};S.bm={};S.hist=[];S.sess=null;save();renderStats();toast('Đã xóa tiến độ')});
+};
+
+if(!openG.size){openG.add(0);}
+show('lib');
+})();
+</script>
+</body>
+</html>

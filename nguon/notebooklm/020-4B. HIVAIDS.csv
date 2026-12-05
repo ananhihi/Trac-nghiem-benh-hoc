@@ -1,0 +1,101 @@
+﻿Question,Options,Correct answer,Rationale,Hint,Type,Also accepted,Key points
+Thành phần glycoprotein nào trên lớp vỏ ngoại bào của HIV đóng vai trò quyết định trong việc nhận biết và gắn đặc hiệu vào thụ thể T-CD4 trên màng tế bào đích?,"1. p24
+2. gp120
+3. p17
+4. gp41",gp120,"Glycoprotein gp120 nằm ở lớp vỏ ngoài của HIV có chức năng tiếp cận và gắn đặc hiệu với receptor CD4 trên bề mặt tế bào lympho T-CD4, đại thực bào và monocyte.",Phân biệt giữa glycoprotein bề mặt tiếp xúc thụ thể và glycoprotein hòa màng hoặc protein cấu trúc nhân.,Multiple choice,,
+"Trong chu kỳ nhân lên của HIV, những enzym nào sau đây do chính virus mang vào tế bào chủ để thực hiện quá trình tổng hợp và tích hợp vật chất di truyền?","1. Integrase
+2. Protease
+3. DNA Polymerase của tế bào chủ
+4. Reverse Transcriptase (Sao chép ngược)","Integrase
+Protease
+Reverse Transcriptase (Sao chép ngược)","Enzym này chèn chuỗi DNA đã được sao chép ngược của HIV vào bộ gen DNA của tế bào đích.
+Enzym này cắt các chuỗi polypetid dài thành các protein chức năng riêng biệt để đóng gói thành hạt virus mới trưởng thành.
+Enzym này xúc tác quá trình chuyển đổi RNA đơn của virus thành DNA đôi trong bào tương tế bào chủ.",Xác định ba enzym cốt lõi nằm trong lớp nhân của Retrovirus.,Multiple select,,
+"Khẳng định sau đây Đúng hay Sai: 'Sữa mẹ là một trong các đường lây truyền HIV từ mẹ sang con, do đó người mẹ nhiễm HIV được khuyến cáo không nên cho con bú nếu có giải pháp thay thế an toàn.'","1. Đúng
+2. Sai",Đúng,HIV có mặt trong sữa mẹ và có thể lây truyền sang con trong quá trình cho con bú bên cạnh con đường qua rau thai và khi chuyển dạ.,Cân nhắc các dịch cơ thể chứa HIV có khả năng lây truyền sang trẻ sơ sinh.,Multiple choice,,
+Cơ chế nào sau đây giải thích sự suy giảm tế bào lympho T-CD4 do tác động trực tiếp của HIV?,"1. Ức chế tủy xương sản xuất dòng tiền tế bào lympho B
+2. Kích thích đại thực bào tăng tiết Interleukin-1 quá mức gây bão cytokine
+3. HIV làm tăng tính thẩm thấu màng tế bào và gây độc trực tiếp làm nổ tế bào
+4. Hình thành phức hợp miễn dịch lắng đọng gây dị ứng type III",HIV làm tăng tính thẩm thấu màng tế bào và gây độc trực tiếp làm nổ tế bào,"Khi xâm nhập và nhân lên ồ ạt, HIV trực tiếp phá hủy tế bào T-CD4 bằng cách làm tăng thẩm thấu màng tế bào và gây độc tế bào.",Nắm vững sự phân biệt giữa tổn thương trực tiếp trên màng tế bào chủ và tổn thương gián tiếp qua cơ chế tự miễn.,Multiple choice,,
+Vì sao giai đoạn nhiễm trùng khởi phát (giai đoạn cửa sổ) của HIV lại nguy hiểm đối với công tác an toàn truyền máu?,"1. Virus đã biến đổi hoàn toàn thành thể ấn nấp trong bạch cầu đơn nhân nên không còn hạt virus tự do trong huyết thanh
+2. Kháng thể IgG đã đạt đỉnh và trung hòa toàn bộ các kít thử nghiệm hiện có
+3. Nồng độ kháng nguyên p24 và kháng thể IgM còn rất thấp khiến xét nghiệm sàng lọc thông thường dễ bỏ sót trong khi tải lượng virus lại rất cao
+4. Số lượng tế bào T-CD4 giảm xuống dưới $50\text{ tế bào/mm}^3$ làm máu mất khả năng đông tự nhiên",Nồng độ kháng nguyên p24 và kháng thể IgM còn rất thấp khiến xét nghiệm sàng lọc thông thường dễ bỏ sót trong khi tải lượng virus lại rất cao,"Trong 1-2 tuần đầu chưa xuất hiện dấu vết xét nghiệm, từ tuần thứ 3 xuất hiện p24 và IgM ở mức thấp khó phát hiện, làm tăng nguy cơ lây nhiễm nếu lấy máu truyền.",Chú ý đến mối tương quan giữa nồng độ kháng nguyên/kháng thể detectable và khả năng lây truyền qua đường máu ở vài tuần đầu.,Multiple choice,,
+Những đặc điểm lâm sàng và cận lâm sàng nào dưới đây đặc đặc trưng cho giai đoạn nhiễm HIV mạn tính (tiềm tàng)?,"1. Xuất hiện các hội chứng nhiễm trùng cơ hội đe dọa tính mạng như viêm phổi do Pneumocystis jirovecii
+2. Không có triệu chứng lâm sàng rõ rệt trên bệnh nhân
+3. Huyết thanh xuất hiện các kháng thể đặc hiệu kháng HIV typ IgG dễ phát hiện
+4. Số lượng tế bào T-CD4 thường giữ ở mức $> 500\text{ tế bào/mm}^3$ máu","Không có triệu chứng lâm sàng rõ rệt trên bệnh nhân
+Huyết thanh xuất hiện các kháng thể đặc hiệu kháng HIV typ IgG dễ phát hiện
+Số lượng tế bào T-CD4 thường giữ ở mức $> 500\text{ tế bào/mm}^3$ máu","Bệnh nhân hoàn toàn khỏe mạnh bình thường và không biểu hiện triệu chứng bệnh lý đặc hiệu.
+Sự hiện diện ổn định của IgG đặc hiệu giúp các xét nghiệm kháng thể dễ dàng phát hiện nhiễm HIV.
+Mức T-CD4 này phản ánh tình trạng miễn dịch chưa bị suy giảm nghiêm trọng.","Nhớ lại các tiêu chuẩn về lâm sàng, chỉ số T-CD4 và loại kháng thể ưu thế trong giai đoạn nhiễm trùng tiềm tàng.",Multiple select,,
+"Đối với trẻ sơ sinh dưới 18 tháng tuổi sinh ra từ mẹ nhiễm HIV, phương pháp xét nghiệm nào được ưu tiên để chẩn đoán xác định trẻ có bị nhiễm HIV hay không?","1. Đo tốc độ lắng máu và phản ứng Mantoux
+2. Xét nghiệm kháng nguyên HIV / Tải lượng virus bằng kỹ thuật PCR
+3. Đếm tổng số lượng lympho bào toàn phần
+4. Xét nghiệm tìm kháng thể kháng HIV bằng ELISA thông thường",Xét nghiệm kháng nguyên HIV / Tải lượng virus bằng kỹ thuật PCR,Trẻ sơ sinh nhận kháng thể IgG từ mẹ qua placenta nên xét nghiệm tìm kháng thể sẽ cho kết quả dương tính giả; do đó phải tìm trực tiếp vật chất di truyền/kháng nguyên của virus bằng PCR.,Trẻ sơ sinh mang kháng thể thụ động từ mẹ qua hàng rào rau thai.,Multiple choice,,
+Những bệnh lý nhiễm trùng cơ hội nào sau đây thường bắt đầu xuất hiện nguy cơ cao khi số lượng tế bào T-CD4 của bệnh nhân giảm xuống dưới $200\text{ tế bào/mm}^3$?,"1. Lao kê và lao ngoài phổi
+2. Viêm âm đạo do Candida nhẹ
+3. Viêm phổi do Pneumocystis jirovecii (carinii)
+4. Nhiễm Cytomegalovirus (CMV) toàn thân lan tỏa","Lao kê và lao ngoài phổi
+Viêm phổi do Pneumocystis jirovecii (carinii)","Khi T-CD4 giảm sâu dưới 200/mm3, tổn thương lao thường lan tỏa ngoài phổi và dạng lao kê.
+T-CD4 < 200/mm3 là ngưỡng lâm sàng điển hình xuất hiện nguy cơ cao mắc viêm phổi do Pneumocystis jirovecii.",Xem xét mối liên quan giữa các mức đếm T-CD4 (đặc biệt mốc 200/mm3) và các bệnh nhiễm trùng cơ hội tương ứng.,Multiple select,,
+Chỉ số tỷ lệ $T\text{-}CD4 / T\text{-}CD8$ ở người bình thường và người mắc hội chứng AIDS có sự thay đổi như thế nào?,"1. Bình thường là 0,5; khi sang giai đoạn AIDS tỷ lệ này duy trì không đổi
+2. Bình thường từ 2,0 – 4,0; khi sang giai đoạn AIDS tỷ lệ này tăng lên do T-CD8 giảm nhanh hơn T-CD4
+3. Bình thường từ 1,5 – 2,5; khi sang giai đoạn AIDS tỷ lệ này đảo ngược $< 1$
+4. Bình thường $< 1$; khi sang giai đoạn AIDS tỷ lệ này tăng vọt $> 3,0$","Bình thường từ 1,5 – 2,5; khi sang giai đoạn AIDS tỷ lệ này đảo ngược $< 1$","Ở người khỏe mạnh T-CD4 cao hơn T-CD8 (tỷ lệ 1,5 - 2,5). HIV làm suy giảm trầm trọng T-CD4 làm cho tỷ lệ này tụt xuống dưới 1.",Tỷ lệ này phản ánh sự mất cân bằng giữa tế bào hỗ trợ (CD4) và tế bào gây độc (CD8) khi miễn dịch suy thoái.,Multiple choice,,
+Nhóm thuốc ức chế Protease (PI) trong điều trị HIV hoạt động theo cơ chế nào?,"1. Gắn trực tiếp vào enzym Reverse Transcriptase để ngăn tổng hợp DNA từ RNA
+2. Ức chế chèn đoạn DNA của virus vào bộ gen của tế bào lympho T-CD4
+3. Ngăn cản sự hòa màng giữa vỏ virus và màng tế bào chủ bằng cách gắn vào gp41
+4. Ức chế men protease cắt các chuỗi protein của HIV, ngăn cản quá trình tạo vỏ và đóng gói virus mới trưởng thành","Ức chế men protease cắt các chuỗi protein của HIV, ngăn cản quá trình tạo vỏ và đóng gói virus mới trưởng thành","Thuốc ức chế Protease làm virus không cắt được các chuỗi polyprotein precursor, khiến các hạt virus thoát ra không có khả năng lây nhiễm.",Liên hệ chức năng của enzym protease ở bước cuối cùng trong vòng đời của HIV.,Multiple choice,,
+Những nguyên tắc căn bản nào dưới đây bắt buộc phải tuân thủ khi tiến hành điều trị kháng virus (ARV) cho người nhiễm HIV?,"1. Điều trị đúng liều, hàng ngày, liên tục và suốt đời
+2. Tạm ngừng thuốc trong 2 tuần mỗi 6 tháng để tủy xương phục hồi
+3. Phối hợp ít nhất 3 loại thuốc ARV từ các nhóm khác nhau
+4. Bắt đầu điều trị ngay khi bệnh nhân được chẩn đoán nhiễm HIV","Điều trị đúng liều, hàng ngày, liên tục và suốt đời
+Phối hợp ít nhất 3 loại thuốc ARV từ các nhóm khác nhau
+Bắt đầu điều trị ngay khi bệnh nhân được chẩn đoán nhiễm HIV","Sự tuân thủ nghiêm ngặt duy trì nồng độ thuốc ức chế virus liên tục, ngăn ngừa virus bùng phát.
+Phối hợp đa thuốc giúp tấn công nhiều vị trí trong vòng đời HIV và hạn chế tối đa nguy cơ kháng thuốc.
+Điều trị sớm giúp bảo tồn chức năng miễn dịch và giảm nguy cơ lây truyền cho cộng đồng.",Nhớ lại ba nguyên tắc vàng trong điều trị kháng retrovirus.,Multiple select,,
+Khẳng định sau đây Đúng hay Sai: 'Hiện nay đã phát minh thành công vắc-xin phòng bệnh HIV thương mại có hiệu quả cao nhờ việc cố định được cấu trúc kháng nguyên vỏ gp120.',"1. Sai
+2. Đúng",Đúng,Tuyên bố này hoàn toàn trái ngược với thực tế y khoa hiện tại về khả năng né tránh miễn dịch của HIV.,Cân nhắc đặc điểm biến dị kháng nguyên vỏ của HIV đối với việc chế tạo vắc-xin.,Multiple choice,,
+Thuốc nào sau đây được chỉ định để điều trị dự phòng nhiễm trùng cơ hội viêm phổi do Pneumocystis jirovecii (carinii) ở bệnh nhân suy giảm miễn dịch do HIV?,"1. Fluconazol
+2. Cotrimoxazol (hoặc Pentamidin)
+3. Isoniazid (INH)
+4. Acyclovir",Cotrimoxazol (hoặc Pentamidin),Cotrimoxazol là thuốc đầu tay được khuyến cáo sử dụng rộng rãi để dự phòng và điều trị viêm phổi do Pneumocystis jirovecii.,"Phân biệt các thuốc dự phòng lao, dự phòng viêm phổi kẽ PCP và dự phòng nấm/virus.",Multiple choice,,
+"Trong liệu pháp điều trị hỗ trợ miễn dịch cho bệnh nhân AIDS, những biện pháp nào sau đây được áp dụng để kích thích hoặc khôi phục hệ thống miễn dịch?","1. Tiêm Corticoid liều cao kéo dài để kích thích lympho T-CD4 phân chia
+2. Phục hồi chức năng tạo lympho bằng Interleukin I, II
+3. Hỗ trợ miễn dịch dịch thể bằng $\gamma\text{-globulin}$
+4. Kích thích sinh tế bào máu bằng GM-CSF và Interleukin III","Phục hồi chức năng tạo lympho bằng Interleukin I, II
+Hỗ trợ miễn dịch dịch thể bằng $\gamma\text{-globulin}$
+Kích thích sinh tế bào máu bằng GM-CSF và Interleukin III","Các Interleukin I và II hỗ trợ quá trình tăng sinh và phục hồi chức năng của tế bào lympho.
+Bổ sung gamma-globulin giúp bù đắp sự rối loạn và suy giảm sản xuất kháng thể của lympho B.
+GM-CSF và IL-III giúp kích thích tủy xương tăng sinh các dòng tế bào máu bị suy giảm ở giai đoạn muộn.",Xác định các yếu tố tăng trưởng cytokine và kháng thể thay thế được sử dụng trong điều trị miễn dịch HIV.,Multiple select,,
+Một nhân viên y tế bị kim tiêm có dính máu của bệnh nhân HIV(+) đâm sâu vào tay. Thời gian tối ưu và thời hạn tối đa để bắt đầu điều trị dự phòng sau phơi nhiễm (PEP) bằng ARV là bao lâu?,"1. Bắt đầu sau 7 ngày để đợi kết quả xét nghiệm PCR của nhân viên y tế
+2. Càng sớm càng tốt (tốt nhất trong 2-3 giờ đầu) và không muộn hơn 72 giờ
+3. Trong vòng 14 ngày kể từ khi xảy ra tai nạn phơi nhiễm
+4. Chỉ điều trị khi xét nghiệm kháng thể của nhân viên y tế chuyển sang dương tính",Càng sớm càng tốt (tốt nhất trong 2-3 giờ đầu) và không muộn hơn 72 giờ,Điều trị PEP đạt hiệu quả cao nhất khi bắt đầu trong vài giờ đầu và mất hiệu lực ngăn chặn sự xâm nhập cố định nếu quá 72 giờ.,Thời gian vàng để can thiệp thuốc kháng virus ngăn chặn sự thiết lập nhiễm trùng tính bằng giờ.,Multiple choice,,
+Những biểu hiện khối u ác tính hoặc bệnh lý thần kinh nào sau đây được xếp vào nhóm biểu hiện khẳng định hoặc liên quan trực tiếp đến hội chứng AIDS?,"1. U lympho không Hodgkin (Non-Hodgkin lymphoma)
+2. Kaposi sarcoma (ung thư mạch)
+3. Bệnh não do HIV (HIV encephalopathy)
+4. Carcinoma tế bào gan nguyên phát do HCV","U lympho không Hodgkin (Non-Hodgkin lymphoma)
+Kaposi sarcoma (ung thư mạch)
+Bệnh não do HIV (HIV encephalopathy)","Sự thoái hóa và rối loạn kiểm soát tế bào lympho ở bệnh nhân AIDS làm tăng tần suất u lympho không Hodgkin.
+Kaposi sarcoma là tổn thương tân sinh ác tính điển hình ở hệ thống lympho/mạch máu liên quan chặt chẽ với AIDS.
+HIV có khả năng xâm nhập qua hàng rào máu não gây tổn thương trực tiếp mô não leading to sa sút trí tuệ và bệnh lý não.",Chọn các tổn thương ung thư hệ lympho/mạch và tổn thương thần kinh trung ương đặc trưng của bệnh nhân AIDS.,Multiple select,,
+Phức hợp liên quan AIDS (AIDS-Related Complex - ARC) khác với Hội chứng AIDS đầy đủ ở điểm căn bản nào?,"1. ARC xảy ra ngay trong 3 tuần đầu tiên nhiễm virus còn AIDS đầy đủ xảy ra sau 20 năm
+2. ARC không thể lây nhiễm qua đường tình dục còn AIDS đầy đủ lây rất mạnh
+3. ARC có lượng $T\text{-}CD4 > 1500\text{ tế bào/mm}^3$ còn AIDS đầy đủ có $T\text{-}CD4$ bình thường
+4. ARC gồm các triệu chứng toàn thân không đặc hiệu (sốt, gầy sút $>10\%$, tiêu chảy kéo dài, zona...) nhưng chưa xuất hiện các nhiễm trùng cơ hội chỉ điểm nặng hoặc ung thư ác tính đặc trưng","ARC gồm các triệu chứng toàn thân không đặc hiệu (sốt, gầy sút $>10\%$, tiêu chảy kéo dài, zona...) nhưng chưa xuất hiện các nhiễm trùng cơ hội chỉ điểm nặng hoặc ung thư ác tính đặc trưng",ARC đại diện cho giai đoạn tiền AIDS với các triệu chứng mạn tính không đặc hiệu; khi có nhiễm trùng cơ hội nghiêm trọng hay Kaposi sarcoma mới là AIDS đầy đủ.,Phân biệt giữa các triệu chứng tiền môn không đặc hiệu và các bệnh chỉ điểm giai đoạn muộn.,Multiple choice,,
+"Trong quá trình tiến triển bệnh do HIV, sự thay đổi hình thái của hệ thống hạch lympho diễn ra qua hai giai đoạn theo trình tự nào?","1. Giai đoạn hạch bình thường $\rightarrow$ Giai đoạn biến đổi thành nang tuyến giáp
+2. Giai đoạn vôi hóa hạch lan tỏa $\rightarrow$ Giai đoạn tăng sinh mạch máu cấp tính
+3. Giai đoạn sung hạch (tăng sản và phì đại trung tâm mầm) $\rightarrow$ Giai đoạn teo hạch (trung tâm mầm lympho T và B bị teo đi)
+4. Giai đoạn teo hạch hoàn toàn $\rightarrow$ Giai đoạn hóa mủ toàn bộ các trung tâm mầm",Giai đoạn sung hạch (tăng sản và phì đại trung tâm mầm) $\rightarrow$ Giai đoạn teo hạch (trung tâm mầm lympho T và B bị teo đi),"Ban đầu hạch phản ứng tăng sinh làm hạch to nhiều nơi, sau đó sự phá hủy tế bào kéo dài dẫn đến teo xơ hạch.",Suy luận từ phản ứng miễn dịch ban đầu của hạch đến sự kiệt quệ mô lympho ở giai đoạn sau.,Multiple choice,,
+Các xét nghiệm cận lâm sàng nào sau đây được sử dụng chủ yếu để đánh giá đáp ứng điều trị thuốc ARV và mức độ suy giảm miễn dịch của bệnh nhân nhiễm HIV?,"1. Xét nghiệm tốc độ máu lắng và sợi huyết
+2. Đo tải lượng virus HIV trong máu (HIV viral load)
+3. Định lượng Transaminase (ALT/AST)
+4. Đếm số lượng tế bào lympho T-CD4","Đo tải lượng virus HIV trong máu (HIV viral load)
+Đếm số lượng tế bào lympho T-CD4","Tải lượng virus đánh giá trực tiếp hiệu quả kìm hãm sự nhân lên của HIV dưới tác dụng của thuốc ARV.
+Số lượng T-CD4 phản ánh mức độ phục hồi hoặc suy thoái của hệ thống miễn dịch.",Chọn hai chỉ số quan trọng nhất đại diện cho quy mô virus và sức mạnh miễn dịch.,Multiple select,,
+Sự khác biệt về cơ chế tác dụng giữa nhóm thuốc ức chế hòa màng (Fusion inhibitor - như Enfuvirtide) và nhóm thuốc ức chế gắn/xâm nhập (Entry/Attachment inhibitor - như Maraviroc) là gì?,"1. Hai nhóm thuốc này thực chất là một và có cùng một vị trí tác dụng enzym RT
+2. Thuốc ức chế hòa màng tác động trong nhân tế bào, còn thuốc ức chế gắn tác động ở lưới nội chất
+3. Thuốc ức chế hòa màng phá hủy DNA của virus, trong khi thuốc ức chế gắn phân hủy enzym Protease
+4. Thuốc ức chế hòa màng ngăn sự hòa nhập vỏ virus với màng tế bào chủ, trong khi thuốc ức chế gắn ngăn cản sự tiếp cận/gắn ban đầu giữa virus và receptor/co-receptor tế bào chủ","Thuốc ức chế hòa màng ngăn sự hòa nhập vỏ virus với màng tế bào chủ, trong khi thuốc ức chế gắn ngăn cản sự tiếp cận/gắn ban đầu giữa virus và receptor/co-receptor tế bào chủ","Enfuvirtide can thiệp vào quá trình biến đổi cấu hình để hòa màng (gp41), còn các thuốc Entry inhibitor cản trở sự tương tác gắn ban đầu giữa gp120 và thụ thể/đồng thụ thể.",Tập trung vào từng bước riêng biệt của quá trình virus tiếp xúc màng: gắn vào receptor và hòa màng tế bào.,Multiple choice,,
